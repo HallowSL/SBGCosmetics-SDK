@@ -38,7 +38,7 @@ namespace SBGCosmeticsSDK
         [Tooltip("Club: turn and move the model so it matches the game's clubs: grip at the origin, shaft along +Z, head sticking out along +Y. The thin end is taken as the grip, the wide end as the head.")]
         public bool autoAlignClub = true;
         [Tooltip("Extra size multiplier for head slots, clubs and golf balls (applied on top of Fit To Game Size).")]
-        [Min(0.01f)] public float modelScale = 1f;
+        [Min(0.00001f)] public float modelScale = 1f; // tiny is fine: models made in centimetres need ~0.01 or less
         [Tooltip("Head slots, clubs and golf balls: moves the model, in metres (on the golfer's head, in the hand, or from the ball's centre).\nEasiest: 'Preview in Scene', then move it with Unity's Move tool (W). 'Fit to Head' fills this in for head slots.")]
         [UnityEngine.Serialization.FormerlySerializedAs("headPosition")]
         public Vector3 placementPosition;

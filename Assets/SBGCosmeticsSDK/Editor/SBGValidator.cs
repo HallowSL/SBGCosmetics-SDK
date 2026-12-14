@@ -155,8 +155,10 @@ namespace SBGCosmeticsSDK.Editor
                 default:
                 {
                     var b = Bounds(d.prefab);
-                    if (b.size != Vector3.zero && (b.center.y < 0.9f || b.center.y > 2.4f))
-                        W($"Head cosmetics are authored in golfer space (head around Y 1.3-1.8). This one is centred at Y {b.center.y:0.00}. Place it on the Reference Rig.");
+                    // where it ends up in game: Placement Position + Placement Rotation * (Model Scale * model)
+                    var placed = d.placementPosition + Quaternion.Euler(d.placementRotation) * (b.center * FinalModelScale(d));
+                    if (b.size != Vector3.zero && (placed.y < 0.9f || placed.y > 2.4f))
+                        W($"This sits at Y {placed.y:0.00} on the golfer; the head is around Y 1.3-1.8. Use 'Fit to Head', or 'Preview in Scene' and move it onto the head.");
                     if (d.prefab.GetComponentsInChildren<SkinnedMeshRenderer>(true).Length > 0)
                         W("Skinned meshes in head slots don't follow the head bones; use plain MeshRenderers.");
                     break;
@@ -213,7 +215,7 @@ namespace SBGCosmeticsSDK.Editor
             var b = RotatedBounds(d.prefab, Quaternion.Euler(d.placementRotation)); // root scale applied, Model Scale not
             if (b.size.x < 1e-5f) return false;
             var f = HeadFitFor(d.category);
-            scale = Mathf.Clamp(f.width / b.size.x, 0.001f, 1000f);
+            scale = Mathf.Clamp(f.width / b.size.x, 0.00001f, 100000f);
             var anchor = new Vector3(b.center.x, f.anchorY < 0 ? b.min.y : f.anchorY > 0 ? b.max.y : b.center.y, f.anchorFront ? b.max.z : b.center.z);
             position = f.target - anchor * scale;
             return true;
@@ -247,7 +249,7 @@ namespace SBGCosmeticsSDK.Editor
         /// <summary>The scale the plugin applies to the model (manifest "modelScale").</summary>
         public static float FinalModelScale(SBGCosmeticDefinition d)
         {
-            float s = Mathf.Max(0.01f, d.modelScale);
+            float s = Mathf.Max(0.00001f, d.modelScale);
             if (d.category == SBGCategory.Golfball && d.fitToGameSize && d.prefab != null)
             {
                 var b = Bounds(d.prefab);

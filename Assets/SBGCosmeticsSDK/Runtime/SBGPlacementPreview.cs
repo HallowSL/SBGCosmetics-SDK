@@ -69,7 +69,7 @@ namespace SBGCosmeticsSDK
             UnityEditor.Undo.RecordObject(definition, "Place cosmetic");
             definition.placementPosition = Round(transform.localPosition, 10000f);
             definition.placementRotation = Round(Wrap(transform.localEulerAngles), 100f);
-            definition.modelScale = Mathf.Max(0.01f, s / Mathf.Max(1e-6f, scalePerModelScale));
+            definition.modelScale = Mathf.Max(0.00001f, s / Mathf.Max(1e-9f, scalePerModelScale));
             UnityEditor.EditorUtility.SetDirty(definition);
             _pos = definition.placementPosition;
             _rot = definition.placementRotation;
