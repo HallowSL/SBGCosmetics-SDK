@@ -177,6 +177,46 @@ namespace SBGCosmeticsSDK.Editor
             return r;
         }
 
+        /// <summary>
+        /// Where the game's own head items sit on the golfer (measured from its hats, hair, glasses and masks):
+        /// target width (x) and where a reference point of the model goes. Head is ~0.56 m wide, centred at z -0.1.
+        /// </summary>
+        private struct HeadFit { public float width; public Vector3 target; public int anchorY; public bool anchorFront; }
+
+        private static HeadFit HeadFitFor(SBGCategory c)
+        {
+            switch (c)
+            {
+                case SBGCategory.Hair:      return new HeadFit { width = 0.66f, target = new Vector3(0f, 1.82f, -0.10f), anchorY = 1 };   // top of the hair on top of the head
+                case SBGCategory.Head:      return new HeadFit { width = 0.68f, target = new Vector3(0f, 1.26f, -0.08f), anchorY = -1 };  // whole-head masks/helmets from the neck up
+                case SBGCategory.Face:      return new HeadFit { width = 0.59f, target = new Vector3(0f, 1.52f, 0.21f), anchorY = 0, anchorFront = true }; // glasses: front of the face
+                case SBGCategory.FaceLower: return new HeadFit { width = 0.50f, target = new Vector3(0f, 1.40f, 0.20f), anchorY = 0, anchorFront = true }; // masks, beards
+                default:                    return new HeadFit { width = 0.62f, target = new Vector3(0f, 1.55f, -0.10f), anchorY = -1 }; // hats: brim on the head
+            }
+        }
+
+        /// <summary>Fit to Head: the Model Scale and Head Position that put this model where the game's own items of its slot sit.</summary>
+        public static bool FitToHead(SBGCosmeticDefinition d, out float scale, out Vector3 position)
+        {
+            scale = 1f; position = Vector3.zero;
+            if (d == null || d.prefab == null) return false;
+            var b = Bounds(d.prefab); // root scale applied, Model Scale not
+            if (b.size.x < 1e-5f) return false;
+            var f = HeadFitFor(d.category);
+            scale = Mathf.Clamp(f.width / b.size.x, 0.001f, 1000f);
+            var anchor = new Vector3(b.center.x, f.anchorY < 0 ? b.min.y : f.anchorY > 0 ? b.max.y : b.center.y, f.anchorFront ? b.max.z : b.center.z);
+            position = f.target - anchor * scale;
+            return true;
+        }
+
+        /// <summary>Manifest "modelCenter" for a head slot: the plugin computes rootScale * modelScale * (p - center), so center = -position / (rootScale * modelScale).</summary>
+        public static Vector3 HeadCenter(SBGCosmeticDefinition d)
+        {
+            if (d == null || d.prefab == null || !SBGCategories.IsHeadSlot(d.category) || d.headPosition == Vector3.zero) return Vector3.zero;
+            var rs = d.prefab.transform.localScale * FinalModelScale(d);
+            return new Vector3(rs.x != 0 ? -d.headPosition.x / rs.x : 0f, rs.y != 0 ? -d.headPosition.y / rs.y : 0f, rs.z != 0 ? -d.headPosition.z / rs.z : 0f);
+        }
+
         /// <summary>Diameter of the base game balls (GolfBall_Tennis, _Billiard, _SoftBall meshes).</summary>
         public const float GameBallSize = 0.301f;
 

@@ -173,6 +173,36 @@ namespace SBGCosmeticsSDK.Editor
                 if (it.propertyPath == "m_Script") continue;
                 if (!isCostume && it.propertyPath == "costume") continue;
                 if (isCostume && it.propertyPath == "variations") continue;
+                if (it.propertyPath == "headPosition")
+                {
+                    var def = (SBGCosmeticDefinition)target;
+                    if (!SBGCategories.IsHeadSlot(def.category)) continue;
+                    EditorGUILayout.PropertyField(it, true);
+                    EditorGUILayout.BeginHorizontal();
+                    GUILayout.Space(EditorGUIUtility.labelWidth);
+                    using (new EditorGUI.DisabledScope(def.prefab == null))
+                        if (GUILayout.Button(new GUIContent("Fit to Head", "Scale the model to the golfer's head and put it where the game's own " + def.category + " items sit."), EditorStyles.miniButtonLeft))
+                        {
+                            serializedObject.ApplyModifiedProperties();
+                            if (SBGValidator.FitToHead(def, out var scale, out var pos))
+                            {
+                                Undo.RecordObject(def, "Fit to Head");
+                                def.modelScale = scale;
+                                def.headPosition = pos;
+                                EditorUtility.SetDirty(def);
+                            }
+                            serializedObject.Update();
+                            GUIUtility.ExitGUI();
+                        }
+                    if (GUILayout.Button("Reset", EditorStyles.miniButtonRight))
+                    {
+                        it.vector3Value = Vector3.zero;
+                        var ms = serializedObject.FindProperty("modelScale");
+                        if (ms != null) ms.floatValue = 1f;
+                    }
+                    EditorGUILayout.EndHorizontal();
+                    continue;
+                }
                 if (it.propertyPath == "ballRotation")
                 {
                     if (((SBGCosmeticDefinition)target).category != SBGCategory.Golfball) continue;

@@ -136,11 +136,18 @@ namespace SBGCosmeticsSDK.Editor
                 }
                 default:
                     if (SBGCategories.IsFaceFeature(d.category)) { Selection.activeObject = d.faceTexture; return; }
-                    inst = (GameObject)PrefabUtility.InstantiatePrefab(d.prefab, rig.HeadCosmeticsRoot ?? rig.transform);
-                    inst.name = PreviewName;
-                    inst.transform.localPosition = Vector3.zero;
-                    inst.transform.localRotation = Quaternion.identity;
+                {
+                    // like the plugin in game: headPosition + modelScale * (the model with its own root transform)
+                    var holder = new GameObject(PreviewName);
+                    holder.transform.SetParent(rig.HeadCosmeticsRoot ?? rig.transform, false);
+                    holder.transform.localPosition = d.headPosition;
+                    holder.transform.localScale = Vector3.one * SBGValidator.FinalModelScale(d);
+                    var model = (GameObject)PrefabUtility.InstantiatePrefab(d.prefab, holder.transform);
+                    model.transform.localPosition = Vector3.zero;
+                    model.transform.localRotation = Quaternion.identity;
+                    inst = holder;
                     break;
+                }
             }
             if (inst != null)
             {

@@ -205,6 +205,7 @@ namespace SBGCosmeticsSDK.Editor
             else j["prefab"] = P(d.prefab);
             j["modelScale"] = SBGValidator.FinalModelScale(d);
             var center = SBGValidator.ModelCenter(d);
+            if (SBGCategories.IsHeadSlot(d.category)) center = SBGValidator.HeadCenter(d);
             if (center != Vector3.zero) j["modelCenter"] = F(center.x, center.y, center.z);
             if (SBGValidator.ClubAlignment(d, out var rot, out var gripCenter, out var gripOffset))
             {

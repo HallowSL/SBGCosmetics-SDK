@@ -41,6 +41,8 @@ namespace SBGCosmeticsSDK
         [Min(0.01f)] public float modelScale = 1f;
         [Tooltip("Golf ball: extra turn of the model in degrees, around its centre (e.g. so its face looks at the camera). The Rotate buttons add 90°.")]
         public Vector3 ballRotation;
+        [Tooltip("Head slots: moves the model, in metres on the golfer (after Model Scale). 'Fit to Head' fills this in.")]
+        public Vector3 headPosition;
 
         [Header("Head slots")]
         [Tooltip("Default parts this model hides (e.g. a helmet hides Hair and Ears).")]
