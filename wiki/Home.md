@@ -17,5 +17,3 @@ You need the **SBGCosmetics** plugin installed to load them: [SBGCosmetics-Plugi
 7. [Costumes](Costumes): full-body characters, retarget modes, held items, skin colours
 8. [Jiggle Bones](Jiggle-Bones): tails, hair, ears and cloth
 9. [Troubleshooting](Troubleshooting)
-
-Made by **HallowSL**.

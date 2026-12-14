@@ -28,7 +28,3 @@ Assets/SBGCosmeticsSDK/
 ├─ Settings/  URP pipeline assets
 └─ Data/      golfer rig, game cosmetics and shaders extracted from the game
 ```
-
-## Credits
-
-Made by **[HallowSL](https://github.com/HallowSL)**.
