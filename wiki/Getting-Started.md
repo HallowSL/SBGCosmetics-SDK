@@ -29,6 +29,8 @@ Open **SBG Cosmetics ▸ Cosmetic Creator** and fill in the **Settings** section
 
 **SBG Cosmetics ▸ Create Reference Rig** builds the golfer's skeleton in its rest pose, with a simple box mannequin. Use it to place hats and to preview clothing and costumes. No game meshes are included.
 
+**SBG Cosmetics ▸ Load Golfer From Game** (or the button in the Creator's Settings) swaps the box mannequin for the game's real golfer: body, shoes, head and face. It's read straight from your own game install each time the scene opens, so nothing from the game is copied into your project or the repository. Pick its skin colour with **Skin Color** on the reference rig. **SBG Cosmetics ▸ Use Box Mannequin** switches back.
+
 **SBG Cosmetics ▸ Export Reference Rig FBX…** (needs the FBX Exporter package) writes it to FBX, so you can weight clothing to the real bone names in Blender.
 
 ## After a game update

@@ -19,6 +19,13 @@ namespace SBGCosmeticsSDK
         public bool showBones = true;
         [Tooltip("A plain golf club at the game's size in the golfer's right hand, to compare clubs and held items against. Hidden while a custom club or costume is previewed.")]
         public bool showClub = true;
+        [Tooltip("Show the game's real golfer (body, shoes, head, face) instead of the box mannequin. It's loaded straight from your own game install each time; nothing from the game is copied into the project. 'SBG Cosmetics > Load Golfer From Game' turns it on.")]
+        public bool useGameGolfer;
+        [Tooltip("Skin colour of the game golfer (the game's 8 skin swatches).")]
+        public SBGSkinColor skinColor = SBGSkinColor.Yellow;
+
+        /// <summary>Set by the editor: builds the game's golfer under the given Geometry object. Returns false if it couldn't (no game, wrong version).</summary>
+        public static System.Func<SBGReferenceRig, Transform, bool> GameGolferBuilder;
         public const string PlaceholderClubName = "SBG_PlaceholderClub";
         public Color boneColor = new Color(1f, 0.75f, 0.1f, 1f);
 
@@ -46,9 +53,50 @@ namespace SBGCosmeticsSDK
             bones.SetParent(transform, false);
             DestroyImmediate(proxy.gameObject);
 
-            if (showMannequin) BuildMannequin(data);
+            BuildGeometry(data);
             if (showClub) EnsurePlaceholderClub();
         }
+
+        /// <summary>(Re)builds only Geometry/ (game golfer or box mannequin), keeping the bones and whatever is attached to them.</summary>
+        public void RebuildGeometry()
+        {
+            var data = Data;
+            if (data == null || BonesRoot == null) { Build(); return; }
+            var oldGeo = transform.Find("Geometry");
+            if (oldGeo != null) DestroyImmediate(oldGeo.gameObject);
+            BuildGeometry(data);
+        }
+
+        /// <summary>Game golfer parts that sit on bones (e.g. the face plane) instead of under Geometry.</summary>
+        public const string GamePartPrefix = "SBG_Game_";
+
+        private void BuildGeometry(SBGRigData data)
+        {
+            foreach (var t in GetComponentsInChildren<Transform>(true).Where(t => t != null && t.name.StartsWith(GamePartPrefix)).ToList())
+                if (t != null) DestroyImmediate(t.gameObject);
+            if (!showMannequin) return;
+            if (useGameGolfer && GameGolferBuilder != null)
+            {
+                var geo = new GameObject("Geometry");
+                geo.transform.SetParent(transform, false);
+                geo.hideFlags = HideFlags.DontSave; // the game's meshes are never saved into the scene; rebuilt on open
+                bool ok = false;
+                try { ok = GameGolferBuilder(this, geo.transform); }
+                catch (System.Exception e) { Debug.LogWarning("[SBG SDK] Couldn't load the golfer from the game: " + e.Message); }
+                if (ok) return;
+                DestroyImmediate(geo);
+            }
+            BuildMannequin(data);
+        }
+
+#if UNITY_EDITOR
+        private void OnEnable()
+        {
+            // the game golfer isn't saved with the scene: put it back when the scene opens
+            if (!useGameGolfer || !showMannequin || transform.Find("Geometry") != null || BonesRoot == null) return;
+            UnityEditor.EditorApplication.delayCall += () => { if (this != null && transform.Find("Geometry") == null) RebuildGeometry(); };
+        }
+#endif
 
         /// <summary>
         /// The plain club in the right hand (Tool1), built if missing: grip at the origin, shaft along +Z, head towards +Y,

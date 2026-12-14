@@ -98,6 +98,7 @@ namespace SBGCosmeticsSDK.Editor
                     $"Plugin: {(SBGSDKSettings.PluginInstalled ? "installed" : "missing")}\nInstall folder: {SBGSDKSettings.InstallPath}", MessageType.None);
                 EditorGUILayout.BeginHorizontal();
                 if (GUILayout.Button("Import Game Dump")) SBGGameDump.Import();
+                if (GUILayout.Button(new GUIContent("Load Golfer From Game", "Show the game's real golfer on the reference rig, read from your game install (nothing is copied into the project)."))) SBGGameGolfer.LoadFromGame();
                 if (GUILayout.Button("Open Install Folder")) { Directory.CreateDirectory(SBGSDKSettings.InstallPath); EditorUtility.RevealInFinder(SBGSDKSettings.InstallPath); }
                 if (GUILayout.Button("Launch Game")) LaunchGame();
                 EditorGUILayout.EndHorizontal();
