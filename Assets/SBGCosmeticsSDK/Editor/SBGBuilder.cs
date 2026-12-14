@@ -293,6 +293,7 @@ namespace SBGCosmeticsSDK.Editor
                     ["material"] = m.material.name, ["shader"] = m.ResolveShader(), ["skinTint"] = m.skinTint,
                     ["alphaCutout"] = m.alphaCutout == SBGAlphaMode.On || (m.alphaCutout == SBGAlphaMode.Auto && HasTransparentPixels(m.material)),
                     ["alphaCutoff"] = m.alphaCutoff,
+                    ["emissionStrength"] = m.emissionStrength,
                 });
             j["materials"] = mats;
 

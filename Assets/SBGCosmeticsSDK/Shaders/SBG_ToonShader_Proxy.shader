@@ -17,6 +17,7 @@ Shader "Custom/ToonShader"
         _TintMask ("Skin Tint Mask (white = tinted)", 2D) = "black" {}
         _EmissiveTex ("Emissive", 2D) = "black" {}
         _Emissive_Color ("Emissive Color", Color) = (0,0,0,1)
+        [HideInInspector] _SBGEmissionStrength ("Emission Strength (set by the cosmetic's material row)", Float) = 1
         _RimLight_Power ("Rim Power", Range(0,1)) = 0.1
         [Toggle] _AlphaCutoffEnable ("Alpha Clip", Float) = 0
         _Clipping_Level ("Clip Level", Range(0,1)) = 0.5
@@ -63,6 +64,7 @@ Shader "Custom/ToonShader"
                 float _BaseColor_Step;
                 float _BaseShade_Feather;
                 float4 _Emissive_Color;
+                float _SBGEmissionStrength;
                 float _RimLight_Power;
                 float _AlphaCutoffEnable;
                 float _Clipping_Level;
@@ -128,7 +130,7 @@ Shader "Custom/ToonShader"
 
                 // like the plugin in game: a map without a colour glows as painted (the default black map adds nothing)
                 float3 emissiveTint = max(max(_Emissive_Color.r, _Emissive_Color.g), _Emissive_Color.b) < 0.01 ? float3(1, 1, 1) : _Emissive_Color.rgb;
-                col += SAMPLE_TEXTURE2D(_EmissiveTex, sampler_EmissiveTex, i.uv).rgb * emissiveTint;
+                col += SAMPLE_TEXTURE2D(_EmissiveTex, sampler_EmissiveTex, i.uv).rgb * emissiveTint * _SBGEmissionStrength;
                 return half4(col, 1); // opaque: previews composite alpha, so never output less than 1
             }
             ENDHLSL

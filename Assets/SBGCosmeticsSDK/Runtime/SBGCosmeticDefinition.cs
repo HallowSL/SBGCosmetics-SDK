@@ -161,6 +161,24 @@ namespace SBGCosmeticsSDK
                     if (j.bone == null) j.bone = "";
                     j.initialized = true;
                 }
+            if (materials != null)
+                foreach (var m in materials)
+                {
+                    if (m == null || m.initialized) continue;
+                    if (m.emissionStrength == 0f && m.alphaCutoff == 0f) { m.emissionStrength = 1f; m.alphaCutoff = 0.5f; } // blank new row
+                    m.initialized = true;
+                }
+            // preview the Emission Strength in the editor (the game reads it from the row, not the material)
+            if (materials != null)
+                foreach (var m in materials)
+                {
+                    if (m?.material == null || !m.material.HasProperty("_SBGEmissionStrength")) continue;
+                    if (Mathf.Approximately(m.material.GetFloat("_SBGEmissionStrength"), m.emissionStrength)) continue;
+                    m.material.SetFloat("_SBGEmissionStrength", m.emissionStrength);
+#if UNITY_EDITOR
+                    UnityEditor.EditorUtility.SetDirty(m.material);
+#endif
+                }
             if (variations != null)
                 foreach (var v in variations)
                 {

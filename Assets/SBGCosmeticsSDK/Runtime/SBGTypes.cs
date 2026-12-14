@@ -74,6 +74,9 @@ namespace SBGCosmeticsSDK
         [Tooltip("Toon: cut out see-through pixels of the main texture (overlay meshes like eyes, mouths, decals, leaves).\nAuto = on when the texture actually has transparent pixels.")]
         public SBGAlphaMode alphaCutout = SBGAlphaMode.Auto;
         [Range(0.01f, 0.99f)] public float alphaCutoff = 0.5f;
+        [Tooltip("Toon: multiplies the emissive map's glow. 1 = as painted, 2-4 = clearly lit up, 0 = no glow.")]
+        [Range(0f, 10f)] public float emissionStrength = 1f;
+        [SerializeField, HideInInspector] internal bool initialized;
 
         public string ResolveShader()
         {
