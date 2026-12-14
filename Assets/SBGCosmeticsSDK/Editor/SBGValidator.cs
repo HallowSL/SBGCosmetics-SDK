@@ -195,12 +195,22 @@ namespace SBGCosmeticsSDK.Editor
             }
         }
 
+        private static Bounds RotatedBounds(GameObject go, Quaternion r)
+        {
+            var pts = RootSpacePoints(go);
+            if (pts.Count == 0) return new Bounds();
+            var rs = go.transform.localScale;
+            var b = new Bounds(r * Vector3.Scale(rs, pts[0]), Vector3.zero);
+            for (int i = 1; i < pts.Count; i++) b.Encapsulate(r * Vector3.Scale(rs, pts[i]));
+            return b;
+        }
+
         /// <summary>Fit to Head: the Model Scale and Head Position that put this model where the game's own items of its slot sit.</summary>
         public static bool FitToHead(SBGCosmeticDefinition d, out float scale, out Vector3 position)
         {
             scale = 1f; position = Vector3.zero;
             if (d == null || d.prefab == null) return false;
-            var b = Bounds(d.prefab); // root scale applied, Model Scale not
+            var b = RotatedBounds(d.prefab, Quaternion.Euler(d.placementRotation)); // root scale applied, Model Scale not
             if (b.size.x < 1e-5f) return false;
             var f = HeadFitFor(d.category);
             scale = Mathf.Clamp(f.width / b.size.x, 0.001f, 1000f);
@@ -209,12 +219,23 @@ namespace SBGCosmeticsSDK.Editor
             return true;
         }
 
-        /// <summary>Manifest "modelCenter" for a head slot: the plugin computes rootScale * modelScale * (p - center), so center = -position / (rootScale * modelScale).</summary>
-        public static Vector3 HeadCenter(SBGCosmeticDefinition d)
+        /// <summary>
+        /// What the plugin applies to the model (manifest modelRotation / modelCenter / modelOffset): root-space point p goes to
+        /// rot * (p - center) + offset, then everything is scaled by FinalModelScale and the prefab's own root scale.
+        /// Combines the automatic part (club auto-align, ball centring) with Placement Position / Rotation, so that in the
+        /// anchor's space (head, hand, ball centre) the model ends up at  position + Rotation * (scaled, auto-placed model).
+        /// </summary>
+        public static void Placement(SBGCosmeticDefinition d, out Quaternion rotation, out Vector3 center, out Vector3 offset)
         {
-            if (d == null || d.prefab == null || !SBGCategories.IsHeadSlot(d.category) || d.headPosition == Vector3.zero) return Vector3.zero;
-            var rs = d.prefab.transform.localScale * FinalModelScale(d);
-            return new Vector3(rs.x != 0 ? -d.headPosition.x / rs.x : 0f, rs.y != 0 ? -d.headPosition.y / rs.y : 0f, rs.z != 0 ? -d.headPosition.z / rs.z : 0f);
+            rotation = Quaternion.identity; center = ModelCenter(d); offset = Vector3.zero;
+            if (d == null || d.prefab == null) return;
+            if (ClubAlignment(d, out var r0, out var c0, out var o0)) { rotation = r0; center = c0; offset = o0; }
+            if (!SBGCategories.IsPlaceable(d.category)) return;
+            var R = Quaternion.Euler(d.placementRotation);
+            var k = d.prefab.transform.localScale * FinalModelScale(d);
+            var P = d.placementPosition;
+            rotation = R * rotation;
+            offset = R * offset + new Vector3(k.x != 0 ? P.x / k.x : 0f, k.y != 0 ? P.y / k.y : 0f, k.z != 0 ? P.z / k.z : 0f);
         }
 
         /// <summary>Diameter of the base game balls (GolfBall_Tennis, _Billiard, _SoftBall meshes).</summary>

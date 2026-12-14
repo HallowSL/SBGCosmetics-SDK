@@ -204,20 +204,10 @@ namespace SBGCosmeticsSDK.Editor
             }
             else j["prefab"] = P(d.prefab);
             j["modelScale"] = SBGValidator.FinalModelScale(d);
-            var center = SBGValidator.ModelCenter(d);
-            if (SBGCategories.IsHeadSlot(d.category)) center = SBGValidator.HeadCenter(d);
+            SBGValidator.Placement(d, out var rot, out var center, out var offset);
             if (center != Vector3.zero) j["modelCenter"] = F(center.x, center.y, center.z);
-            if (SBGValidator.ClubAlignment(d, out var rot, out var gripCenter, out var gripOffset))
-            {
-                j["modelCenter"] = F(gripCenter.x, gripCenter.y, gripCenter.z);
-                j["modelRotation"] = F(rot.x, rot.y, rot.z, rot.w);
-                j["modelOffset"] = F(gripOffset.x, gripOffset.y, gripOffset.z);
-            }
-            else if (d.category == SBGCategory.Golfball && d.ballRotation != Vector3.zero)
-            {
-                var q = Quaternion.Euler(d.ballRotation); // turned around the ball's centre (modelCenter)
-                j["modelRotation"] = F(q.x, q.y, q.z, q.w);
-            }
+            if (Quaternion.Angle(rot, Quaternion.identity) > 0.001f) j["modelRotation"] = F(rot.x, rot.y, rot.z, rot.w);
+            if (offset != Vector3.zero) j["modelOffset"] = F(offset.x, offset.y, offset.z);
 
             if (SBGCategories.IsHeadSlot(d.category))
             {

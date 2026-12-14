@@ -64,7 +64,7 @@ namespace SBGCosmeticsSDK.Editor
             if (placeholder != null) placeholder.gameObject.SetActive(d.category != SBGCategory.Club && d.category != SBGCategory.Costume);
 
             if (d.prefab == null && !SBGCategories.IsFaceFeature(d.category)) { Debug.LogWarning("[SBG SDK] Nothing to preview: no prefab."); return; }
-            GameObject inst = null;
+            GameObject inst = null, handle = null;
             switch (d.category)
             {
                 case SBGCategory.Costume:
@@ -99,62 +99,60 @@ namespace SBGCosmeticsSDK.Editor
                     break;
                 }
                 case SBGCategory.Club:
-                {
-                    // placed and sized exactly like the plugin does in game: S * (R * (p - center) + offset)
-                    var hand = rig.Bone("Tool1") ?? rig.Bone("R_Wrist");
-                    var holder = new GameObject(PreviewName);
-                    holder.transform.SetParent(hand, false);
-                    holder.transform.localScale = d.prefab.transform.localScale * SBGValidator.FinalModelScale(d);
-                    var model = (GameObject)PrefabUtility.InstantiatePrefab(d.prefab, holder.transform);
-                    if (SBGValidator.ClubAlignment(d, out var rot, out var center, out var offset))
-                    {
-                        model.transform.localRotation = rot;
-                        model.transform.localPosition = rot * -center + offset;
-                    }
-                    else
-                    {
-                        model.transform.localRotation = Quaternion.identity;
-                        model.transform.localPosition = Vector3.zero;
-                    }
-                    model.transform.localScale = Vector3.one;
-                    inst = holder;
+                    inst = PlacedPreview(d, rig.Bone("Tool1") ?? rig.Bone("R_Wrist"), Vector3.zero, out handle);
                     break;
-                }
                 case SBGCategory.Golfball:
-                {
-                    // placed and sized like the plugin does in game: S * (R * (p - center))
-                    var holder = new GameObject(PreviewName);
-                    holder.transform.position = new Vector3(0.6f, 0.15f, 0.4f);
-                    holder.transform.localScale = d.prefab.transform.localScale * SBGValidator.FinalModelScale(d);
-                    var model = (GameObject)PrefabUtility.InstantiatePrefab(d.prefab, holder.transform);
-                    var rot = Quaternion.Euler(d.ballRotation);
-                    model.transform.localRotation = rot;
-                    model.transform.localPosition = rot * -SBGValidator.ModelCenter(d);
-                    model.transform.localScale = Vector3.one;
-                    inst = holder;
+                    inst = PlacedPreview(d, null, new Vector3(0.6f, 0.15f, 0.4f), out handle);
                     break;
-                }
                 default:
                     if (SBGCategories.IsFaceFeature(d.category)) { Selection.activeObject = d.faceTexture; return; }
-                {
-                    // like the plugin in game: headPosition + modelScale * (the model with its own root transform)
-                    var holder = new GameObject(PreviewName);
-                    holder.transform.SetParent(rig.HeadCosmeticsRoot ?? rig.transform, false);
-                    holder.transform.localPosition = d.headPosition;
-                    holder.transform.localScale = Vector3.one * SBGValidator.FinalModelScale(d);
-                    var model = (GameObject)PrefabUtility.InstantiatePrefab(d.prefab, holder.transform);
-                    model.transform.localPosition = Vector3.zero;
-                    model.transform.localRotation = Quaternion.identity;
-                    inst = holder;
+                    inst = PlacedPreview(d, rig.HeadCosmeticsRoot ?? rig.transform, Vector3.zero, out handle);
                     break;
-                }
             }
             if (inst != null)
             {
                 Undo.RegisterCreatedObjectUndo(inst, "Preview");
-                Selection.activeObject = inst;
+                Selection.activeObject = handle != null ? handle : inst;
                 SceneView.lastActiveSceneView?.FrameSelected();
+                if (handle != null && Tools.current == Tool.View) Tools.current = Tool.Move;
             }
+        }
+
+        /// <summary>
+        /// Head item / club / ball preview, placed exactly like the plugin does in game. The selected object carries
+        /// SBGPlacementPreview: move/rotate/scale it and the cosmetic's Placement fields and Model Scale follow.
+        /// Layout: anchor (head / hand / a spot by the golfer) → "Placement" (position, rotation, scale) → model (auto-align / centring).
+        /// </summary>
+        private static GameObject PlacedPreview(SBGCosmeticDefinition d, Transform anchor, Vector3 spot, out GameObject handle)
+        {
+            GameObject root;
+            Transform parent = anchor;
+            if (anchor == null)
+            {
+                root = new GameObject(PreviewName);
+                root.transform.position = spot;
+                parent = root.transform;
+            }
+            else root = null;
+            var place = new GameObject(anchor == null ? "Placement (move me)" : PreviewName);
+            place.transform.SetParent(parent, false);
+            if (root == null) root = place;
+
+            float k = d.prefab.transform.localScale.x;
+            var pp = place.AddComponent<SBGPlacementPreview>();
+            pp.definition = d;
+            pp.scalePerModelScale = SBGValidator.FinalModelScale(d) / Mathf.Max(1e-6f, d.modelScale) * k;
+            pp.PullFromDefinition();
+
+            var model = (GameObject)PrefabUtility.InstantiatePrefab(d.prefab, place.transform);
+            var rot = Quaternion.identity; var center = SBGValidator.ModelCenter(d); var offset = Vector3.zero;
+            if (SBGValidator.ClubAlignment(d, out var r0, out var c0, out var o0)) { rot = r0; center = c0; offset = o0; }
+            model.transform.localRotation = rot;
+            model.transform.localPosition = rot * -center + offset;
+            model.transform.localScale = Vector3.one;
+            foreach (var t in model.GetComponentsInChildren<Transform>(true)) t.gameObject.hideFlags |= HideFlags.NotEditable;
+            handle = place;
+            return root;
         }
 
         // ------------------------------------------------------------------------------ icons
@@ -190,7 +188,7 @@ namespace SBGCosmeticsSDK.Editor
                 {
                     subject = Object.Instantiate(d.prefab, root.transform);
                     foreach (var a in subject.GetComponentsInChildren<Animator>(true)) a.enabled = false;
-                    if (d.category == SBGCategory.Golfball) subject.transform.localRotation = Quaternion.Euler(d.ballRotation) * subject.transform.localRotation;
+                    if (d.category == SBGCategory.Golfball) subject.transform.localRotation = Quaternion.Euler(d.placementRotation) * subject.transform.localRotation;
                 }
                 foreach (var t in root.GetComponentsInChildren<Transform>(true)) t.gameObject.layer = layer;
 

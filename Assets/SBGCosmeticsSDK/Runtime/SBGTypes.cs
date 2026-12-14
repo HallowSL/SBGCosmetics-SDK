@@ -278,6 +278,8 @@ namespace SBGCosmeticsSDK
             c == SBGCategory.Eyes || c == SBGCategory.Mouth || c == SBGCategory.Brows || c == SBGCategory.Cheeks;
         public static bool IsSkinned(SBGCategory c) => c == SBGCategory.Clothing || c == SBGCategory.Shoes;
         public static bool HasModel(SBGCategory c) => !IsFaceFeature(c);
+        /// <summary>Slots whose model can be moved/turned/scaled (Placement fields, Preview in Scene handles).</summary>
+        public static bool IsPlaceable(SBGCategory c) => IsHeadSlot(c) || c == SBGCategory.Club || c == SBGCategory.Golfball;
 
         public static string Describe(SBGCategory c)
         {

@@ -9,6 +9,14 @@
 | **Eyes, Mouth, Brows, Cheeks** | A texture and mask drawn on the golfer's face. Eyes can be *Cyclops*. |
 | **Costume** | A full character that replaces the golfer. See [Costumes](Costumes). |
 
+## Placing head items, clubs and balls
+
+Click **Preview in Scene**: the model appears on the reference golfer (head, right hand, or next to it for balls) and is selected. Move it with **W**, turn it with **E** and scale it with **R**, using Unity's normal tools. The cosmetic's **Placement Position**, **Placement Rotation** and **Model Scale** fields follow as you drag; editing the fields moves the preview too.
+
+- **Fit to Head** (head slots) scales and places the model where the game's own items of that slot sit: hats on top, glasses on the eyes, and so on. Fine-tune it afterwards in the preview.
+- **X / Y / Z +90°** turn the model a quarter; **Reset Placement** undoes everything.
+- Clubs: the placement is added on top of **Auto Align Club**. Balls: it's around the ball's centre.
+
 Costumes use the body (Clothing) slot over the network and have their own **Costume** tab in the Outfit menu. Picking **None** there gives you the default clothes back.
 
 Next: [Variations](Variations)

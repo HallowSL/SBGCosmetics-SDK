@@ -173,41 +173,44 @@ namespace SBGCosmeticsSDK.Editor
                 if (it.propertyPath == "m_Script") continue;
                 if (!isCostume && it.propertyPath == "costume") continue;
                 if (isCostume && it.propertyPath == "variations") continue;
-                if (it.propertyPath == "headPosition")
+                if (it.propertyPath == "placementPosition")
                 {
-                    var def = (SBGCosmeticDefinition)target;
-                    if (!SBGCategories.IsHeadSlot(def.category)) continue;
+                    if (!SBGCategories.IsPlaceable(((SBGCosmeticDefinition)target).category)) continue;
                     EditorGUILayout.PropertyField(it, true);
-                    EditorGUILayout.BeginHorizontal();
-                    GUILayout.Space(EditorGUIUtility.labelWidth);
-                    using (new EditorGUI.DisabledScope(def.prefab == null))
-                        if (GUILayout.Button(new GUIContent("Fit to Head", "Scale the model to the golfer's head and put it where the game's own " + def.category + " items sit."), EditorStyles.miniButtonLeft))
-                        {
-                            serializedObject.ApplyModifiedProperties();
-                            if (SBGValidator.FitToHead(def, out var scale, out var pos))
-                            {
-                                Undo.RecordObject(def, "Fit to Head");
-                                def.modelScale = scale;
-                                def.headPosition = pos;
-                                EditorUtility.SetDirty(def);
-                            }
-                            serializedObject.Update();
-                            GUIUtility.ExitGUI();
-                        }
-                    if (GUILayout.Button("Reset", EditorStyles.miniButtonRight))
-                    {
-                        it.vector3Value = Vector3.zero;
-                        var ms = serializedObject.FindProperty("modelScale");
-                        if (ms != null) ms.floatValue = 1f;
-                    }
-                    EditorGUILayout.EndHorizontal();
                     continue;
                 }
-                if (it.propertyPath == "ballRotation")
+                if (it.propertyPath == "placementRotation")
                 {
-                    if (((SBGCosmeticDefinition)target).category != SBGCategory.Golfball) continue;
+                    var def = (SBGCosmeticDefinition)target;
+                    if (!SBGCategories.IsPlaceable(def.category)) continue;
                     EditorGUILayout.PropertyField(it, true);
                     DrawRotateButtons(it);
+                    EditorGUILayout.BeginHorizontal();
+                    GUILayout.Space(EditorGUIUtility.labelWidth);
+                    if (SBGCategories.IsHeadSlot(def.category))
+                        using (new EditorGUI.DisabledScope(def.prefab == null))
+                            if (GUILayout.Button(new GUIContent("Fit to Head", "Scale the model to the golfer's head and put it where the game's own " + def.category + " items sit."), EditorStyles.miniButtonLeft))
+                            {
+                                serializedObject.ApplyModifiedProperties();
+                                if (SBGValidator.FitToHead(def, out var scale, out var pos))
+                                {
+                                    Undo.RecordObject(def, "Fit to Head");
+                                    def.modelScale = scale;
+                                    def.placementPosition = pos;
+                                    EditorUtility.SetDirty(def);
+                                }
+                                serializedObject.Update();
+                                GUIUtility.ExitGUI();
+                            }
+                    if (GUILayout.Button(new GUIContent("Reset Placement", "Position and rotation back to 0, Model Scale back to 1."),
+                            SBGCategories.IsHeadSlot(def.category) ? EditorStyles.miniButtonRight : EditorStyles.miniButton))
+                    {
+                        serializedObject.FindProperty("placementPosition").vector3Value = Vector3.zero;
+                        it.vector3Value = Vector3.zero;
+                        serializedObject.FindProperty("modelScale").floatValue = 1f;
+                    }
+                    EditorGUILayout.EndHorizontal();
+                    EditorGUILayout.HelpBox("Tip: 'Preview in Scene', then move (W), rotate (E) or scale (R) the selected model: these fields follow.", MessageType.None);
                     continue;
                 }
                 if (it.propertyPath == "cosmeticId")
@@ -221,7 +224,7 @@ namespace SBGCosmeticsSDK.Editor
             serializedObject.ApplyModifiedProperties();
         }
 
-        /// <summary>Rotate by 90° buttons for the ball's extra rotation (for when you'd rather not fix it in Blender).</summary>
+        /// <summary>Rotate by 90° buttons for Placement Rotation (for when you'd rather not fix it in Blender).</summary>
         private static void DrawRotateButtons(SerializedProperty rot)
         {
             EditorGUILayout.BeginHorizontal();

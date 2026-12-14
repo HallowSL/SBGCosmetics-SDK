@@ -39,10 +39,12 @@ namespace SBGCosmeticsSDK
         public bool autoAlignClub = true;
         [Tooltip("Extra size multiplier for head slots, clubs and golf balls (applied on top of Fit To Game Size).")]
         [Min(0.01f)] public float modelScale = 1f;
-        [Tooltip("Golf ball: extra turn of the model in degrees, around its centre (e.g. so its face looks at the camera). The Rotate buttons add 90°.")]
-        public Vector3 ballRotation;
-        [Tooltip("Head slots: moves the model, in metres on the golfer (after Model Scale). 'Fit to Head' fills this in.")]
-        public Vector3 headPosition;
+        [Tooltip("Head slots, clubs and golf balls: moves the model, in metres (on the golfer's head, in the hand, or from the ball's centre).\nEasiest: 'Preview in Scene', then move it with Unity's Move tool (W). 'Fit to Head' fills this in for head slots.")]
+        [UnityEngine.Serialization.FormerlySerializedAs("headPosition")]
+        public Vector3 placementPosition;
+        [Tooltip("Head slots, clubs and golf balls: turns the model, in degrees (clubs: on top of Auto Align Club).\nEasiest: 'Preview in Scene', then turn it with Unity's Rotate tool (E). The +90° buttons turn it a quarter.")]
+        [UnityEngine.Serialization.FormerlySerializedAs("ballRotation")]
+        public Vector3 placementRotation;
 
         [Header("Head slots")]
         [Tooltip("Default parts this model hides (e.g. a helmet hides Hair and Ears).")]
