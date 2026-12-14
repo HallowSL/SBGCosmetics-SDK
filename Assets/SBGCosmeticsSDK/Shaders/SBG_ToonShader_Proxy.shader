@@ -126,7 +126,9 @@ Shader "Custom/ToonShader"
                 float tint = SAMPLE_TEXTURE2D(_TintMask, sampler_TintMask, i.uv).r;
                 col = lerp(col, col * float3(1.0, 0.85, 0.8), tint * 0.5);
 
-                col += SAMPLE_TEXTURE2D(_EmissiveTex, sampler_EmissiveTex, i.uv).rgb * _Emissive_Color.rgb;
+                // like the plugin in game: a map without a colour glows as painted (the default black map adds nothing)
+                float3 emissiveTint = max(max(_Emissive_Color.r, _Emissive_Color.g), _Emissive_Color.b) < 0.01 ? float3(1, 1, 1) : _Emissive_Color.rgb;
+                col += SAMPLE_TEXTURE2D(_EmissiveTex, sampler_EmissiveTex, i.uv).rgb * emissiveTint;
                 return half4(col, 1); // opaque: previews composite alpha, so never output less than 1
             }
             ENDHLSL
