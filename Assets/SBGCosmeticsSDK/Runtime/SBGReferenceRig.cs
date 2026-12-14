@@ -17,6 +17,9 @@ namespace SBGCosmeticsSDK
         public TextAsset rigJson;
         public bool showMannequin = true;
         public bool showBones = true;
+        [Tooltip("A plain golf club at the game's size in the golfer's right hand, to compare clubs and held items against. Hidden while a custom club or costume is previewed.")]
+        public bool showClub = true;
+        public const string PlaceholderClubName = "SBG_PlaceholderClub";
         public Color boneColor = new Color(1f, 0.75f, 0.1f, 1f);
 
         [System.NonSerialized] private SBGRigData _data;
@@ -44,6 +47,50 @@ namespace SBGCosmeticsSDK
             DestroyImmediate(proxy.gameObject);
 
             if (showMannequin) BuildMannequin(data);
+            if (showClub) EnsurePlaceholderClub();
+        }
+
+        /// <summary>
+        /// The plain club in the right hand (Tool1), built if missing: grip at the origin, shaft along +Z, head towards +Y,
+        /// ~1.12 m long like the game's clubs. Returns null when showClub is off.
+        /// </summary>
+        public Transform EnsurePlaceholderClub()
+        {
+            var hand = Bone("Tool1") ?? Bone("R_Wrist");
+            if (hand == null) return null;
+            var existing = hand.Find(PlaceholderClubName);
+            if (!showClub)
+            {
+                if (existing != null) DestroyImmediate(existing.gameObject);
+                return null;
+            }
+            if (existing != null) return existing;
+
+            var club = new GameObject(PlaceholderClubName).transform;
+            club.SetParent(hand, false);
+            var shader = Shader.Find("Custom/ToonShader") ?? Shader.Find("Universal Render Pipeline/Lit");
+            var metal = new Material(shader) { name = "SBG_ClubMetal", color = new Color(0.75f, 0.77f, 0.8f) };
+            var grip = new Material(shader) { name = "SBG_ClubGrip", color = new Color(0.15f, 0.15f, 0.17f) };
+            const float len = 1.12f;
+            float back = -0.12f * len, tip = back + len; // a bit of handle behind the hand, like the game's clubs
+            Part(club, PrimitiveType.Cylinder, metal, new Vector3(0, 0, (back + tip) * 0.5f), Quaternion.Euler(90, 0, 0), new Vector3(0.022f, len * 0.5f, 0.022f));
+            Part(club, PrimitiveType.Cylinder, grip, new Vector3(0, 0, back + 0.14f), Quaternion.Euler(90, 0, 0), new Vector3(0.034f, 0.14f, 0.034f));
+            Part(club, PrimitiveType.Cube, metal, new Vector3(0, 0.045f, tip), Quaternion.identity, new Vector3(0.035f, 0.11f, 0.07f));
+            foreach (var t in club.GetComponentsInChildren<Transform>(true)) t.gameObject.hideFlags = HideFlags.DontSaveInBuild;
+            return club;
+        }
+
+        private static void Part(Transform parent, PrimitiveType type, Material mat, Vector3 pos, Quaternion rot, Vector3 scale)
+        {
+            var go = GameObject.CreatePrimitive(type);
+            var col = go.GetComponent<Collider>();
+            if (col != null) DestroyImmediate(col);
+            go.name = type == PrimitiveType.Cube ? "Head" : "Shaft";
+            go.transform.SetParent(parent, false);
+            go.transform.localPosition = pos;
+            go.transform.localRotation = rot;
+            go.transform.localScale = scale;
+            go.GetComponent<MeshRenderer>().sharedMaterial = mat;
         }
 
         public void ResetPose()

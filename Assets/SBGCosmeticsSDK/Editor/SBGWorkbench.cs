@@ -59,6 +59,9 @@ namespace SBGCosmeticsSDK.Editor
                 Undo.DestroyObjectImmediate(cp.gameObject);
             var geo = rig.transform.Find("Geometry");
             if (geo != null) geo.gameObject.SetActive(true);
+            // the plain club: hidden while a custom club or a costume (which has its own hands) is shown
+            var placeholder = rig.EnsurePlaceholderClub();
+            if (placeholder != null) placeholder.gameObject.SetActive(d.category != SBGCategory.Club && d.category != SBGCategory.Costume);
 
             if (d.prefab == null && !SBGCategories.IsFaceFeature(d.category)) { Debug.LogWarning("[SBG SDK] Nothing to preview: no prefab."); return; }
             GameObject inst = null;
@@ -97,9 +100,24 @@ namespace SBGCosmeticsSDK.Editor
                 }
                 case SBGCategory.Club:
                 {
+                    // placed and sized exactly like the plugin does in game: S * (R * (p - center) + offset)
                     var hand = rig.Bone("Tool1") ?? rig.Bone("R_Wrist");
-                    inst = (GameObject)PrefabUtility.InstantiatePrefab(d.prefab, hand);
-                    inst.name = PreviewName;
+                    var holder = new GameObject(PreviewName);
+                    holder.transform.SetParent(hand, false);
+                    holder.transform.localScale = d.prefab.transform.localScale * SBGValidator.FinalModelScale(d);
+                    var model = (GameObject)PrefabUtility.InstantiatePrefab(d.prefab, holder.transform);
+                    if (SBGValidator.ClubAlignment(d, out var rot, out var center, out var offset))
+                    {
+                        model.transform.localRotation = rot;
+                        model.transform.localPosition = rot * -center + offset;
+                    }
+                    else
+                    {
+                        model.transform.localRotation = Quaternion.identity;
+                        model.transform.localPosition = Vector3.zero;
+                    }
+                    model.transform.localScale = Vector3.one;
+                    inst = holder;
                     break;
                 }
                 case SBGCategory.Golfball:

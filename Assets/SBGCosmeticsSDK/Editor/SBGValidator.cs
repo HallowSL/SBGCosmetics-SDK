@@ -301,26 +301,20 @@ namespace SBGCosmeticsSDK.Editor
             return c.magnitude > 1e-4f ? c : Vector3.zero;
         }
 
+        /// <summary>
+        /// The model's size: world space with the root at the origin, unrotated, root scale applied.
+        /// Measured from the actual vertices (skinned meshes in their posed shape), not renderer bounds: a skinned
+        /// mesh's bounds box can be far off, e.g. 100x too big when the mesh object is scaled 100 (cm FBX exports).
+        /// </summary>
         public static Bounds Bounds(GameObject go)
         {
-            var rs = go.GetComponentsInChildren<Renderer>(true);
-            if (rs.Length == 0) return new Bounds();
-            // hidden, unsaved copy: never shows up in the Hierarchy/Inspector (deleting a visible one confused the Inspector)
-            var inst = Object.Instantiate(go);
-            foreach (var t in inst.GetComponentsInChildren<Transform>(true)) t.gameObject.hideFlags = HideFlags.HideAndDontSave;
-            try
-            {
-                inst.transform.position = Vector3.zero;
-                inst.transform.rotation = Quaternion.identity;
-                var b = new Bounds();
-                bool first = true;
-                foreach (var r in inst.GetComponentsInChildren<Renderer>(true))
-                {
-                    if (first) { b = r.bounds; first = false; } else b.Encapsulate(r.bounds);
-                }
-                return b;
-            }
-            finally { Object.DestroyImmediate(inst); }
+            if (go == null || go.GetComponentsInChildren<Renderer>(true).Length == 0) return new Bounds();
+            var pts = RootSpacePoints(go);
+            if (pts.Count == 0) return new Bounds();
+            var rs = go.transform.localScale;
+            var b = new Bounds(Vector3.Scale(rs, pts[0]), Vector3.zero);
+            for (int i = 1; i < pts.Count; i++) b.Encapsulate(Vector3.Scale(rs, pts[i]));
+            return b;
         }
     }
 }
