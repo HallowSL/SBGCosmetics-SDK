@@ -121,10 +121,19 @@ namespace SBGCosmeticsSDK.Editor
                     break;
                 }
                 case SBGCategory.Golfball:
-                    inst = (GameObject)PrefabUtility.InstantiatePrefab(d.prefab);
-                    inst.name = PreviewName;
-                    inst.transform.position = new Vector3(0.6f, 0.15f, 0.4f);
+                {
+                    // placed and sized like the plugin does in game: S * (R * (p - center))
+                    var holder = new GameObject(PreviewName);
+                    holder.transform.position = new Vector3(0.6f, 0.15f, 0.4f);
+                    holder.transform.localScale = d.prefab.transform.localScale * SBGValidator.FinalModelScale(d);
+                    var model = (GameObject)PrefabUtility.InstantiatePrefab(d.prefab, holder.transform);
+                    var rot = Quaternion.Euler(d.ballRotation);
+                    model.transform.localRotation = rot;
+                    model.transform.localPosition = rot * -SBGValidator.ModelCenter(d);
+                    model.transform.localScale = Vector3.one;
+                    inst = holder;
                     break;
+                }
                 default:
                     if (SBGCategories.IsFaceFeature(d.category)) { Selection.activeObject = d.faceTexture; return; }
                     inst = (GameObject)PrefabUtility.InstantiatePrefab(d.prefab, rig.HeadCosmeticsRoot ?? rig.transform);
@@ -174,6 +183,7 @@ namespace SBGCosmeticsSDK.Editor
                 {
                     subject = Object.Instantiate(d.prefab, root.transform);
                     foreach (var a in subject.GetComponentsInChildren<Animator>(true)) a.enabled = false;
+                    if (d.category == SBGCategory.Golfball) subject.transform.localRotation = Quaternion.Euler(d.ballRotation) * subject.transform.localRotation;
                 }
                 foreach (var t in root.GetComponentsInChildren<Transform>(true)) t.gameObject.layer = layer;
 

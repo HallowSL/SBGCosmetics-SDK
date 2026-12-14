@@ -173,6 +173,13 @@ namespace SBGCosmeticsSDK.Editor
                 if (it.propertyPath == "m_Script") continue;
                 if (!isCostume && it.propertyPath == "costume") continue;
                 if (isCostume && it.propertyPath == "variations") continue;
+                if (it.propertyPath == "ballRotation")
+                {
+                    if (((SBGCosmeticDefinition)target).category != SBGCategory.Golfball) continue;
+                    EditorGUILayout.PropertyField(it, true);
+                    DrawRotateButtons(it);
+                    continue;
+                }
                 if (it.propertyPath == "cosmeticId")
                 {
                     // always [author].[display name]: shown, not editable
@@ -182,6 +189,20 @@ namespace SBGCosmeticsSDK.Editor
                 EditorGUILayout.PropertyField(it, true);
             }
             serializedObject.ApplyModifiedProperties();
+        }
+
+        /// <summary>Rotate by 90° buttons for the ball's extra rotation (for when you'd rather not fix it in Blender).</summary>
+        private static void DrawRotateButtons(SerializedProperty rot)
+        {
+            EditorGUILayout.BeginHorizontal();
+            GUILayout.Space(EditorGUIUtility.labelWidth);
+            var v = rot.vector3Value;
+            float Wrap(float a) { a %= 360f; return a < 0f ? a + 360f : a; }
+            if (GUILayout.Button("X +90°", EditorStyles.miniButtonLeft)) rot.vector3Value = new Vector3(Wrap(v.x + 90f), v.y, v.z);
+            if (GUILayout.Button("Y +90°", EditorStyles.miniButtonMid)) rot.vector3Value = new Vector3(v.x, Wrap(v.y + 90f), v.z);
+            if (GUILayout.Button("Z +90°", EditorStyles.miniButtonMid)) rot.vector3Value = new Vector3(v.x, v.y, Wrap(v.z + 90f));
+            if (GUILayout.Button("Reset", EditorStyles.miniButtonRight)) rot.vector3Value = Vector3.zero;
+            EditorGUILayout.EndHorizontal();
         }
 
         /// <summary>The variation dots the game will draw for this cosmetic (Menu Color of each variation).</summary>

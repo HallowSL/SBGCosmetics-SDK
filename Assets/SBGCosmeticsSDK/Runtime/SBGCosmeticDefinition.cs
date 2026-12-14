@@ -39,6 +39,8 @@ namespace SBGCosmeticsSDK
         public bool autoAlignClub = true;
         [Tooltip("Extra size multiplier for head slots, clubs and golf balls (applied on top of Fit To Game Size).")]
         [Min(0.01f)] public float modelScale = 1f;
+        [Tooltip("Golf ball: extra turn of the model in degrees, around its centre (e.g. so its face looks at the camera). The Rotate buttons add 90°.")]
+        public Vector3 ballRotation;
 
         [Header("Head slots")]
         [Tooltip("Default parts this model hides (e.g. a helmet hides Hair and Ears).")]

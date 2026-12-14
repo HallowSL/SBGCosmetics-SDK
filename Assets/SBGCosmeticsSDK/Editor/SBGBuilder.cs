@@ -212,6 +212,11 @@ namespace SBGCosmeticsSDK.Editor
                 j["modelRotation"] = F(rot.x, rot.y, rot.z, rot.w);
                 j["modelOffset"] = F(gripOffset.x, gripOffset.y, gripOffset.z);
             }
+            else if (d.category == SBGCategory.Golfball && d.ballRotation != Vector3.zero)
+            {
+                var q = Quaternion.Euler(d.ballRotation); // turned around the ball's centre (modelCenter)
+                j["modelRotation"] = F(q.x, q.y, q.z, q.w);
+            }
 
             if (SBGCategories.IsHeadSlot(d.category))
             {
