@@ -164,8 +164,12 @@ namespace SBGCosmeticsSDK.Editor
             }
 
             foreach (var row in d.materials.Where(m => m != null && m.material != null))
+            {
                 if (row.shader == SBGShaderMode.Custom && string.IsNullOrWhiteSpace(row.customShader))
                     E($"Material '{row.material.name}' uses Custom shader mode without a shader name.", row.material);
+                if (row.KeptOnLit)
+                    I($"Material '{row.material.name}' is transparent, so it's built with the game's Lit shader instead of Toon (the toon shader is always solid).", row.material);
+            }
 
             for (int i = 0; i < d.variations.Count; i++)
                 if (d.variations[i] != null && d.variations[i].texture == null && d.variations[i].tint == Color.white)

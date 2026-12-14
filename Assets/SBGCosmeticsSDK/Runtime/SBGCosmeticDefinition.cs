@@ -91,6 +91,7 @@ namespace SBGCosmeticsSDK
         private static SBGShaderMode DefaultMode(Material m)
         {
             var n = m.shader != null ? m.shader.name : "";
+            if (SBGMaterialRow.IsTransparentLit(m)) return SBGShaderMode.Lit; // the game's toon shader can't be see-through
             if (n == "Custom/ToonShader" || n.StartsWith("Universal Render Pipeline/Lit") || n == "Standard" || n.StartsWith("Universal Render Pipeline/Simple Lit"))
                 return SBGShaderMode.Toon;
             return SBGShaderMode.Keep;

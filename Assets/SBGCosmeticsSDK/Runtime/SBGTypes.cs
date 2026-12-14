@@ -78,8 +78,21 @@ namespace SBGCosmeticsSDK
         [Range(0f, 10f)] public float emissionStrength = 1f;
         [SerializeField, HideInInspector] internal bool initialized;
 
+        /// <summary>A URP Lit / Simple Lit material set to Surface Type: Transparent (glass, visors, bubbles).</summary>
+        public static bool IsTransparentLit(Material m)
+        {
+            if (m == null || m.shader == null) return false;
+            var n = m.shader.name;
+            return (n.StartsWith("Universal Render Pipeline/Lit") || n.StartsWith("Universal Render Pipeline/Simple Lit"))
+                   && m.HasProperty("_Surface") && m.GetFloat("_Surface") > 0.5f;
+        }
+
+        /// <summary>True when Toon is picked for a transparent Lit material: it's built as Lit, since the game's toon shader is always solid.</summary>
+        public bool KeptOnLit => shader == SBGShaderMode.Toon && IsTransparentLit(material);
+
         public string ResolveShader()
         {
+            if (KeptOnLit) return "Lit";
             switch (shader)
             {
                 case SBGShaderMode.Lit: return "Lit";
