@@ -94,8 +94,13 @@ namespace SBGCosmeticsSDK.Editor
                 loaded.Add(mb);
 
                 EditorUtility.DisplayProgressBar("SBG Cosmetics", "Loading the golfer from the game…", 0.5f);
-                var path = mb.GetAllAssetNames().FirstOrDefault(n => n.EndsWith(ManagerPrefab));
-                if (path == null) { Debug.LogWarning("[SBG SDK] The game's bundle has changed: no Game manager prefab."); return false; }
+                var names = mb.GetAllAssetNames();
+                var path = names.FirstOrDefault(n => n.EndsWith(ManagerPrefab, System.StringComparison.OrdinalIgnoreCase));
+                if (path == null)
+                {
+                    Debug.LogWarning("[SBG SDK] The game's bundle has changed: no Game manager prefab. It has: " + string.Join(", ", names.Take(20)));
+                    return false;
+                }
                 mb.LoadAsset<GameObject>(path); // pulls in the player prefabs it references
 
                 var golfer = Resources.FindObjectsOfTypeAll<Transform>()
