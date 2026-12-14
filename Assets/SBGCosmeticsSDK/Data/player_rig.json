@@ -1,0 +1,2637 @@
+{
+  "game": "Super Battle Golf",
+  "version": "1.5.0",
+  "unity": "6000.3.27f2",
+  "skeleton": [
+    {
+      "name": "Bones",
+      "parent": null,
+      "path": "Bones",
+      "pos": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Root",
+      "parent": "Bones",
+      "path": "Bones/Root",
+      "pos": [
+        -1.110223E-16,
+        0.8443948,
+        -0.0379124321
+      ],
+      "rot": [
+        0.011017682,
+        0.0,
+        0.0,
+        0.9999393
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "L_Thigh",
+      "parent": "Root",
+      "path": "Bones/Root/L_Thigh",
+      "pos": [
+        -0.0915226042,
+        -0.0409700125,
+        -0.009286044
+      ],
+      "rot": [
+        0.505895734,
+        -0.494238645,
+        0.5267406,
+        -0.471531481
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "L_Knee",
+      "parent": "L_Thigh",
+      "path": "Bones/Root/L_Thigh/L_Knee",
+      "pos": [
+        0.2777843,
+        8.146279E-13,
+        9.03471742E-13
+      ],
+      "rot": [
+        1.10428012E-07,
+        -1.86510434E-08,
+        0.03474999,
+        0.999396
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "L_Ankle",
+      "parent": "L_Knee",
+      "path": "Bones/Root/L_Thigh/L_Knee/L_Ankle",
+      "pos": [
+        0.338681221,
+        -8.772011E-13,
+        -9.24455E-13
+      ],
+      "rot": [
+        -0.008326319,
+        -0.00614918629,
+        -0.0130094392,
+        0.999861836
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "L_Toe",
+      "parent": "L_Ankle",
+      "path": "Bones/Root/L_Thigh/L_Knee/L_Ankle/L_Toe",
+      "pos": [
+        0.07619329,
+        -0.166629732,
+        1.40329E-11
+      ],
+      "rot": [
+        0.000101309131,
+        -0.00010130908,
+        -0.7071068,
+        0.7071068
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "L_Toe_End",
+      "parent": "L_Toe",
+      "path": "Bones/Root/L_Thigh/L_Knee/L_Ankle/L_Toe/L_Toe_End",
+      "pos": [
+        0.076056,
+        4.371503E-15,
+        -1.2490009E-16
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Left Foot Center",
+      "parent": "L_Ankle",
+      "path": "Bones/Root/L_Thigh/L_Knee/L_Ankle/Left Foot Center",
+      "pos": [
+        0.187,
+        -0.077,
+        0.0
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "R_Thigh",
+      "parent": "Root",
+      "path": "Bones/Root/R_Thigh",
+      "pos": [
+        0.0915226042,
+        -0.0409700125,
+        -0.009286044
+      ],
+      "rot": [
+        0.471531957,
+        0.526741147,
+        0.4942382,
+        0.505895257
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "R_Knee",
+      "parent": "R_Thigh",
+      "path": "Bones/Root/R_Thigh/R_Knee",
+      "pos": [
+        -0.2777843,
+        -8.95193641E-13,
+        -9.286183E-13
+      ],
+      "rot": [
+        2.20854332E-07,
+        -3.72537947E-08,
+        0.03474991,
+        0.9993961
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "R_Ankle",
+      "parent": "R_Knee",
+      "path": "Bones/Root/R_Thigh/R_Knee/R_Ankle",
+      "pos": [
+        -0.338681221,
+        -3.79889968E-08,
+        6.081783E-08
+      ],
+      "rot": [
+        -0.00776112359,
+        -0.00742897531,
+        -0.01299526,
+        0.999857843
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "R_Toe",
+      "parent": "R_Ankle",
+      "path": "Bones/Root/R_Thigh/R_Knee/R_Ankle/R_Toe",
+      "pos": [
+        -0.07619328,
+        0.166629657,
+        -1.17239618E-09
+      ],
+      "rot": [
+        -0.00175493734,
+        0.0010188,
+        -0.7071056,
+        0.7071051
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "R_Toe_End",
+      "parent": "R_Toe",
+      "path": "Bones/Root/R_Thigh/R_Knee/R_Ankle/R_Toe/R_Toe_End",
+      "pos": [
+        -0.076056,
+        -2.91034414E-08,
+        4.34304951E-07
+      ],
+      "rot": [
+        0.0008340606,
+        4.439584E-06,
+        9.989037E-09,
+        0.999999642
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Right Foot Center",
+      "parent": "R_Ankle",
+      "path": "Bones/Root/R_Thigh/R_Knee/R_Ankle/Right Foot Center",
+      "pos": [
+        -0.187,
+        0.077,
+        0.0
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Spine1",
+      "parent": "Root",
+      "path": "Bones/Root/Spine1",
+      "pos": [
+        2.220446E-16,
+        0.07637743,
+        -0.00323642441
+      ],
+      "rot": [
+        -0.011017682,
+        0.0,
+        0.0,
+        0.9999393
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Spine2",
+      "parent": "Spine1",
+      "path": "Bones/Root/Spine1/Spine2",
+      "pos": [
+        -2.94667E-17,
+        0.07937606,
+        -0.0009147428
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Chest",
+      "parent": "Spine2",
+      "path": "Bones/Root/Spine1/Spine2/Chest",
+      "pos": [
+        1.33890453E-24,
+        0.0689589754,
+        -0.00453244941
+      ],
+      "rot": [
+        0.0015030558,
+        0.0,
+        0.0,
+        0.999998868
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "L_Clav",
+      "parent": "Chest",
+      "path": "Bones/Root/Spine1/Spine2/Chest/L_Clav",
+      "pos": [
+        -0.0348424129,
+        0.110782348,
+        -0.0244206656
+      ],
+      "rot": [
+        -0.01617783,
+        0.00116615987,
+        0.9996521,
+        0.0208010674
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "L_Shoulder",
+      "parent": "L_Clav",
+      "path": "Bones/Root/Spine1/Spine2/Chest/L_Clav/L_Shoulder",
+      "pos": [
+        0.111556634,
+        0.0254142713,
+        0.006456365
+      ],
+      "rot": [
+        -0.00705071772,
+        -0.0361612365,
+        0.3170005,
+        0.9477095
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "L_Forearm",
+      "parent": "L_Shoulder",
+      "path": "Bones/Root/Spine1/Spine2/Chest/L_Clav/L_Shoulder/L_Forearm",
+      "pos": [
+        0.232325539,
+        -1.08293079E-07,
+        -7.868706E-14
+      ],
+      "rot": [
+        -6.85978648E-07,
+        -0.364049524,
+        1.79023072E-08,
+        0.9313796
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "L_Wrist",
+      "parent": "L_Forearm",
+      "path": "Bones/Root/Spine1/Spine2/Chest/L_Clav/L_Shoulder/L_Forearm/L_Wrist",
+      "pos": [
+        0.2032437,
+        3.191447E-12,
+        -5.703771E-14
+      ],
+      "rot": [
+        -0.2668013,
+        -0.0859082639,
+        0.0884771,
+        0.9558288
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "L_Index1",
+      "parent": "L_Wrist",
+      "path": "Bones/Root/Spine1/Spine2/Chest/L_Clav/L_Shoulder/L_Forearm/L_Wrist/L_Index1",
+      "pos": [
+        0.102535248,
+        0.009006125,
+        0.0322345048
+      ],
+      "rot": [
+        -0.1346854,
+        -0.217302322,
+        0.153201461,
+        0.9545517
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "L_Index2",
+      "parent": "L_Index1",
+      "path": "Bones/Root/Spine1/Spine2/Chest/L_Clav/L_Shoulder/L_Forearm/L_Wrist/L_Index1/L_Index2",
+      "pos": [
+        0.0387625135,
+        -2.34491225E-07,
+        -6.729088E-05
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        0.15741989,
+        0.9875318
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "L_Index3",
+      "parent": "L_Index2",
+      "path": "Bones/Root/Spine1/Spine2/Chest/L_Clav/L_Shoulder/L_Forearm/L_Wrist/L_Index1/L_Index2/L_Index3",
+      "pos": [
+        0.0269157328,
+        5.948395E-08,
+        2.85856149E-05
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        0.143890917,
+        0.989593565
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "L_Index4",
+      "parent": "L_Index3",
+      "path": "Bones/Root/Spine1/Spine2/Chest/L_Clav/L_Shoulder/L_Forearm/L_Wrist/L_Index1/L_Index2/L_Index3/L_Index4",
+      "pos": [
+        -0.0274662171,
+        1.14861933E-07,
+        -7.64052E-10
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "L_Middle1",
+      "parent": "L_Wrist",
+      "path": "Bones/Root/Spine1/Spine2/Chest/L_Clav/L_Shoulder/L_Forearm/L_Wrist/L_Middle1",
+      "pos": [
+        0.112786941,
+        0.00573392538,
+        -0.00158150482
+      ],
+      "rot": [
+        -0.0339145958,
+        -0.0188275352,
+        0.145312086,
+        0.988625169
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "L_Middle2",
+      "parent": "L_Middle1",
+      "path": "Bones/Root/Spine1/Spine2/Chest/L_Clav/L_Shoulder/L_Forearm/L_Wrist/L_Middle1/L_Middle2",
+      "pos": [
+        0.0339255072,
+        2.93098879E-14,
+        1.110223E-15
+      ],
+      "rot": [
+        4.20049E-05,
+        -0.000165055666,
+        0.24662818,
+        0.9691102
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "L_Middle3",
+      "parent": "L_Middle2",
+      "path": "Bones/Root/Spine1/Spine2/Chest/L_Clav/L_Shoulder/L_Forearm/L_Wrist/L_Middle1/L_Middle2/L_Middle3",
+      "pos": [
+        0.03440268,
+        7.771561E-16,
+        -1.17187028E-05
+      ],
+      "rot": [
+        3.979738E-05,
+        0.0001656018,
+        0.233666927,
+        0.972316742
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "L_Middle4",
+      "parent": "L_Middle3",
+      "path": "Bones/Root/Spine1/Spine2/Chest/L_Clav/L_Shoulder/L_Forearm/L_Wrist/L_Middle1/L_Middle2/L_Middle3/L_Middle4",
+      "pos": [
+        -0.0268879477,
+        -1.88682741E-08,
+        -3.26128013E-16
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "L_Pinky1",
+      "parent": "L_Wrist",
+      "path": "Bones/Root/Spine1/Spine2/Chest/L_Clav/L_Shoulder/L_Forearm/L_Wrist/L_Pinky1",
+      "pos": [
+        0.101133421,
+        0.007101123,
+        -0.0683108941
+      ],
+      "rot": [
+        0.109842226,
+        0.212998137,
+        0.191256762,
+        0.951833665
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "L_Pinky2",
+      "parent": "L_Pinky1",
+      "path": "Bones/Root/Spine1/Spine2/Chest/L_Clav/L_Shoulder/L_Forearm/L_Wrist/L_Pinky1/L_Pinky2",
+      "pos": [
+        0.025982447,
+        1.48769885E-14,
+        1.55431223E-15
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        0.207635015,
+        0.9782064
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "L_Pinky3",
+      "parent": "L_Pinky2",
+      "path": "Bones/Root/Spine1/Spine2/Chest/L_Clav/L_Shoulder/L_Forearm/L_Wrist/L_Pinky1/L_Pinky2/L_Pinky3",
+      "pos": [
+        0.0225163475,
+        2.6423308E-14,
+        -1.77635684E-15
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        0.125358462,
+        0.9921115
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "L_Pinky4",
+      "parent": "L_Pinky3",
+      "path": "Bones/Root/Spine1/Spine2/Chest/L_Clav/L_Shoulder/L_Forearm/L_Wrist/L_Pinky1/L_Pinky2/L_Pinky3/L_Pinky4",
+      "pos": [
+        -0.0207319558,
+        -2.220446E-16,
+        1.44328993E-15
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "L_Ring1",
+      "parent": "L_Wrist",
+      "path": "Bones/Root/Spine1/Spine2/Chest/L_Clav/L_Shoulder/L_Forearm/L_Wrist/L_Ring1",
+      "pos": [
+        0.110122964,
+        0.006547171,
+        -0.03770911
+      ],
+      "rot": [
+        0.06132577,
+        0.112380646,
+        0.200790435,
+        0.9712327
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "L_Ring2",
+      "parent": "L_Ring1",
+      "path": "Bones/Root/Spine1/Spine2/Chest/L_Clav/L_Shoulder/L_Forearm/L_Wrist/L_Ring1/L_Ring2",
+      "pos": [
+        0.0321487635,
+        2.81996648E-14,
+        -1.44328993E-15
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        0.23656635,
+        0.9716154
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "L_Ring3",
+      "parent": "L_Ring2",
+      "path": "Bones/Root/Spine1/Spine2/Chest/L_Clav/L_Shoulder/L_Forearm/L_Wrist/L_Ring1/L_Ring2/L_Ring3",
+      "pos": [
+        0.0332691073,
+        -5.70396537E-07,
+        1.26761261E-05
+      ],
+      "rot": [
+        6.847961E-05,
+        0.000802499359,
+        0.0850238949,
+        0.9963786
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "L_Ring4",
+      "parent": "L_Ring3",
+      "path": "Bones/Root/Spine1/Spine2/Chest/L_Clav/L_Shoulder/L_Forearm/L_Wrist/L_Ring1/L_Ring2/L_Ring3/L_Ring4",
+      "pos": [
+        -0.0218107849,
+        -1.110223E-15,
+        -5.551115E-17
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "L_Thumb1",
+      "parent": "L_Wrist",
+      "path": "Bones/Root/Spine1/Spine2/Chest/L_Clav/L_Shoulder/L_Forearm/L_Wrist/L_Thumb1",
+      "pos": [
+        0.0135719869,
+        0.0195648577,
+        0.040575698
+      ],
+      "rot": [
+        0.722426653,
+        0.4964707,
+        0.09352852,
+        -0.472090155
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "L_Thumb2",
+      "parent": "L_Thumb1",
+      "path": "Bones/Root/Spine1/Spine2/Chest/L_Clav/L_Shoulder/L_Forearm/L_Wrist/L_Thumb1/L_Thumb2",
+      "pos": [
+        0.03572589,
+        -6.3768435E-15,
+        2.47579734E-14
+      ],
+      "rot": [
+        -0.112833723,
+        -0.06898498,
+        0.272235155,
+        0.953099
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "L_Thumb3",
+      "parent": "L_Thumb2",
+      "path": "Bones/Root/Spine1/Spine2/Chest/L_Clav/L_Shoulder/L_Forearm/L_Wrist/L_Thumb1/L_Thumb2/L_Thumb3",
+      "pos": [
+        0.03765059,
+        1.09801057E-13,
+        -3.225198E-14
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        0.150496662,
+        0.988610566
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "L_Thumb4",
+      "parent": "L_Thumb3",
+      "path": "Bones/Root/Spine1/Spine2/Chest/L_Clav/L_Shoulder/L_Forearm/L_Wrist/L_Thumb1/L_Thumb2/L_Thumb3/L_Thumb4",
+      "pos": [
+        0.03328844,
+        5.03227E-17,
+        -1.04957547E-16
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Tool2",
+      "parent": "L_Wrist",
+      "path": "Bones/Root/Spine1/Spine2/Chest/L_Clav/L_Shoulder/L_Forearm/L_Wrist/Tool2",
+      "pos": [
+        0.08795005,
+        0.0857281238,
+        4.19191366E-07
+      ],
+      "rot": [
+        1.23906091E-07,
+        -1.16396109E-06,
+        1.0,
+        7.16512943E-07
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Neck",
+      "parent": "Chest",
+      "path": "Bones/Root/Spine1/Spine2/Chest/Neck",
+      "pos": [
+        -6.01461949E-17,
+        0.136236653,
+        -0.03317119
+      ],
+      "rot": [
+        0.017530391,
+        0.0,
+        0.0,
+        0.999846339
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Head",
+      "parent": "Neck",
+      "path": "Bones/Root/Spine1/Spine2/Chest/Neck/Head",
+      "pos": [
+        1.36578147E-16,
+        0.07259886,
+        -0.0102644339
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "ExpressionTexturePlacement",
+      "parent": "Head",
+      "path": "Bones/Root/Spine1/Spine2/Chest/Neck/Head/ExpressionTexturePlacement",
+      "pos": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Head Cosmetics Root",
+      "parent": "Head",
+      "path": "Bones/Root/Spine1/Spine2/Chest/Neck/Head/Head Cosmetics Root",
+      "pos": [
+        0.0,
+        -1.274265,
+        0.133762568
+      ],
+      "rot": [
+        -0.0190331955,
+        0.0,
+        0.0,
+        0.999818861
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Face Plane",
+      "parent": "Head Cosmetics Root",
+      "path": "Bones/Root/Spine1/Spine2/Chest/Neck/Head/Head Cosmetics Root/Face Plane",
+      "pos": [
+        0.0,
+        0.0,
+        0.002
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Player Voice Chat VFX(Clone) (pooled)",
+      "parent": "Head",
+      "path": "Bones/Root/Spine1/Spine2/Chest/Neck/Head/Player Voice Chat VFX(Clone) (pooled)",
+      "pos": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.999999762,
+        1.0,
+        0.99999994
+      ]
+    },
+    {
+      "name": "Mouth Voice Lines",
+      "parent": "Player Voice Chat VFX(Clone) (pooled)",
+      "path": "Bones/Root/Spine1/Spine2/Chest/Neck/Head/Player Voice Chat VFX(Clone) (pooled)/Mouth Voice Lines",
+      "pos": [
+        0.0,
+        0.12,
+        0.285
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Head Voice Lines",
+      "parent": "Player Voice Chat VFX(Clone) (pooled)",
+      "path": "Bones/Root/Spine1/Spine2/Chest/Neck/Head/Player Voice Chat VFX(Clone) (pooled)/Head Voice Lines",
+      "pos": [
+        0.0,
+        0.2,
+        0.0
+      ],
+      "rot": [
+        -0.252762169,
+        -0.3617607,
+        -0.08766683,
+        0.8930594
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "R_Clav",
+      "parent": "Chest",
+      "path": "Bones/Root/Spine1/Spine2/Chest/R_Clav",
+      "pos": [
+        0.0348424166,
+        0.110782355,
+        -0.0244206656
+      ],
+      "rot": [
+        -0.0208010674,
+        0.9996521,
+        -0.00116615987,
+        -0.01617783
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "R_Shoulder",
+      "parent": "R_Clav",
+      "path": "Bones/Root/Spine1/Spine2/Chest/R_Clav/R_Shoulder",
+      "pos": [
+        -0.111556627,
+        -0.0254142825,
+        -0.00645636441
+      ],
+      "rot": [
+        -0.00705071772,
+        -0.0361612365,
+        0.3170005,
+        0.9477095
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "R_Forearm",
+      "parent": "R_Shoulder",
+      "path": "Bones/Root/Spine1/Spine2/Chest/R_Clav/R_Shoulder/R_Forearm",
+      "pos": [
+        -0.232325539,
+        3.19344551E-12,
+        -6.869505E-14
+      ],
+      "rot": [
+        4.53483077E-18,
+        -0.364049524,
+        1.36425244E-18,
+        0.9313796
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "R_Wrist",
+      "parent": "R_Forearm",
+      "path": "Bones/Root/Spine1/Spine2/Chest/R_Clav/R_Shoulder/R_Forearm/R_Wrist",
+      "pos": [
+        -0.2032437,
+        -3.191225E-12,
+        5.8009153E-15
+      ],
+      "rot": [
+        -0.2668013,
+        -0.0859082639,
+        0.0884771,
+        0.9558288
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "R_Index1",
+      "parent": "R_Wrist",
+      "path": "Bones/Root/Spine1/Spine2/Chest/R_Clav/R_Shoulder/R_Forearm/R_Wrist/R_Index1",
+      "pos": [
+        -0.102535337,
+        -0.009006646,
+        -0.03223475
+      ],
+      "rot": [
+        -0.134685874,
+        -0.217302337,
+        0.153201908,
+        0.9545516
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "R_Index2",
+      "parent": "R_Index1",
+      "path": "Bones/Root/Spine1/Spine2/Chest/R_Clav/R_Shoulder/R_Forearm/R_Wrist/R_Index1/R_Index2",
+      "pos": [
+        -0.0387610979,
+        2.797762E-14,
+        -5.259052E-10
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        0.15741989,
+        0.9875318
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "R_Index3",
+      "parent": "R_Index2",
+      "path": "Bones/Root/Spine1/Spine2/Chest/R_Clav/R_Shoulder/R_Forearm/R_Wrist/R_Index1/R_Index2/R_Index3",
+      "pos": [
+        -0.026916096,
+        -2.220446E-16,
+        2.97710523E-10
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        0.143890917,
+        0.989593565
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "R_Index4",
+      "parent": "R_Index3",
+      "path": "Bones/Root/Spine1/Spine2/Chest/R_Clav/R_Shoulder/R_Forearm/R_Wrist/R_Index1/R_Index2/R_Index3/R_Index4",
+      "pos": [
+        -0.03329006,
+        0.0,
+        0.0
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "R_Middle1",
+      "parent": "R_Wrist",
+      "path": "Bones/Root/Spine1/Spine2/Chest/R_Clav/R_Shoulder/R_Forearm/R_Wrist/R_Middle1",
+      "pos": [
+        -0.112786412,
+        -0.00573422341,
+        0.00158127421
+      ],
+      "rot": [
+        -0.0339151733,
+        -0.018827524,
+        0.145312458,
+        0.9886251
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "R_Middle2",
+      "parent": "R_Middle1",
+      "path": "Bones/Root/Spine1/Spine2/Chest/R_Clav/R_Shoulder/R_Forearm/R_Wrist/R_Middle1/R_Middle2",
+      "pos": [
+        -0.0339261964,
+        -1.32735432E-08,
+        2.29829877E-10
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        0.24662818,
+        0.9691102
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "R_Middle3",
+      "parent": "R_Middle2",
+      "path": "Bones/Root/Spine1/Spine2/Chest/R_Clav/R_Shoulder/R_Forearm/R_Wrist/R_Middle1/R_Middle2/R_Middle3",
+      "pos": [
+        -0.0344030969,
+        -2.26177391E-07,
+        -2.29829933E-10
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        0.233666927,
+        0.972316742
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "R_Middle4",
+      "parent": "R_Middle3",
+      "path": "Bones/Root/Spine1/Spine2/Chest/R_Clav/R_Shoulder/R_Forearm/R_Wrist/R_Middle1/R_Middle2/R_Middle3/R_Middle4",
+      "pos": [
+        -0.0309658609,
+        3.946496E-17,
+        8.63567E-17
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "R_Pinky1",
+      "parent": "R_Wrist",
+      "path": "Bones/Root/Spine1/Spine2/Chest/R_Clav/R_Shoulder/R_Forearm/R_Wrist/R_Pinky1",
+      "pos": [
+        -0.101133563,
+        -0.007101492,
+        0.06831068
+      ],
+      "rot": [
+        0.109841585,
+        0.212998226,
+        0.191256985,
+        0.951833665
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "R_Pinky2",
+      "parent": "R_Pinky1",
+      "path": "Bones/Root/Spine1/Spine2/Chest/R_Clav/R_Shoulder/R_Forearm/R_Wrist/R_Pinky1/R_Pinky2",
+      "pos": [
+        -0.0259824488,
+        -4.915609E-09,
+        -2.00039E-09
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        0.207635015,
+        0.9782064
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "R_Pinky3",
+      "parent": "R_Pinky2",
+      "path": "Bones/Root/Spine1/Spine2/Chest/R_Clav/R_Shoulder/R_Forearm/R_Wrist/R_Pinky1/R_Pinky2/R_Pinky3",
+      "pos": [
+        -0.02251636,
+        -1.97054928E-09,
+        -1.80022663E-13
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        0.125358462,
+        0.9921115
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "R_Pinky4",
+      "parent": "R_Pinky3",
+      "path": "Bones/Root/Spine1/Spine2/Chest/R_Clav/R_Shoulder/R_Forearm/R_Wrist/R_Pinky1/R_Pinky2/R_Pinky3/R_Pinky4",
+      "pos": [
+        -0.0265181474,
+        1.08393112E-16,
+        -3.11166024E-17
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "R_Ring1",
+      "parent": "R_Wrist",
+      "path": "Bones/Root/Spine1/Spine2/Chest/R_Clav/R_Shoulder/R_Forearm/R_Wrist/R_Ring1",
+      "pos": [
+        -0.110123068,
+        -0.006547617,
+        0.0377088636
+      ],
+      "rot": [
+        0.06132515,
+        0.112380728,
+        0.200790733,
+        0.9712327
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "R_Ring2",
+      "parent": "R_Ring1",
+      "path": "Bones/Root/Spine1/Spine2/Chest/R_Clav/R_Shoulder/R_Forearm/R_Wrist/R_Ring1/R_Ring2",
+      "pos": [
+        -0.0321487635,
+        -2.78665979E-14,
+        -3.49720253E-15
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        0.23656635,
+        0.9716154
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "R_Ring3",
+      "parent": "R_Ring2",
+      "path": "Bones/Root/Spine1/Spine2/Chest/R_Clav/R_Shoulder/R_Forearm/R_Wrist/R_Ring1/R_Ring2/R_Ring3",
+      "pos": [
+        -0.0332691073,
+        5.70396537E-07,
+        -1.1817714E-05
+      ],
+      "rot": [
+        6.847961E-05,
+        0.000802499359,
+        0.0850238949,
+        0.9963786
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "R_Ring4",
+      "parent": "R_Ring3",
+      "path": "Bones/Root/Spine1/Spine2/Chest/R_Clav/R_Shoulder/R_Forearm/R_Wrist/R_Ring1/R_Ring2/R_Ring3/R_Ring4",
+      "pos": [
+        -0.0284464322,
+        0.0,
+        0.0
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "R_Thumb1",
+      "parent": "R_Wrist",
+      "path": "Bones/Root/Spine1/Spine2/Chest/R_Clav/R_Shoulder/R_Forearm/R_Wrist/R_Thumb1",
+      "pos": [
+        -0.0135720726,
+        -0.0195653252,
+        -0.0405759178
+      ],
+      "rot": [
+        0.7224267,
+        0.496471018,
+        0.0935281,
+        -0.4720897
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "R_Thumb2",
+      "parent": "R_Thumb1",
+      "path": "Bones/Root/Spine1/Spine2/Chest/R_Clav/R_Shoulder/R_Forearm/R_Wrist/R_Thumb1/R_Thumb2",
+      "pos": [
+        -0.03572589,
+        1.60496616E-14,
+        -3.10307335E-14
+      ],
+      "rot": [
+        -0.112833723,
+        -0.06898498,
+        0.272235155,
+        0.953099
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "R_Thumb3",
+      "parent": "R_Thumb2",
+      "path": "Bones/Root/Spine1/Spine2/Chest/R_Clav/R_Shoulder/R_Forearm/R_Wrist/R_Thumb1/R_Thumb2/R_Thumb3",
+      "pos": [
+        -0.03765059,
+        -1.07580611E-13,
+        1.2101431E-14
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        0.150496662,
+        0.988610566
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "R_Thumb4",
+      "parent": "R_Thumb3",
+      "path": "Bones/Root/Spine1/Spine2/Chest/R_Clav/R_Shoulder/R_Forearm/R_Wrist/R_Thumb1/R_Thumb2/R_Thumb3/R_Thumb4",
+      "pos": [
+        -0.04610185,
+        0.0,
+        0.0
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Tool1",
+      "parent": "R_Wrist",
+      "path": "Bones/Root/Spine1/Spine2/Chest/R_Clav/R_Shoulder/R_Forearm/R_Wrist/Tool1",
+      "pos": [
+        -0.08794999,
+        -0.08572818,
+        -3.30302072E-07
+      ],
+      "rot": [
+        0.707107067,
+        0.7071066,
+        3.67704217E-07,
+        -4.553163E-07
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Electromagnet shield",
+      "parent": "Spine1",
+      "path": "Bones/Root/Spine1/Electromagnet shield",
+      "pos": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rot": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  ],
+  "bodyBones": [
+    "Root",
+    "Spine1",
+    "Spine2",
+    "Chest",
+    "Neck",
+    "Head",
+    "L_Clav",
+    "L_Shoulder",
+    "L_Forearm",
+    "L_Wrist",
+    "L_Thumb1",
+    "L_Thumb2",
+    "L_Thumb3",
+    "L_Thumb4",
+    "L_Index1",
+    "L_Index2",
+    "L_Index3",
+    "L_Index4",
+    "L_Middle1",
+    "L_Middle2",
+    "L_Middle3",
+    "L_Middle4",
+    "L_Ring1",
+    "L_Ring2",
+    "L_Ring3",
+    "L_Ring4",
+    "L_Pinky1",
+    "L_Pinky2",
+    "L_Pinky3",
+    "L_Pinky4",
+    "R_Clav",
+    "R_Shoulder",
+    "R_Forearm",
+    "R_Wrist",
+    "R_Thumb1",
+    "R_Thumb2",
+    "R_Thumb3",
+    "R_Thumb4",
+    "R_Index1",
+    "R_Index2",
+    "R_Index3",
+    "R_Index4",
+    "R_Middle1",
+    "R_Middle2",
+    "R_Middle3",
+    "R_Middle4",
+    "R_Ring1",
+    "R_Ring2",
+    "R_Ring3",
+    "R_Ring4",
+    "R_Pinky1",
+    "R_Pinky2",
+    "R_Pinky3",
+    "R_Pinky4",
+    "L_Thigh",
+    "L_Knee",
+    "L_Ankle",
+    "L_Toe",
+    "L_Toe_End",
+    "R_Thigh",
+    "R_Knee",
+    "R_Ankle",
+    "R_Toe",
+    "R_Toe_End"
+  ],
+  "shoeBones": [
+    "Root",
+    "Spine1",
+    "Spine2",
+    "Chest",
+    "Neck",
+    "Head",
+    "ExpressionTexturePlacement",
+    "L_Clav",
+    "L_Shoulder",
+    "L_Forearm",
+    "L_Wrist",
+    "L_Thumb1",
+    "L_Thumb2",
+    "L_Thumb3",
+    "L_Thumb4",
+    "L_Index1",
+    "L_Index2",
+    "L_Index3",
+    "L_Index4",
+    "L_Middle1",
+    "L_Middle2",
+    "L_Middle3",
+    "L_Middle4",
+    "L_Ring1",
+    "L_Ring2",
+    "L_Ring3",
+    "L_Ring4",
+    "L_Pinky1",
+    "L_Pinky2",
+    "L_Pinky3",
+    "L_Pinky4",
+    "R_Clav",
+    "R_Shoulder",
+    "R_Forearm",
+    "R_Wrist",
+    "R_Thumb1",
+    "R_Thumb2",
+    "R_Thumb3",
+    "R_Thumb4",
+    "R_Index1",
+    "R_Index2",
+    "R_Index3",
+    "R_Index4",
+    "R_Middle1",
+    "R_Middle2",
+    "R_Middle3",
+    "R_Middle4",
+    "R_Ring1",
+    "R_Ring2",
+    "R_Ring3",
+    "R_Ring4",
+    "R_Pinky1",
+    "R_Pinky2",
+    "R_Pinky3",
+    "R_Pinky4",
+    "L_Thigh",
+    "L_Knee",
+    "L_Ankle",
+    "L_Toe",
+    "L_Toe_End",
+    "R_Thigh",
+    "R_Knee",
+    "R_Ankle",
+    "R_Toe",
+    "R_Toe_End",
+    "Tool1",
+    "Tool2"
+  ],
+  "restInRoot": [
+    {
+      "name": "Root",
+      "pos": [
+        -1.110223E-16,
+        0.844394743,
+        -0.0379124321
+      ],
+      "rot": [
+        0.011017682,
+        0.0,
+        0.0,
+        0.9999393
+      ]
+    },
+    {
+      "name": "Spine1",
+      "pos": [
+        1.110223E-16,
+        0.920824945,
+        -0.0394651666
+      ],
+      "rot": [
+        1.73472348E-18,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Spine2",
+      "pos": [
+        8.15556E-17,
+        1.000201,
+        -0.04037991
+      ],
+      "rot": [
+        1.73472348E-18,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Chest",
+      "pos": [
+        8.15556E-17,
+        1.0691601,
+        -0.04491236
+      ],
+      "rot": [
+        0.0015030558,
+        0.0,
+        0.0,
+        0.999998868
+      ]
+    },
+    {
+      "name": "Neck",
+      "pos": [
+        2.14094046E-17,
+        1.20549583,
+        -0.07767387
+      ],
+      "rot": [
+        0.0190332,
+        0.0,
+        0.0,
+        0.999818861
+      ]
+    },
+    {
+      "name": "Head",
+      "pos": [
+        1.57987553E-16,
+        1.27843261,
+        -0.08516778
+      ],
+      "rot": [
+        0.0190332,
+        0.0,
+        0.0,
+        0.999818861
+      ]
+    },
+    {
+      "name": "L_Clav",
+      "pos": [
+        -0.0348424129,
+        1.18001521,
+        -0.068999894
+      ],
+      "rot": [
+        -0.0161465462,
+        -0.00033637436,
+        0.9996527,
+        0.0208253581
+      ]
+    },
+    {
+      "name": "L_Shoulder",
+      "pos": [
+        -0.147510588,
+        1.15926909,
+        -0.0661807656
+      ],
+      "rot": [
+        0.0205929782,
+        -0.00300166267,
+        0.9545635,
+        -0.297280043
+      ]
+    },
+    {
+      "name": "L_Forearm",
+      "pos": [
+        -0.3385753,
+        1.02738512,
+        -0.0574616119
+      ],
+      "rot": [
+        0.3666885,
+        0.105428316,
+        0.8815641,
+        -0.277973324
+      ]
+    },
+    {
+      "name": "L_Wrist",
+      "pos": [
+        -0.4557536,
+        0.9434893,
+        0.0858519
+      ],
+      "rot": [
+        0.509716749,
+        -0.142994374,
+        0.8146569,
+        -0.23680304
+      ]
+    },
+    {
+      "name": "L_Thumb1",
+      "pos": [
+        -0.41960907,
+        0.920045853,
+        0.1047551
+      ],
+      "rot": [
+        0.8295323,
+        -0.490797251,
+        0.0503770225,
+        0.261641741
+      ]
+    },
+    {
+      "name": "L_Thumb2",
+      "pos": [
+        -0.401275963,
+        0.891897142,
+        0.116916426
+      ],
+      "rot": [
+        -0.630967438,
+        0.7173398,
+        -0.00663858466,
+        -0.29539758
+      ]
+    },
+    {
+      "name": "L_Thumb3",
+      "pos": [
+        -0.40237686,
+        0.8579622,
+        0.133188114
+      ],
+      "rot": [
+        -0.5158238,
+        0.8041281,
+        -0.0510193259,
+        -0.291034073
+      ]
+    },
+    {
+      "name": "L_Thumb4",
+      "pos": [
+        -0.4123118,
+        0.8313354,
+        0.1505211
+      ],
+      "rot": [
+        -0.5158238,
+        0.8041281,
+        -0.0510193259,
+        -0.291034073
+      ]
+    },
+    {
+      "name": "L_Index1",
+      "pos": [
+        -0.462394446,
+        0.8816254,
+        0.173956349
+      ],
+      "rot": [
+        0.6735647,
+        -0.272849351,
+        0.6113317,
+        -0.31326896
+      ]
+    },
+    {
+      "name": "L_Index2",
+      "pos": [
+        -0.458443522,
+        0.852525055,
+        0.199256435
+      ],
+      "rot": [
+        0.6222147,
+        -0.3754799,
+        0.5543947,
+        -0.405598819
+      ]
+    },
+    {
+      "name": "L_Index3",
+      "pos": [
+        -0.4556341,
+        0.8278463,
+        0.20962584
+      ],
+      "rot": [
+        0.5617114,
+        -0.461103529,
+        0.490263462,
+        -0.4811503
+      ]
+    },
+    {
+      "name": "L_Index4",
+      "pos": [
+        -0.4582173,
+        0.8550322,
+        0.206685379
+      ],
+      "rot": [
+        0.5617114,
+        -0.461103529,
+        0.490263462,
+        -0.4811503
+      ]
+    },
+    {
+      "name": "L_Middle1",
+      "pos": [
+        -0.497328818,
+        0.878662169,
+        0.168466717
+      ],
+      "rot": [
+        0.506509,
+        -0.23860614,
+        0.7565337,
+        -0.3378943
+      ]
+    },
+    {
+      "name": "L_Middle2",
+      "pos": [
+        -0.506100357,
+        0.853117347,
+        0.18899624
+      ],
+      "rot": [
+        -0.432126671,
+        0.3560675,
+        -0.6497566,
+        0.5141001
+      ]
+    },
+    {
+      "name": "L_Middle3",
+      "pos": [
+        -0.5094805,
+        0.819547057,
+        0.195715725
+      ],
+      "rot": [
+        -0.336834729,
+        0.447243333,
+        -0.5117268,
+        0.6516529
+      ]
+    },
+    {
+      "name": "L_Middle4",
+      "pos": [
+        -0.5115298,
+        0.845580757,
+        0.20211941
+      ],
+      "rot": [
+        -0.336834729,
+        0.447243333,
+        -0.5117268,
+        0.6516529
+      ]
+    },
+    {
+      "name": "L_Ring1",
+      "pos": [
+        -0.5286029,
+        0.879085362,
+        0.150171429
+      ],
+      "rot": [
+        0.360267818,
+        -0.217879638,
+        0.809725165,
+        -0.4087551
+      ]
+    },
+    {
+      "name": "L_Ring2",
+      "pos": [
+        -0.5416634,
+        0.8527571,
+        0.163201913
+      ],
+      "rot": [
+        -0.29849872,
+        0.296922445,
+        -0.6900436,
+        0.588706553
+      ]
+    },
+    {
+      "name": "L_Ring3",
+      "pos": [
+        -0.5459341,
+        0.8198291,
+        0.165284947
+      ],
+      "rot": [
+        -0.271578163,
+        0.321651846,
+        -0.6377505,
+        0.645026863
+      ]
+    },
+    {
+      "name": "L_Ring4",
+      "pos": [
+        -0.5454898,
+        0.8415841,
+        0.166780069
+      ],
+      "rot": [
+        -0.271578163,
+        0.321651846,
+        -0.6377505,
+        0.645026863
+      ]
+    },
+    {
+      "name": "L_Pinky1",
+      "pos": [
+        -0.5526466,
+        0.8831372,
+        0.129602775
+      ],
+      "rot": [
+        0.2582855,
+        -0.1945485,
+        0.8544032,
+        -0.406736642
+      ]
+    },
+    {
+      "name": "L_Pinky2",
+      "pos": [
+        -0.5665657,
+        0.862467349,
+        0.1369584
+      ],
+      "rot": [
+        -0.212261423,
+        0.243937671,
+        -0.7513299,
+        0.5752763
+      ]
+    },
+    {
+      "name": "L_Pinky3",
+      "pos": [
+        -0.572149754,
+        0.840671539,
+        0.137820646
+      ],
+      "rot": [
+        -0.180007353,
+        0.26862213,
+        -0.673287332,
+        0.6649239
+      ]
+    },
+    {
+      "name": "L_Pinky4",
+      "pos": [
+        -0.5710935,
+        0.861239254,
+        0.14020136
+      ],
+      "rot": [
+        -0.180007353,
+        0.26862213,
+        -0.673287332,
+        0.6649239
+      ]
+    },
+    {
+      "name": "R_Clav",
+      "pos": [
+        0.03484242,
+        1.18001521,
+        -0.068999894
+      ],
+      "rot": [
+        -0.0208253581,
+        0.9996527,
+        0.00033637436,
+        -0.0161465462
+      ]
+    },
+    {
+      "name": "R_Shoulder",
+      "pos": [
+        0.147510588,
+        1.15926909,
+        -0.0661807656
+      ],
+      "rot": [
+        0.297280043,
+        0.9545635,
+        0.00300166267,
+        0.0205929782
+      ]
+    },
+    {
+      "name": "R_Forearm",
+      "pos": [
+        0.3385753,
+        1.02738512,
+        -0.0574616045
+      ],
+      "rot": [
+        0.277973324,
+        0.88156414,
+        -0.105428986,
+        0.366688281
+      ]
+    },
+    {
+      "name": "R_Wrist",
+      "pos": [
+        0.455753565,
+        0.9434895,
+        0.0858518258
+      ],
+      "rot": [
+        0.23680298,
+        0.8146571,
+        0.142993733,
+        0.509716451
+      ]
+    },
+    {
+      "name": "R_Thumb1",
+      "pos": [
+        0.419608682,
+        0.9200454,
+        0.104755133
+      ],
+      "rot": [
+        -0.261641741,
+        0.0503770225,
+        0.490797251,
+        0.8295323
+      ]
+    },
+    {
+      "name": "R_Thumb2",
+      "pos": [
+        0.401275635,
+        0.8918968,
+        0.116916351
+      ],
+      "rot": [
+        -0.2953976,
+        0.0066385977,
+        0.717339754,
+        0.6309674
+      ]
+    },
+    {
+      "name": "R_Thumb3",
+      "pos": [
+        0.402376622,
+        0.8579617,
+        0.133188143
+      ],
+      "rot": [
+        -0.291034073,
+        0.0510193333,
+        0.8041281,
+        0.5158238
+      ]
+    },
+    {
+      "name": "R_Thumb4",
+      "pos": [
+        0.416135758,
+        0.8210858,
+        0.15719296
+      ],
+      "rot": [
+        -0.291034073,
+        0.0510193333,
+        0.8041281,
+        0.5158238
+      ]
+    },
+    {
+      "name": "R_Index1",
+      "pos": [
+        0.462394178,
+        0.881625056,
+        0.173956335
+      ],
+      "rot": [
+        0.31326896,
+        0.6113317,
+        0.272849351,
+        0.6735647
+      ]
+    },
+    {
+      "name": "R_Index2",
+      "pos": [
+        0.458376467,
+        0.8525315,
+        0.199251518
+      ],
+      "rot": [
+        0.4055988,
+        0.554394662,
+        0.375479877,
+        0.6222146
+      ]
+    },
+    {
+      "name": "R_Index3",
+      "pos": [
+        0.4555954,
+        0.827849865,
+        0.209622785
+      ],
+      "rot": [
+        0.4811503,
+        0.490263462,
+        0.461103529,
+        0.5617114
+      ]
+    },
+    {
+      "name": "R_Index4",
+      "pos": [
+        0.452464432,
+        0.7948996,
+        0.213186592
+      ],
+      "rot": [
+        0.4811503,
+        0.490263462,
+        0.461103529,
+        0.5617114
+      ]
+    },
+    {
+      "name": "R_Middle1",
+      "pos": [
+        0.497328341,
+        0.8786623,
+        0.16846627
+      ],
+      "rot": [
+        0.3378943,
+        0.7565337,
+        0.23860611,
+        0.506509
+      ]
+    },
+    {
+      "name": "R_Middle2",
+      "pos": [
+        0.506100059,
+        0.85311687,
+        0.18899624
+      ],
+      "rot": [
+        0.514039338,
+        0.6498302,
+        0.356155038,
+        0.432016
+      ]
+    },
+    {
+      "name": "R_Middle3",
+      "pos": [
+        0.5094801,
+        0.819546163,
+        0.195715636
+      ],
+      "rot": [
+        0.6516529,
+        0.5117268,
+        0.447243333,
+        0.336834729
+      ]
+    },
+    {
+      "name": "R_Middle4",
+      "pos": [
+        0.50712,
+        0.7895641,
+        0.188340783
+      ],
+      "rot": [
+        0.6516529,
+        0.5117268,
+        0.447243333,
+        0.336834729
+      ]
+    },
+    {
+      "name": "R_Ring1",
+      "pos": [
+        0.5286026,
+        0.879084945,
+        0.150171444
+      ],
+      "rot": [
+        0.4087551,
+        0.809725165,
+        0.217879638,
+        0.360267818
+      ]
+    },
+    {
+      "name": "R_Ring2",
+      "pos": [
+        0.5416631,
+        0.8527567,
+        0.163201883
+      ],
+      "rot": [
+        0.588706434,
+        0.690043747,
+        0.296922445,
+        0.29849878
+      ]
+    },
+    {
+      "name": "R_Ring3",
+      "pos": [
+        0.545934439,
+        0.819828749,
+        0.1652844
+      ],
+      "rot": [
+        0.645026863,
+        0.6377505,
+        0.321651846,
+        0.271578163
+      ]
+    },
+    {
+      "name": "R_Ring4",
+      "pos": [
+        0.5465139,
+        0.79145515,
+        0.1633344
+      ],
+      "rot": [
+        0.645026863,
+        0.6377505,
+        0.321651846,
+        0.271578163
+      ]
+    },
+    {
+      "name": "R_Pinky1",
+      "pos": [
+        0.5526464,
+        0.8831368,
+        0.1296028
+      ],
+      "rot": [
+        0.406736642,
+        0.8544032,
+        0.1945485,
+        0.2582855
+      ]
+    },
+    {
+      "name": "R_Pinky2",
+      "pos": [
+        0.566565335,
+        0.862467051,
+        0.13695839
+      ],
+      "rot": [
+        0.5752763,
+        0.7513299,
+        0.243937671,
+        0.212261409
+      ]
+    },
+    {
+      "name": "R_Pinky3",
+      "pos": [
+        0.5721495,
+        0.8406711,
+        0.137820661
+      ],
+      "rot": [
+        0.664923847,
+        0.6732873,
+        0.2686221,
+        0.180007339
+      ]
+    },
+    {
+      "name": "R_Pinky4",
+      "pos": [
+        0.5735005,
+        0.814363062,
+        0.1347755
+      ],
+      "rot": [
+        0.664923847,
+        0.6732873,
+        0.2686221,
+        0.180007339
+      ]
+    },
+    {
+      "name": "L_Thigh",
+      "pos": [
+        -0.0915226042,
+        0.8036393,
+        -0.0480989553
+      ],
+      "rot": [
+        0.5006699,
+        -0.500012159,
+        0.521263361,
+        -0.477076679
+      ]
+    },
+    {
+      "name": "L_Knee",
+      "pos": [
+        -0.103593759,
+        0.5263975,
+        -0.03563384
+      ],
+      "rot": [
+        -0.482992,
+        0.5171084,
+        -0.5043701,
+        0.494902581
+      ]
+    },
+    {
+      "name": "L_Ankle",
+      "pos": [
+        -0.118353657,
+        0.188140884,
+        -0.0439732224
+      ],
+      "rot": [
+        -0.49691546,
+        0.5118054,
+        -0.5034249,
+        0.4875383
+      ]
+    },
+    {
+      "name": "L_Toe",
+      "pos": [
+        -0.117736548,
+        0.112104252,
+        0.122726895
+      ],
+      "rot": [
+        0.713273346,
+        -0.0105288755,
+        0.700716853,
+        0.0112336809
+      ]
+    },
+    {
+      "name": "L_Toe_End",
+      "pos": [
+        -0.11638502,
+        0.11215926,
+        0.198770881
+      ],
+      "rot": [
+        0.713273346,
+        -0.0105288755,
+        0.700716853,
+        0.0112336809
+      ]
+    },
+    {
+      "name": "R_Thigh",
+      "pos": [
+        0.09152262,
+        0.8036393,
+        -0.0480989553
+      ],
+      "rot": [
+        0.4770766,
+        0.5212632,
+        0.500012338,
+        0.500669956
+      ]
+    },
+    {
+      "name": "R_Knee",
+      "pos": [
+        0.103593752,
+        0.5263975,
+        -0.03563384
+      ],
+      "rot": [
+        0.494902521,
+        0.50437,
+        0.51710844,
+        0.4829921
+      ]
+    },
+    {
+      "name": "R_Ankle",
+      "pos": [
+        0.118353635,
+        0.188140884,
+        -0.04397321
+      ],
+      "rot": [
+        0.486704528,
+        0.5037208,
+        0.512614369,
+        0.496598929
+      ]
+    },
+    {
+      "name": "R_Toe",
+      "pos": [
+        0.117736451,
+        0.112104245,
+        0.1227269
+      ],
+      "rot": [
+        -0.01063894,
+        0.7007287,
+        0.009944393,
+        0.713279247
+      ]
+    },
+    {
+      "name": "R_Toe_End",
+      "pos": [
+        0.116386086,
+        0.112159267,
+        0.1987709
+      ],
+      "rot": [
+        -0.0100440541,
+        0.70074,
+        0.0093599,
+        0.7132847
+      ]
+    }
+  ],
+  "headCosmeticsRoot": "Bones/Root/Spine1/Spine2/Chest/Neck/Head/Head Cosmetics Root"
+}

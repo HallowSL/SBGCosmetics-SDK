@@ -1,0 +1,180 @@
+using System.Collections.Generic;
+using System.Linq;
+using UnityEngine;
+
+namespace SBGCosmeticsSDK
+{
+    /// <summary>
+    /// The golfer's skeleton in its rest pose, built from Data/player_rig.json, with a simple skinned mannequin
+    /// (boxes rigidly weighted to the game bones, in the game's body bone order). Use it to place head cosmetics,
+    /// as the armature to weight clothing to (export it to FBX), and as the target of the costume preview.
+    /// None of the game's meshes are used.
+    /// </summary>
+    [ExecuteAlways]
+    [DisallowMultipleComponent]
+    public class SBGReferenceRig : MonoBehaviour
+    {
+        public TextAsset rigJson;
+        public bool showMannequin = true;
+        public bool showBones = true;
+        public Color boneColor = new Color(1f, 0.75f, 0.1f, 1f);
+
+        [System.NonSerialized] private SBGRigData _data;
+        public SBGRigData Data => _data ??= rigJson != null ? SBGRigData.Parse(rigJson.text) : null;
+
+        public Transform BonesRoot => transform.Find("Bones");
+        public Transform HeadCosmeticsRoot => GameHumanoid.FindDeep(transform, SBGRigData.HeadCosmeticsRoot);
+
+        public Transform Bone(string name) => GameHumanoid.FindDeep(BonesRoot, name);
+
+        /// <summary>(Re)builds Bones/ and the mannequin.</summary>
+        public void Build()
+        {
+            _data = null;
+            var data = Data;
+            if (data == null) { Debug.LogError("[SBG SDK] Reference rig has no rig JSON."); return; }
+            var old = BonesRoot;
+            if (old != null) DestroyImmediate(old.gameObject);
+            var oldGeo = transform.Find("Geometry");
+            if (oldGeo != null) DestroyImmediate(oldGeo.gameObject);
+
+            var proxy = GameHumanoid.BuildProxy("tmp", data.RestBones(), null);
+            var bones = proxy.Find("Bones");
+            bones.SetParent(transform, false);
+            DestroyImmediate(proxy.gameObject);
+
+            if (showMannequin) BuildMannequin(data);
+        }
+
+        public void ResetPose()
+        {
+            var data = Data;
+            if (data == null || BonesRoot == null) { Build(); return; }
+            foreach (var b in data.skeleton)
+            {
+                var t = transform.Find(b.path);
+                if (t == null) continue;
+                t.localPosition = b.Position;
+                t.localRotation = b.Rotation;
+                t.localScale = b.Scale;
+            }
+        }
+
+        // ---------------------------------------------------------------------------------- mannequin
+        private void BuildMannequin(SBGRigData data)
+        {
+            var geo = new GameObject("Geometry").transform;
+            geo.SetParent(transform, false);
+            var go = new GameObject("SBG_Mannequin");
+            go.transform.SetParent(geo, false);
+            var smr = go.AddComponent<SkinnedMeshRenderer>();
+
+            var order = data.bodyBones;
+            var bones = order.Select(Bone).ToArray();
+            var verts = new List<Vector3>();
+            var tris = new List<int>();
+            var weights = new List<BoneWeight>();
+            var root = transform;
+
+            Vector3 P(string n) { var b = Bone(n); return b != null ? root.InverseTransformPoint(b.position) : Vector3.zero; }
+            void Limb(string bone, string child, float w)
+            {
+                int i = order.IndexOf(bone);
+                if (i < 0 || Bone(bone) == null || Bone(child) == null) return;
+                AddBox(verts, tris, weights, P(bone), P(child), w, i);
+            }
+            void Blob(string bone, Vector3 center, Vector3 size)
+            {
+                int i = order.IndexOf(bone);
+                if (i < 0) return;
+                AddCube(verts, tris, weights, center, size, i);
+            }
+
+            Blob("Root", P("Root") + new Vector3(0, -0.02f, 0), new Vector3(0.30f, 0.16f, 0.2f));
+            Limb("Spine1", "Spine2", 0.26f);
+            Limb("Spine2", "Chest", 0.28f);
+            Limb("Chest", "Neck", 0.30f);
+            Limb("Neck", "Head", 0.10f);
+            // the golfer's head is big: eyes at ~1.5 m, hats sit up to ~1.85 m
+            Blob("Head", new Vector3(0f, 1.52f, 0.0f), new Vector3(0.62f, 0.56f, 0.56f));
+            foreach (var s in new[] { "L_", "R_" })
+            {
+                Limb(s + "Clav", s + "Shoulder", 0.07f);
+                Limb(s + "Shoulder", s + "Forearm", 0.08f);
+                Limb(s + "Forearm", s + "Wrist", 0.07f);
+                Blob(s + "Wrist", Vector3.Lerp(P(s + "Wrist"), P(s + "Middle1"), 0.6f), Vector3.one * 0.09f);
+                foreach (var f in new[] { "Thumb", "Index", "Middle", "Ring", "Pinky" })
+                {
+                    Limb(s + f + "1", s + f + "2", 0.025f);
+                    Limb(s + f + "2", s + f + "3", 0.022f);
+                    Limb(s + f + "3", s + f + "4", 0.02f);
+                }
+                Limb(s + "Thigh", s + "Knee", 0.11f);
+                Limb(s + "Knee", s + "Ankle", 0.09f);
+                Limb(s + "Ankle", s + "Toe", 0.09f);
+                Limb(s + "Toe", s + "Toe_End", 0.08f);
+            }
+
+            var mesh = new Mesh { name = "SBG_Mannequin" };
+            mesh.SetVertices(verts);
+            mesh.SetTriangles(tris, 0);
+            mesh.boneWeights = weights.ToArray();
+            mesh.bindposes = bones.Select(b => b != null ? b.worldToLocalMatrix * root.localToWorldMatrix : Matrix4x4.identity).ToArray();
+            mesh.RecalculateNormals();
+            mesh.RecalculateBounds();
+            smr.sharedMesh = mesh;
+            smr.bones = bones;
+            smr.rootBone = Bone("Root");
+            smr.updateWhenOffscreen = true;
+            var shader = Shader.Find("Custom/ToonShader") ?? Shader.Find("Universal Render Pipeline/Lit");
+            smr.sharedMaterial = new Material(shader) { name = "SBG_Mannequin", color = new Color(0.8f, 0.8f, 0.85f) };
+            go.hideFlags = HideFlags.DontSaveInBuild;
+        }
+
+        private static void AddBox(List<Vector3> v, List<int> t, List<BoneWeight> w, Vector3 a, Vector3 b, float thick, int bone)
+        {
+            var dir = b - a;
+            float len = dir.magnitude;
+            if (len < 1e-4f) return;
+            var rot = Quaternion.FromToRotation(Vector3.up, dir / len);
+            AddCubeRotated(v, t, w, (a + b) * 0.5f, new Vector3(thick, len, thick), rot, bone);
+        }
+
+        private static void AddCube(List<Vector3> v, List<int> t, List<BoneWeight> w, Vector3 c, Vector3 size, int bone) =>
+            AddCubeRotated(v, t, w, c, size, Quaternion.identity, bone);
+
+        private static void AddCubeRotated(List<Vector3> v, List<int> t, List<BoneWeight> w, Vector3 c, Vector3 size, Quaternion rot, int bone)
+        {
+            var h = size * 0.5f;
+            // 6 faces, 4 verts each (hard edges)
+            Vector3[] n = { Vector3.right, Vector3.left, Vector3.up, Vector3.down, Vector3.forward, Vector3.back };
+            foreach (var f in n)
+            {
+                var u = Mathf.Abs(f.y) > 0.5f ? Vector3.right : Vector3.up;
+                var r = Vector3.Cross(f, u);
+                int start = v.Count;
+                Vector3 Corner(float a, float b) => c + rot * Vector3.Scale(f + r * a + u * b, h);
+                v.Add(Corner(-1, -1)); v.Add(Corner(1, -1)); v.Add(Corner(1, 1)); v.Add(Corner(-1, 1));
+                t.AddRange(new[] { start, start + 2, start + 1, start, start + 3, start + 2 });
+                for (int i = 0; i < 4; i++) w.Add(new BoneWeight { boneIndex0 = bone, weight0 = 1f });
+            }
+        }
+
+        private void OnDrawGizmos()
+        {
+            if (!showBones || BonesRoot == null) return;
+            Gizmos.color = boneColor;
+            foreach (var t in BonesRoot.GetComponentsInChildren<Transform>())
+            {
+                if (t.parent == null || t == BonesRoot || t.parent == BonesRoot) continue;
+                Gizmos.DrawLine(t.parent.position, t.position);
+            }
+            var hr = HeadCosmeticsRoot;
+            if (hr != null)
+            {
+                Gizmos.color = Color.cyan;
+                Gizmos.DrawWireSphere(hr.position, 0.03f);
+            }
+        }
+    }
+}

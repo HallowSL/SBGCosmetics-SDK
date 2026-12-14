@@ -1,0 +1,3296 @@
+[
+  {
+    "name": "Agumon",
+    "category": "Clothing",
+    "guid": "6c63cad2ee58beb1c91acc608f8dcdeb",
+    "model": "cf6ae4113f11edaf34d6bcdd1fcb76d8",
+    "cost": 0,
+    "variations": 0,
+    "custom": true
+  },
+  {
+    "name": "90s",
+    "category": "Clothing",
+    "guid": "f4dc652228a46304bbf331c578e31ce0",
+    "model": "d79a43df8e2828f44adcd734d4ce8ba6",
+    "cost": 900,
+    "variations": 10,
+    "custom": false
+  },
+  {
+    "name": "Balldress",
+    "category": "Clothing",
+    "guid": "3b2c8acdd0eea9d40b1d2aad92c5eb25",
+    "model": "f16342b31541d624b9c0f49c6a1e934e",
+    "cost": 900,
+    "variations": 4,
+    "custom": false
+  },
+  {
+    "name": "Bread",
+    "category": "Clothing",
+    "guid": "a5f48131d0be695408a0bd63b79c0cfa",
+    "model": "e2f6d7675a2a76549833ecd2d2c00c1f",
+    "cost": 900,
+    "variations": 2,
+    "custom": false
+  },
+  {
+    "name": "Brickman",
+    "category": "Clothing",
+    "guid": "78e48a86bbe176f43a1427cb51c04f10",
+    "model": "2f44f8f33550b264caeaca5d171d51e3",
+    "cost": 900,
+    "variations": 4,
+    "custom": false
+  },
+  {
+    "name": "Bunny",
+    "category": "Clothing",
+    "guid": "48e5ef3fc29609343ae471c87b4b7b55",
+    "model": "f519278e8abfca94285dcac91accd719",
+    "cost": 900,
+    "variations": 5,
+    "custom": false
+  },
+  {
+    "name": "Cactus",
+    "category": "Clothing",
+    "guid": "0b346fcbbc2a7684bbe7584ddad66ea9",
+    "model": "b8cbbb727fefdfc45ba0b2ff9e11dd5e",
+    "cost": 900,
+    "variations": 5,
+    "custom": false
+  },
+  {
+    "name": "Cardboard",
+    "category": "Clothing",
+    "guid": "02eaa02a50178e99e841492751eaf6e6",
+    "model": "5f93edc58785d69cda9b70b796acae99",
+    "cost": 900,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Clown",
+    "category": "Clothing",
+    "guid": "bebafcb94b30e1849815c96aff5cb386",
+    "model": "44d95c7fd05196c40b4a854405747295",
+    "cost": 900,
+    "variations": 4,
+    "custom": false
+  },
+  {
+    "name": "Cyborg",
+    "category": "Clothing",
+    "guid": "0ce86f44340a63c44b5e6542fcda0c81",
+    "model": "f8d86c287d1b0fe4ea2fb889403ddb3e",
+    "cost": 900,
+    "variations": 3,
+    "custom": false
+  },
+  {
+    "name": "Darkfit",
+    "category": "Clothing",
+    "guid": "89ab648a4f79493a290cb3d187dbaf53",
+    "model": "bfde3b6aafab377d9946ecb7aa399a40",
+    "cost": 900,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Demon Pants",
+    "category": "Clothing",
+    "guid": "943962fafcef25b4d98b600af7a338b8",
+    "model": "3bd5be8d56861114eb6a930764853a73",
+    "cost": 900,
+    "variations": 3,
+    "custom": false
+  },
+  {
+    "name": "Demon Skirt",
+    "category": "Clothing",
+    "guid": "205954ea4ccdc8549b26f1fa70f6d280",
+    "model": "c49d039c34608e448966f8df3a18bc8a",
+    "cost": 900,
+    "variations": 3,
+    "custom": false
+  },
+  {
+    "name": "FireFighter",
+    "category": "Clothing",
+    "guid": "d00e2a17d74a850429b6b1167b651e0f",
+    "model": "f7b275b542d9ff8408afefc147ce94d3",
+    "cost": 900,
+    "variations": 3,
+    "custom": false
+  },
+  {
+    "name": "Fish",
+    "category": "Clothing",
+    "guid": "810abea46de5daf49a70db3ae0311d95",
+    "model": "a120665c3bbdd77409eb1057f0f4f89c",
+    "cost": 900,
+    "variations": 5,
+    "custom": false
+  },
+  {
+    "name": "Ghost",
+    "category": "Clothing",
+    "guid": "be9842f21c46a2d47abfb1699c209a35",
+    "model": "04ea19be2549dca43a8b7551c73c3f0a",
+    "cost": 900,
+    "variations": 6,
+    "custom": false
+  },
+  {
+    "name": "Gothic",
+    "category": "Clothing",
+    "guid": "5d7178e09c3d0b64e8a8500d27d139f8",
+    "model": "a7316ecbb4fc60740a7610e95a58aa5e",
+    "cost": 900,
+    "variations": 3,
+    "custom": false
+  },
+  {
+    "name": "Ironmouse",
+    "category": "Clothing",
+    "guid": "bb1e90a10d5dce34d80184d483ec9395",
+    "model": "affb11657b3020545b57d5919dcecd74",
+    "cost": 900,
+    "variations": 3,
+    "custom": false
+  },
+  {
+    "name": "Kaiju",
+    "category": "Clothing",
+    "guid": "ffb679a9871a41249a3429df7f127f6c",
+    "model": "2214c26d372bc9b4cadec59aeb1d21b0",
+    "cost": 900,
+    "variations": 9,
+    "custom": false
+  },
+  {
+    "name": "Knight",
+    "category": "Clothing",
+    "guid": "b9c3566a74c6b7b44b53a2fe76b10010",
+    "model": "4924716948baaa4419e2e92e7b0aa5f1",
+    "cost": 900,
+    "variations": 8,
+    "custom": false
+  },
+  {
+    "name": "Lily",
+    "category": "Clothing",
+    "guid": "b5fb6d02e7cc469419ddcdba4fc4a62a",
+    "model": "66b7ef4bb0768c647a30c991a7e13bbc",
+    "cost": 900,
+    "variations": 3,
+    "custom": false
+  },
+  {
+    "name": "Lumberjack",
+    "category": "Clothing",
+    "guid": "6d5d46c0d25b1eb47a4e8d960dd481fc",
+    "model": "34365bfd2d6ef5c4eb5a9aa8828a2377",
+    "cost": 900,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Ninja",
+    "category": "Clothing",
+    "guid": "6d0d2268cfd5f424496300eae38a639d",
+    "model": "93b96fe9d49b1a54199cae1a41180b38",
+    "cost": 900,
+    "variations": 11,
+    "custom": false
+  },
+  {
+    "name": "Overall",
+    "category": "Clothing",
+    "guid": "5197744c4b724f664bdb02c3334fd73b",
+    "model": "8888cc410a14298eb9c46367b976dccb",
+    "cost": 900,
+    "variations": 2,
+    "custom": false
+  },
+  {
+    "name": "Postman",
+    "category": "Clothing",
+    "guid": "152f82a0193660349abf7f10643eb0cd",
+    "model": "d8c8757100361d746a87d52c70f98b42",
+    "cost": 900,
+    "variations": 2,
+    "custom": false
+  },
+  {
+    "name": "PuffyJacket Pants",
+    "category": "Clothing",
+    "guid": "4fa46d33741676c2b8aa2f6d11daf031",
+    "model": "d03d3276545fb6a0abc343a3d8f25414",
+    "cost": 900,
+    "variations": 2,
+    "custom": false
+  },
+  {
+    "name": "PuffyJacket Skirt",
+    "category": "Clothing",
+    "guid": "be14532f7e71ab745acd4f7829e4473d",
+    "model": "cb6e09c4173dce8a9b3eecf543cbf6fe",
+    "cost": 900,
+    "variations": 2,
+    "custom": false
+  },
+  {
+    "name": "Raincoat",
+    "category": "Clothing",
+    "guid": "ea56a4afb91e6c74594183d41b9c72b6",
+    "model": "716fbac6c0545b74581f8f20bce0c6ed",
+    "cost": 900,
+    "variations": 10,
+    "custom": false
+  },
+  {
+    "name": "Rock Singer",
+    "category": "Clothing",
+    "guid": "dbc6f09b5be00fd408bd423eddfb0fce",
+    "model": "460c0578f8987d340ae921a012c6f6c2",
+    "cost": 900,
+    "variations": 5,
+    "custom": false
+  },
+  {
+    "name": "Roller Skater",
+    "category": "Clothing",
+    "guid": "f9f61f3c8def328469522503f9b5bedd",
+    "model": "62cb090787388084687c4020ac2e8c8f",
+    "cost": 900,
+    "variations": 3,
+    "custom": false
+  },
+  {
+    "name": "SchoolBoy",
+    "category": "Clothing",
+    "guid": "462e1013278021b4498e537fd300a0f0",
+    "model": "9125e6e4d72532545a751555e9aa11a7",
+    "cost": 900,
+    "variations": 3,
+    "custom": false
+  },
+  {
+    "name": "SchoolGirl",
+    "category": "Clothing",
+    "guid": "ac1e4b5ae53b7194384be22f2c95a29b",
+    "model": "7483ba87371c0534688aa71a425ad1a3",
+    "cost": 900,
+    "variations": 3,
+    "custom": false
+  },
+  {
+    "name": "SecretAgent",
+    "category": "Clothing",
+    "guid": "1418d6efcbbdf5944bdfe5a00035d4e3",
+    "model": "87331766028cd9446bc855b37b07be75",
+    "cost": 900,
+    "variations": 3,
+    "custom": false
+  },
+  {
+    "name": "Shorts",
+    "category": "Clothing",
+    "guid": "89d241f43edb5b14ea2e33be3fadc6bb",
+    "model": "",
+    "cost": 900,
+    "variations": 8,
+    "custom": false
+  },
+  {
+    "name": "Ski",
+    "category": "Clothing",
+    "guid": "4590a13a15b8298e0b083dafca8971a5",
+    "model": "bd27e0769323fd32c868ee5e1d2788fa",
+    "cost": 900,
+    "variations": 6,
+    "custom": false
+  },
+  {
+    "name": "Skirt",
+    "category": "Clothing",
+    "guid": "0b474f2986803a44b93716fb6c02f331",
+    "model": "7da4b400daaf058409f76814d879f7f2",
+    "cost": 900,
+    "variations": 8,
+    "custom": false
+  },
+  {
+    "name": "Snow",
+    "category": "Clothing",
+    "guid": "59927f3aa5a7652249731a45329cc2de",
+    "model": "6455734fc28f4f72d85134948d5c0038",
+    "cost": 900,
+    "variations": 3,
+    "custom": false
+  },
+  {
+    "name": "Suit",
+    "category": "Clothing",
+    "guid": "9fa585549f48452d5b54896a0f027eeb",
+    "model": "4e1e43b4f70e07dc494d3682b1477dfd",
+    "cost": 900,
+    "variations": 2,
+    "custom": false
+  },
+  {
+    "name": "Treeman",
+    "category": "Clothing",
+    "guid": "563243c9532239c4bb260c0ddf1fb1f3",
+    "model": "d6033c2f627a89b48b77ce0baabec76b",
+    "cost": 900,
+    "variations": 4,
+    "custom": false
+  },
+  {
+    "name": "Wizard",
+    "category": "Clothing",
+    "guid": "69f5546b428962e4182f1e24ea180e90",
+    "model": "54a9dd90bde7735439300196d4807b38",
+    "cost": 900,
+    "variations": 3,
+    "custom": false
+  },
+  {
+    "name": "Worker",
+    "category": "Clothing",
+    "guid": "ea96fc902d24b9147a6552e0d7d00132",
+    "model": "2bc2d559abad74d4a85522130cc54c6f",
+    "cost": 900,
+    "variations": 2,
+    "custom": false
+  },
+  {
+    "name": "Axe",
+    "category": "Club",
+    "guid": "6f0acc70e4db4ad43948a04d027ae9cf",
+    "model": "5af45947805eabc45a3df47b4d34e45f",
+    "cost": 900,
+    "variations": 2,
+    "custom": false
+  },
+  {
+    "name": "Baseballbat",
+    "category": "Club",
+    "guid": "ec1b15e1c2697634b8415e545a04d848",
+    "model": "236f562fa2fc62e40ae1419645778792",
+    "cost": 900,
+    "variations": 2,
+    "custom": false
+  },
+  {
+    "name": "Bee",
+    "category": "Club",
+    "guid": "0e4b8e85417aff34fb6afb9e617224cb",
+    "model": "7b621aaec03a96f4b823deac51010af7",
+    "cost": 900,
+    "variations": 3,
+    "custom": false
+  },
+  {
+    "name": "Bread",
+    "category": "Club",
+    "guid": "072cafa5b1eed4546af46e5db1ba7856",
+    "model": "0a44e1d00ff6fc64fabed71b7db71791",
+    "cost": 900,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "BrickMan",
+    "category": "Club",
+    "guid": "ff9b87315de5be244aa46458ba785790",
+    "model": "e050f96071fd915459076dbf778df1ca",
+    "cost": 900,
+    "variations": 4,
+    "custom": false
+  },
+  {
+    "name": "Bunny",
+    "category": "Club",
+    "guid": "b2cdcef615aa3504eb0ae3a5108d1e20",
+    "model": "2f192e7b3fa77b44d9d97c9245087357",
+    "cost": 900,
+    "variations": 4,
+    "custom": false
+  },
+  {
+    "name": "Cactus Club",
+    "category": "Club",
+    "guid": "1006419e14d7b7d4d9cfb4433f2825c6",
+    "model": "b68b7622428314a46a6cb999fc1c2a0a",
+    "cost": 900,
+    "variations": 5,
+    "custom": false
+  },
+  {
+    "name": "Chickenleg",
+    "category": "Club",
+    "guid": "978533fb56967aa4c9386099cb1e0403",
+    "model": "12ad919db185735458d56283c1835c43",
+    "cost": 900,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "ClownHammer",
+    "category": "Club",
+    "guid": "72b699864def152469160b62cfd9eef0",
+    "model": "88e47b11ae659ae488149fd6f38eca27",
+    "cost": 900,
+    "variations": 4,
+    "custom": false
+  },
+  {
+    "name": "Cyborg",
+    "category": "Club",
+    "guid": "988869f21b6e1134d87c52d6a7f03ab0",
+    "model": "70934e7828eaeff41a1b6c79291e07ac",
+    "cost": 900,
+    "variations": 3,
+    "custom": false
+  },
+  {
+    "name": "ElectricGuitar",
+    "category": "Club",
+    "guid": "e2c456e38c0abc44fb10984caf2c5c37",
+    "model": "e880de7b108f9c4438faaf9392a55487",
+    "cost": 900,
+    "variations": 7,
+    "custom": false
+  },
+  {
+    "name": "Ghost Club",
+    "category": "Club",
+    "guid": "5b0def0ffc7c1e3499d6edb7f18aac54",
+    "model": "03877c9bb44ae6648a9e0a483d652c16",
+    "cost": 900,
+    "variations": 6,
+    "custom": false
+  },
+  {
+    "name": "Hammer",
+    "category": "Club",
+    "guid": "33dceb37ce8ccd044aeec61411b9db88",
+    "model": "f995d93e3d86b8843a71cd7d53609b23",
+    "cost": 900,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Hockeystick",
+    "category": "Club",
+    "guid": "301fc9e5d9b001b488349d826998464f",
+    "model": "26de0216fbcfdd24497bb81bc6645319",
+    "cost": 900,
+    "variations": 8,
+    "custom": false
+  },
+  {
+    "name": "Icecream",
+    "category": "Club",
+    "guid": "c46a6be9f9e0402468ed60248c764eec",
+    "model": "955105ac3e878bc40af096d177f75c3a",
+    "cost": 900,
+    "variations": 3,
+    "custom": false
+  },
+  {
+    "name": "Ironmouse",
+    "category": "Club",
+    "guid": "c9ed2d942952ce846b77e103e604180b",
+    "model": "8437e4006226f6a49ad4c9f4a7ffcb54",
+    "cost": 900,
+    "variations": 3,
+    "custom": false
+  },
+  {
+    "name": "Katana",
+    "category": "Club",
+    "guid": "03d5663ecd0c7a34eb327fbaa43f8175",
+    "model": "927cde5272346e742b5d67c155dd1f79",
+    "cost": 900,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Knight",
+    "category": "Club",
+    "guid": "7173bbc1f0ebead408aa5b673be39420",
+    "model": "a22fa3cc35ddb694397d88452246e747",
+    "cost": 900,
+    "variations": 8,
+    "custom": false
+  },
+  {
+    "name": "Lollipop",
+    "category": "Club",
+    "guid": "7d51038cc7a570b4f8cfbc917d079c5e",
+    "model": "cfa063574ddbead43b50a71af0c9c257",
+    "cost": 900,
+    "variations": 3,
+    "custom": false
+  },
+  {
+    "name": "Marlin",
+    "category": "Club",
+    "guid": "29eb3f34f1453d54ca60f0173811990d",
+    "model": "9ef70a491917f9c4ea97f64d1c21dea1",
+    "cost": 900,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Morningstar",
+    "category": "Club",
+    "guid": "ce75d73ba2f127d4ab2e21e7ac154d49",
+    "model": "96d6631b9195d52478b263de0ff86dd8",
+    "cost": 900,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Paddle",
+    "category": "Club",
+    "guid": "fcc4425603d375140927f3d071b74146",
+    "model": "334e24a7017ad164aaa43dd625da76bf",
+    "cost": 900,
+    "variations": 8,
+    "custom": false
+  },
+  {
+    "name": "Pipe",
+    "category": "Club",
+    "guid": "7a945ea712dc16c4d8dae9cfa70384c6",
+    "model": "ab19809318ca5944ca203901c8438c48",
+    "cost": 900,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Postman",
+    "category": "Club",
+    "guid": "885a3d93a381efb4e880ee7426817014",
+    "model": "24ce8d9a7105b524cb33dac8d43b33f5",
+    "cost": 900,
+    "variations": 2,
+    "custom": false
+  },
+  {
+    "name": "Pufferfish",
+    "category": "Club",
+    "guid": "44852938a573c46448955561daf7d889",
+    "model": "99d468fce8ff53146a2e6134f7d4936b",
+    "cost": 900,
+    "variations": 2,
+    "custom": false
+  },
+  {
+    "name": "Scythe",
+    "category": "Club",
+    "guid": "4c24c391a44024647ac1d2b9385175b2",
+    "model": "ba4e071f85a266d4ab109a4ae8783474",
+    "cost": 900,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Ski",
+    "category": "Club",
+    "guid": "02a3411f0d2bc7849b8ecb83a375a66c",
+    "model": "2fd89234dd2369d4dbc9cd2412a14ce7",
+    "cost": 900,
+    "variations": 8,
+    "custom": false
+  },
+  {
+    "name": "Snail",
+    "category": "Club",
+    "guid": "04b88341b1c42444f84305212a1a71b5",
+    "model": "691b6968c1273ca4ca42fdaf5ff1730e",
+    "cost": 900,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Snake",
+    "category": "Club",
+    "guid": "0b377a85e2053fa4d92ff83a7bb65c1b",
+    "model": "a24dd1a6c3b5d1f40b34c94288580756",
+    "cost": 900,
+    "variations": 3,
+    "custom": false
+  },
+  {
+    "name": "Spoon",
+    "category": "Club",
+    "guid": "2b0c37afff646764689b305a77151531",
+    "model": "23ae7b0a87cd66741b7e078e4834ceb3",
+    "cost": 900,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Stopsign",
+    "category": "Club",
+    "guid": "f85a19861792b5a499c624dfd3f82138",
+    "model": "ce442ec5c3f41ff4c990e334e05a2a3b",
+    "cost": 900,
+    "variations": 2,
+    "custom": false
+  },
+  {
+    "name": "Tree Man",
+    "category": "Club",
+    "guid": "e2b9cb11c0f67724896cdd6db7b86ece",
+    "model": "03a0369ecc8a73240a4ddcbcdc91320d",
+    "cost": 900,
+    "variations": 4,
+    "custom": false
+  },
+  {
+    "name": "Umbrella",
+    "category": "Club",
+    "guid": "eda2bcc274e4c6d48a47316f36ab2444",
+    "model": "c2bb1b0395893674597312bdac2dd0e7",
+    "cost": 900,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Wizard",
+    "category": "Club",
+    "guid": "094b6778daa94db469e386aef7656994",
+    "model": "7c23de6fb8018694583dc15660e79f77",
+    "cost": 900,
+    "variations": 3,
+    "custom": false
+  },
+  {
+    "name": "Woodenleg",
+    "category": "Club",
+    "guid": "c6c8d78cc8936124eb8dddd4ebc41869",
+    "model": "9026d8fb26910384592ffa363f083356",
+    "cost": 900,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Worker",
+    "category": "Club",
+    "guid": "897825142cb842742990eed604e54557",
+    "model": "67fa61f7a27dcd249a4872ba8e2ef7da",
+    "cost": 900,
+    "variations": 2,
+    "custom": false
+  },
+  {
+    "name": "Beard with cigar",
+    "category": "FaceLower",
+    "guid": "0f6261af00949f64288a9f156193140f",
+    "model": "ef0d8060f2a49e446bd077eef33f29ac",
+    "cost": 300,
+    "variations": 12,
+    "custom": false
+  },
+  {
+    "name": "Beard",
+    "category": "FaceLower",
+    "guid": "a159cf536741aff4aa6419349cd3b47f",
+    "model": "f30b9e603b3db164bba172d03432f2e4",
+    "cost": 300,
+    "variations": 12,
+    "custom": false
+  },
+  {
+    "name": "BrownMask",
+    "category": "FaceLower",
+    "guid": "7722afc69aa9b0849ad0c5adff44f1ad",
+    "model": "59fd71c50dbca7f48a08e00587762e94",
+    "cost": 300,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Clownnose",
+    "category": "FaceLower",
+    "guid": "4262f3e28211c9a4dbf24ade4e00f2dd",
+    "model": "a66f2f15460968440a1b378c1627101a",
+    "cost": 300,
+    "variations": 8,
+    "custom": false
+  },
+  {
+    "name": "Disguise",
+    "category": "FaceLower",
+    "guid": "853fd21e887d58c46ab898224af08472",
+    "model": "ada770459fcd8464b9bcb099556dc402",
+    "cost": 300,
+    "variations": 12,
+    "custom": false
+  },
+  {
+    "name": "Duckbill",
+    "category": "FaceLower",
+    "guid": "01c2b68e53986d1429fd48ed2c85d080",
+    "model": "0a0bb354fa4b8da4c97f6218bf6bac03",
+    "cost": 300,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Line moustache",
+    "category": "FaceLower",
+    "guid": "8fc4c510df96310409111c157f62e6c5",
+    "model": "f0fffdbbc7577f04dbc31d76f3ba5623",
+    "cost": 300,
+    "variations": 12,
+    "custom": false
+  },
+  {
+    "name": "Longstache",
+    "category": "FaceLower",
+    "guid": "ebbfa03e09607d94daa5cb93fed71792",
+    "model": "2609703d432137f4c9dcd65836243bf0",
+    "cost": 300,
+    "variations": 12,
+    "custom": false
+  },
+  {
+    "name": "Madscientist moustache",
+    "category": "FaceLower",
+    "guid": "81b40fafee530cc4885c4700693bf9b8",
+    "model": "1fe3da4f0d9e1a34ca81ac93bdd51463",
+    "cost": 300,
+    "variations": 12,
+    "custom": false
+  },
+  {
+    "name": "Moustache",
+    "category": "FaceLower",
+    "guid": "4a0765462928db9458a70df20cbb13ca",
+    "model": "f9d0c87beb20b8f428c843b8957fa13a",
+    "cost": 300,
+    "variations": 12,
+    "custom": false
+  },
+  {
+    "name": "Pointy moustache",
+    "category": "FaceLower",
+    "guid": "628676c7ebe29284f8f9df9275a9f5cb",
+    "model": "4e928f46c5903af4abdbac0a86219fa7",
+    "cost": 300,
+    "variations": 12,
+    "custom": false
+  },
+  {
+    "name": "Square moustache",
+    "category": "FaceLower",
+    "guid": "3c0ababd41d84754992e0d8bfdbe0292",
+    "model": "84e8099837a00104eb81bb08556eb93d",
+    "cost": 300,
+    "variations": 12,
+    "custom": false
+  },
+  {
+    "name": "Surgical mask",
+    "category": "FaceLower",
+    "guid": "cbc3ff6a4936146488f52ba5e7c5b67c",
+    "model": "65fb665420a16cc47b1492830df570ed",
+    "cost": 300,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Wizard moustache",
+    "category": "FaceLower",
+    "guid": "058f5c53f4dad174090aa55c4df88f5c",
+    "model": "f07cb8ddb5e72dd41981f7dfa36a709d",
+    "cost": 300,
+    "variations": 12,
+    "custom": false
+  },
+  {
+    "name": "3D-Glasses",
+    "category": "Face",
+    "guid": "f0be777e6c38371488dc7fceb44171e3",
+    "model": "bccf5859bd027884d91dae907bc68c3d",
+    "cost": 300,
+    "variations": 3,
+    "custom": false
+  },
+  {
+    "name": "BigGlass",
+    "category": "Face",
+    "guid": "a915df69db380c44d855de1c0e748199",
+    "model": "4ddff6dc0c0c42e45821f731b4666671",
+    "cost": 300,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Binocular-2",
+    "category": "Face",
+    "guid": "c3c71569a8fbb474789e7716d3fc2d79",
+    "model": "af997695f85743b4ba89cb99cc3c3840",
+    "cost": 300,
+    "variations": 3,
+    "custom": false
+  },
+  {
+    "name": "Binocular-3",
+    "category": "Face",
+    "guid": "ff49ba5a451834c45b9064c4353abca1",
+    "model": "8ee4a9d515fbe1244a8b6849fa787f83",
+    "cost": 300,
+    "variations": 3,
+    "custom": false
+  },
+  {
+    "name": "Brow Wizard",
+    "category": "Face",
+    "guid": "d14aa1555ca30a3489b5b2f092a024c7",
+    "model": "8fc662a99bb571d4183d2277f1c10b3f",
+    "cost": 300,
+    "variations": 12,
+    "custom": false
+  },
+  {
+    "name": "Cool Shades",
+    "category": "Face",
+    "guid": "76e6e07502988c646a1ed5b3517aac54",
+    "model": "d4905441ed3be4544b3f8ec37f761187",
+    "cost": 300,
+    "variations": 2,
+    "custom": false
+  },
+  {
+    "name": "CyborgGlasses",
+    "category": "Face",
+    "guid": "3f76517c3f04b2f4d9a35804e052f4e2",
+    "model": "0a20147e5eec1f24b98658d28fad5e7d",
+    "cost": 300,
+    "variations": 3,
+    "custom": false
+  },
+  {
+    "name": "Eyepatch",
+    "category": "Face",
+    "guid": "86bc62d90b9cb7247881af8967a3b597",
+    "model": "813e141b211eb3144b53955c9d9cc216",
+    "cost": 300,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Gasmask",
+    "category": "Face",
+    "guid": "bf27979973c28a444ad99bbb2844951d",
+    "model": "ab55ba01a67176f44bb57544cb5f41f8",
+    "cost": 600,
+    "variations": 3,
+    "custom": false
+  },
+  {
+    "name": "GreenGlasses",
+    "category": "Face",
+    "guid": "e91731d442150714eb1af28c3df12fc7",
+    "model": "12d39968bc0ef43499691f00fe02d23e",
+    "cost": 300,
+    "variations": 5,
+    "custom": false
+  },
+  {
+    "name": "HeartShade",
+    "category": "Face",
+    "guid": "1150d8d88561892419196ceff08880a8",
+    "model": "b118b5ddb0bf73340a6b7115bd82c79a",
+    "cost": 300,
+    "variations": 5,
+    "custom": false
+  },
+  {
+    "name": "Hockeymask",
+    "category": "Face",
+    "guid": "6e553ea219288ac4186fd35bd9691b6d",
+    "model": "f167c1d7456c0114f87d5a272a27ce24",
+    "cost": 600,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Lowglasses",
+    "category": "Face",
+    "guid": "84a5de3aa439fc64d81039b029e60c79",
+    "model": "4b2436d4191f2df48b8cf84dd29d8c74",
+    "cost": 300,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Monocle",
+    "category": "Face",
+    "guid": "0c7a0be8fc94f6a4aa14fb517175e55d",
+    "model": "655a08570e871f84dad50279c7760041",
+    "cost": 300,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "PinkSunglasses",
+    "category": "Face",
+    "guid": "2da085e6617094e4f9f8af0af1a2f582",
+    "model": "462684395e8be574e89b120ca7879800",
+    "cost": 300,
+    "variations": 5,
+    "custom": false
+  },
+  {
+    "name": "Plague Doctor Mask",
+    "category": "Face",
+    "guid": "327185a6a0aeeac4bb62ee6bd4d5905f",
+    "model": "6ddcf92b0fd49b2458ab9d695977d1aa",
+    "cost": 600,
+    "variations": 6,
+    "custom": false
+  },
+  {
+    "name": "Postman",
+    "category": "Face",
+    "guid": "d46b23c28b3625d41ad57889e00f6f7e",
+    "model": "1d406f71bcfe8434b917983720c38185",
+    "cost": 300,
+    "variations": 11,
+    "custom": false
+  },
+  {
+    "name": "Roundglasses",
+    "category": "Face",
+    "guid": "8ef425d342acc3b4d9ef133de24db5bb",
+    "model": "42199467c3c0b4a44a1ce7ac5c18e171",
+    "cost": 300,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "SecretAgent",
+    "category": "Face",
+    "guid": "f8c52e22c999baf41a116095cd8561ee",
+    "model": "46ea2c1496563f84d8b01acca576429f",
+    "cost": 300,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "SleepingEyemask",
+    "category": "Face",
+    "guid": "2709c8bcebb736e49815bfbd06ac825b",
+    "model": "feb7a1c01c39e2e4f9dbcda8d4d3c337",
+    "cost": 300,
+    "variations": 5,
+    "custom": false
+  },
+  {
+    "name": "Snorkelingmask",
+    "category": "Face",
+    "guid": "59967b73e4472dc4db675133139164d7",
+    "model": "b15357e744af7d44c95900b220866db2",
+    "cost": 300,
+    "variations": 8,
+    "custom": false
+  },
+  {
+    "name": "StarGlasses",
+    "category": "Face",
+    "guid": "c2ff13b01a48ff043846bb2d6db442b9",
+    "model": "780a684b7fd53984ab96a66b7a5cc994",
+    "cost": 300,
+    "variations": 5,
+    "custom": false
+  },
+  {
+    "name": "StripeGlasses",
+    "category": "Face",
+    "guid": "9a1807803e3c0d54eb02010bad92c02c",
+    "model": "40e18c0d28be15640a29a060fef321d5",
+    "cost": 300,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Sunglasses",
+    "category": "Face",
+    "guid": "d7742feea395f7946b2fc87dfd42597d",
+    "model": "d85c08220c67f9e42a2e15b48ccdc657",
+    "cost": 300,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "SuperheroEyemask",
+    "category": "Face",
+    "guid": "8cfe465308d080a498a86dd7c3a1fc66",
+    "model": "426fe81da093d6f42a63dedd8909ff2e",
+    "cost": 300,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Swirly Glasses",
+    "category": "Face",
+    "guid": "dc3fe33453b0cd247ab66d3e6bfa4f86",
+    "model": "4ba5120979c536b4e87e3aa1a05b8c57",
+    "cost": 300,
+    "variations": 8,
+    "custom": false
+  },
+  {
+    "name": "Tengumask",
+    "category": "Face",
+    "guid": "c035fb220436dd44cb307e6adaf7bdb9",
+    "model": "67494dfaa8b49ea4a8ae122912558a96",
+    "cost": 600,
+    "variations": 2,
+    "custom": false
+  },
+  {
+    "name": "Angry",
+    "category": "Brows",
+    "guid": "a562c84a170d4b64682741f53e4947f2",
+    "model": "9942b4a4395b6bf4886d9eb3b41f0263",
+    "cost": 150,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "angry_cute_brow",
+    "category": "Brows",
+    "guid": "f89653bf52f56274aa9c5efdd711fb3a",
+    "model": "b4adf04cbc1cb3247bb15c19bd9b4eb2",
+    "cost": 150,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "cute_brow",
+    "category": "Brows",
+    "guid": "5debe0fc4f321154fb716e49757bcf61",
+    "model": "8e107840e726bc04fb3cdcad26859b5d",
+    "cost": 150,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Demon Brows",
+    "category": "Brows",
+    "guid": "929ea6cc536ea324dbcc293159a72e73",
+    "model": "5e3ee7af66d79d64086165d19314a5c0",
+    "cost": 150,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Dots",
+    "category": "Brows",
+    "guid": "0b61831d6a373db4cbec196de3a98f24",
+    "model": "d9ea5a6a519c73740b8f15e3341eab97",
+    "cost": 150,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Hey",
+    "category": "Brows",
+    "guid": "5285403b03547784c86282aafe877996",
+    "model": "82ebb603b75ff3b49a7f3af281cea863",
+    "cost": 150,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Hmm",
+    "category": "Brows",
+    "guid": "976ca2a751d27b44c991c9720f61051f",
+    "model": "2b61d830834f69b41932e986e14aa48b",
+    "cost": 150,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "IronMouseBr",
+    "category": "Brows",
+    "guid": "fc811c3f9823101be83a23aa1f43ae88",
+    "model": "06e2ab6feed50dbf5a9007cef00db458",
+    "cost": 150,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Monobrow",
+    "category": "Brows",
+    "guid": "f607a34a40b5fff40b8632c1d6e34bc3",
+    "model": "54b1b6300ae87aa4e81314577c4d48d4",
+    "cost": 150,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Sad Dot",
+    "category": "Brows",
+    "guid": "015c25c3ac114f849a379bf8aad55abf",
+    "model": "b3dcfb376a7586e4082b7ebd88825668",
+    "cost": 150,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Straight",
+    "category": "Brows",
+    "guid": "81c96e80167970d439dfd91f5dfa73a2",
+    "model": "6a25437778c2c594187d72bca0943355",
+    "cost": 150,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Thick",
+    "category": "Brows",
+    "guid": "4d0245588c5094641a8e8febe6c4aa2b",
+    "model": "02aaf092685cbca449b44c25dc0e4325",
+    "cost": 150,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Vertical",
+    "category": "Brows",
+    "guid": "4423c8967a3cf86409b2400363fa0115",
+    "model": "6d710a0e9afc2d34d96eca50f76c65f0",
+    "cost": 150,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Worried",
+    "category": "Brows",
+    "guid": "38cbac0346af8d0488b0c0c3a6bf4743",
+    "model": "ce7c5d63d125c3b4d9a2763eda4ff938",
+    "cost": 150,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Blob",
+    "category": "Cheeks",
+    "guid": "2e20a5883853ef3489f492cf6d5b87f1",
+    "model": "88597baa407d1664da4625aef0a3f30b",
+    "cost": 150,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Demon Cheeks",
+    "category": "Cheeks",
+    "guid": "8dc755c2e8e69fb4bbed8d715228c91b",
+    "model": "944c00b81535a46458bde2d1a227e94a",
+    "cost": 150,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Freckles",
+    "category": "Cheeks",
+    "guid": "1792c14cd8130a142b4bf9140fa7430c",
+    "model": "d38f205de3737494aa48a499e6805b8c",
+    "cost": 150,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Heart",
+    "category": "Cheeks",
+    "guid": "82e335798693a954bb043f2421649abe",
+    "model": "26dc395607f4fa744ba6bcbb01b83362",
+    "cost": 150,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Lines",
+    "category": "Cheeks",
+    "guid": "b3fe9cbb2550d3a4da9853c223da2b6e",
+    "model": "b749cac991f697f4bb8fdea564c8fa79",
+    "cost": 150,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Stars",
+    "category": "Cheeks",
+    "guid": "2a117ab43672d8b40afef202241333fc",
+    "model": "89e687a3dc4340143b531bf264cf1343",
+    "cost": 150,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Swirl",
+    "category": "Cheeks",
+    "guid": "12d700ea13546ff4b8f72a0b12d98c96",
+    "model": "5c8a6398d4e6a8e44b218f61fe5bc941",
+    "cost": 150,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Wzw",
+    "category": "Cheeks",
+    "guid": "fb45b9c137862fe4cb2afec456ab4e77",
+    "model": "cebc13cdfc60923419ba3608c22c52a0",
+    "cost": 150,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Alien",
+    "category": "Eyes",
+    "guid": "f3aab9d548e98d443b164027e86bcfd8",
+    "model": "fa70866a5dbe7f34b95316ea0c2a565b",
+    "cost": 150,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Angry",
+    "category": "Eyes",
+    "guid": "04fe571b6bced4f49929a99f17547555",
+    "model": "efdb132da887bb74f81fb36f4b77276d",
+    "cost": 150,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Blink",
+    "category": "Eyes",
+    "guid": "af0c83ea906366e499f9e2dcec505020",
+    "model": "d24ddd5a92182c14789bddc9910d4cea",
+    "cost": 150,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Cartoon",
+    "category": "Eyes",
+    "guid": "2fbee1a7473fccb4e81ef010abc37b87",
+    "model": "6851362418ef614408df079d81f58429",
+    "cost": 150,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Cat 2",
+    "category": "Eyes",
+    "guid": "7d8ae54a4a570ac4a91c275d892d40c9",
+    "model": "775e9a10b09aa634aa0da14d1e4eeee7",
+    "cost": 150,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Cat",
+    "category": "Eyes",
+    "guid": "7175ad3b047dbc749a8be4850a426519",
+    "model": "c3be98675f2d3124aa22c3a6d126971a",
+    "cost": 150,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Cyclops",
+    "category": "Eyes",
+    "guid": "37818cbb8fbdcc94ea7fec9cd33acfe9",
+    "model": "3c10fe7fae8207849bd553fb11e26f2e",
+    "cost": 150,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Dead inside",
+    "category": "Eyes",
+    "guid": "711a85397e5325f4aaec35d8e6d60f62",
+    "model": "eefaddb2d708a5b4eb708a04adc3099a",
+    "cost": 150,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Demon",
+    "category": "Eyes",
+    "guid": "9817a29449e97f44e8c4e2262c7e49d7",
+    "model": "9b6f21810710364408d9a3c3dd4c6585",
+    "cost": 150,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Dot",
+    "category": "Eyes",
+    "guid": "27c10fbfc6ca38b4192454f975263f9a",
+    "model": "b26d2dd006858e94c985410b769c3fc1",
+    "cost": 150,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Happy",
+    "category": "Eyes",
+    "guid": "47839cee176510b49abb491e585499b2",
+    "model": "d07292cecca38f74ba71c1b02dc7629b",
+    "cost": 150,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Inverse",
+    "category": "Eyes",
+    "guid": "cac01c1c38057ce418632c1ae411847c",
+    "model": "17fd2da4f5846524db2403a3c65316ba",
+    "cost": 150,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "IronMouse",
+    "category": "Eyes",
+    "guid": "3e72379d6ebaa34ca979284d7c627e41",
+    "model": "8152c03a32e6ba8358a9f4f1075d0971",
+    "cost": 150,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Lizard",
+    "category": "Eyes",
+    "guid": "9d1e319c7c56eba448506a4be105c08e",
+    "model": "f8d0ef9a2c8126c4eb83d7ce6a8757b9",
+    "cost": 150,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Oval",
+    "category": "Eyes",
+    "guid": "6f98b1858dcdcc04bb55603c008851ea",
+    "model": "be4395f2e3f95fb40a1402a2042b28fa",
+    "cost": 150,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Round",
+    "category": "Eyes",
+    "guid": "ddda75b7e6a16854095a3d97f6966973",
+    "model": "d7c94046466267e4da2d606af882ae2e",
+    "cost": 150,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Sad",
+    "category": "Eyes",
+    "guid": "fb9928bcbe5d79944a4cd9f4025fce2c",
+    "model": "fd9d5b0a1b138054b8b052d8c614a2be",
+    "cost": 150,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Sleepy",
+    "category": "Eyes",
+    "guid": "3feefdc90fc094f41999cdaa92959580",
+    "model": "0410c16939d22344e84db10b1c425b9b",
+    "cost": 150,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Wink",
+    "category": "Eyes",
+    "guid": "d06e0f6a703641449ae319433b9cbb15",
+    "model": "57ad0476e09c72b4b9a5639b92942836",
+    "cost": 150,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Worried",
+    "category": "Eyes",
+    "guid": "c52be5a4e3a933d498f410da0d053f13",
+    "model": "dcad56a7e8e03b64181e5bd53bffac46",
+    "cost": 150,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Blep",
+    "category": "Mouth",
+    "guid": "cabfbd90721d26342b3a5ea50fa24e86",
+    "model": "5358657e77a5c8442886158753284145",
+    "cost": 150,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Cat",
+    "category": "Mouth",
+    "guid": "64c895191f5048649ac741d8cd0deb10",
+    "model": "6e0d9ec18b0514a4097272bd3526aea1",
+    "cost": 150,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Cheek",
+    "category": "Mouth",
+    "guid": "8a3202cea93d2604da832cc052a4f076",
+    "model": "508fddce031c5ba4d85f8ca98d0b4140",
+    "cost": 150,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Corner",
+    "category": "Mouth",
+    "guid": "ce226818788ae2943a65ddac5104275a",
+    "model": "54bc858cbcc888a4c87934aaedcf312d",
+    "cost": 150,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Cute",
+    "category": "Mouth",
+    "guid": "8d9801ebcf6a98947950c339526e6a6e",
+    "model": "eccd31a21fd342f49b049002a65640f5",
+    "cost": 150,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Demon Mouth",
+    "category": "Mouth",
+    "guid": "40f5da690b417654ba9553fbd13ab374",
+    "model": "4f00727d0e62969459adf0808ffaa84d",
+    "cost": 150,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Dot",
+    "category": "Mouth",
+    "guid": "516f439ae9767204098e0262ea88c142",
+    "model": "121e5d33920f5284e96f19e2b1aeece9",
+    "cost": 150,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Eee",
+    "category": "Mouth",
+    "guid": "896943b5d19120f4baa55cd88962f5a8",
+    "model": "e470d4e4d9da7ad458faf719353ea8de",
+    "cost": 150,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Hippo",
+    "category": "Mouth",
+    "guid": "aa153ca4223481a4397143738dad424c",
+    "model": "6285defeb6d12734f83aefdce72bd906",
+    "cost": 150,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Ironmouse Mouth",
+    "category": "Mouth",
+    "guid": "391c1655db2cebc9f847a83efeabd813",
+    "model": "dda09c30fa960defb9af743b1752dbdd",
+    "cost": 150,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Kiss",
+    "category": "Mouth",
+    "guid": "1289ea8c5458dea4f8b432db37a86a45",
+    "model": "0b71fbb753d8d8a4ba47214577f4f739",
+    "cost": 150,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Labuba face",
+    "category": "Mouth",
+    "guid": "0181429914cdb9e408175153be7bfcda",
+    "model": "45431e1424d8ef040833d73c58d534ef",
+    "cost": 150,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Open",
+    "category": "Mouth",
+    "guid": "f9b868ed5ddec984da3531fb16c2aa24",
+    "model": "ac031078c46092e41925de7aeed30cb1",
+    "cost": 150,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Small",
+    "category": "Mouth",
+    "guid": "0110f94400c379c45a25939ca36778ec",
+    "model": "1266b7ed0a1ff594b8db96b83193cd9a",
+    "cost": 150,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Smile",
+    "category": "Mouth",
+    "guid": "828b3e822a8c5394a88ff13ccc162f21",
+    "model": "9dc90d85ba6ee564a81850c2799a8ad8",
+    "cost": 150,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Straight",
+    "category": "Mouth",
+    "guid": "1b58af4bf8ab955449c005f16d28d96a",
+    "model": "ce77adfc96fe75f499f0da29caa90349",
+    "cost": 150,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Teethy",
+    "category": "Mouth",
+    "guid": "cebf043ff33cd124681332bd47281dcd",
+    "model": "a90a2f07c6166d9469e08a2989c26478",
+    "cost": 150,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Tongue",
+    "category": "Mouth",
+    "guid": "7344cda27b387b84d8fc41565700e859",
+    "model": "fb823fe989b407f469f7a873f9aa0b22",
+    "cost": 150,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Tooth open",
+    "category": "Mouth",
+    "guid": "d4dcf6a0f70d46e4f8abb81e14407114",
+    "model": "5b8cb50def05cf84a9daf3408c71ebcb",
+    "cost": 150,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Tooth",
+    "category": "Mouth",
+    "guid": "a6ec300c9f9024941a7cfbcdffddb26d",
+    "model": "a40678bcb3eca6f43a4ebf5c6fedfec6",
+    "cost": 150,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Vee",
+    "category": "Mouth",
+    "guid": "e47c7da9f709d574e92eca28cb9fa7ba",
+    "model": "714b470d05646474dad483a206dd7e11",
+    "cost": 150,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Wave",
+    "category": "Mouth",
+    "guid": "1245d2221fa26394b8d682d35fc9c466",
+    "model": "aa547e69259c40849b7567ee18d03766",
+    "cost": 150,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Acorn",
+    "category": "Golfball",
+    "guid": "7d25e54c9fbe3cb47a2e42a64542720e",
+    "model": "f48fca70886eb1a438bdd024cbb8eb88",
+    "cost": 300,
+    "variations": 2,
+    "custom": false
+  },
+  {
+    "name": "Alien",
+    "category": "Golfball",
+    "guid": "fcced8dfec604b0479544ecfd72ad6ed",
+    "model": "df4405cf485493b419654887e74d286a",
+    "cost": 300,
+    "variations": 8,
+    "custom": false
+  },
+  {
+    "name": "Apples",
+    "category": "Golfball",
+    "guid": "4400f661158248543a030a1484b50604",
+    "model": "810af52613b4feb44b83b3e2f51152f6",
+    "cost": 300,
+    "variations": 2,
+    "custom": false
+  },
+  {
+    "name": "Billiard",
+    "category": "Golfball",
+    "guid": "9c311942b6301e14eaca64fb73146518",
+    "model": "ac5b0d9ccaa2817439356c4123f2f081",
+    "cost": 300,
+    "variations": 5,
+    "custom": false
+  },
+  {
+    "name": "Brain",
+    "category": "Golfball",
+    "guid": "df9059bb84f1b0f4f964fbb8d20cb92f",
+    "model": "b544ac9dbe4e36e44b2a4c2c14a7cc65",
+    "cost": 300,
+    "variations": 3,
+    "custom": false
+  },
+  {
+    "name": "BrickMan",
+    "category": "Golfball",
+    "guid": "b91c943d61257d14098119810c608d05",
+    "model": "293c6e297747ae545849c9c79666b384",
+    "cost": 300,
+    "variations": 4,
+    "custom": false
+  },
+  {
+    "name": "Cinamon Roll",
+    "category": "Golfball",
+    "guid": "847870d6d1dff2f4b9aae6d3f1dae28d",
+    "model": "1747154c3e0295447902cfe75091eb7b",
+    "cost": 300,
+    "variations": 3,
+    "custom": false
+  },
+  {
+    "name": "Clown",
+    "category": "Golfball",
+    "guid": "cd140efe94cd6884fb42947c12e72578",
+    "model": "6553e8c38344513429a2888324faf150",
+    "cost": 300,
+    "variations": 4,
+    "custom": false
+  },
+  {
+    "name": "CrumpledPaper",
+    "category": "Golfball",
+    "guid": "9f48e47a82087f34489b4dcde5516210",
+    "model": "449dbd5bf5fe8e547888167ea7bb5ab5",
+    "cost": 300,
+    "variations": 2,
+    "custom": false
+  },
+  {
+    "name": "Disco",
+    "category": "Golfball",
+    "guid": "b0740ceae896f354c8392bce842e2d99",
+    "model": "2db893b9fad47f543813121977416901",
+    "cost": 300,
+    "variations": 5,
+    "custom": false
+  },
+  {
+    "name": "Egg Ball",
+    "category": "Golfball",
+    "guid": "c0e65065664afd643a45c88e53f7c1bb",
+    "model": "0c2b4a1cdbc160f46a52e59e4f8881f8",
+    "cost": 300,
+    "variations": 9,
+    "custom": false
+  },
+  {
+    "name": "EyeBall",
+    "category": "Golfball",
+    "guid": "cc372870e2840064e9ce3572e1345637",
+    "model": "fe11d69a9f8ab3947a92fbbf70faaed6",
+    "cost": 300,
+    "variations": 5,
+    "custom": false
+  },
+  {
+    "name": "Fish",
+    "category": "Golfball",
+    "guid": "207e5f7e6a267d24cac301e5af840491",
+    "model": "bb117578d932c174a81573113eee54fc",
+    "cost": 300,
+    "variations": 5,
+    "custom": false
+  },
+  {
+    "name": "Ironmouse",
+    "category": "Golfball",
+    "guid": "0f8a24e305706544fba40c022e4915b6",
+    "model": "e7a0fe1b0f6965043bb029a8db3695a7",
+    "cost": 300,
+    "variations": 3,
+    "custom": false
+  },
+  {
+    "name": "PillBug",
+    "category": "Golfball",
+    "guid": "d7165acf9b64e4e4291b0a4c537f32bc",
+    "model": "09ee5fbb7c5356e43ad4d32b5f8ce64a",
+    "cost": 300,
+    "variations": 11,
+    "custom": false
+  },
+  {
+    "name": "Pinecone",
+    "category": "Golfball",
+    "guid": "842f7a8b4649bbf40aa77b258fc53e12",
+    "model": "de36fe9d20596394bbd18a6ae801e08b",
+    "cost": 300,
+    "variations": 2,
+    "custom": false
+  },
+  {
+    "name": "RockBall",
+    "category": "Golfball",
+    "guid": "7a72b7c614541674b82931fa739baa8f",
+    "model": "cf3a9f041c30f8c4abda48248efd3e9a",
+    "cost": 300,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "SnowBall",
+    "category": "Golfball",
+    "guid": "db036f761273e7645baabc4f68a55bcd",
+    "model": "4c3f5f8e3fc116c4b9127e4d440553bf",
+    "cost": 300,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "SoftBall",
+    "category": "Golfball",
+    "guid": "be716afe1146a7e4a910667e71d260a3",
+    "model": "7141976a62dec074992e5e87147dc7d0",
+    "cost": 300,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Spaghetti",
+    "category": "Golfball",
+    "guid": "97936d3cf29fa7646bf6e2e8f3fbef52",
+    "model": "a9a291f238a5203489fe168cb93ebd5b",
+    "cost": 300,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "StarBall",
+    "category": "Golfball",
+    "guid": "ba77fded681027e4f990d6d6a83b0614",
+    "model": "569b4cbc284a73148b70bb3eeec8986e",
+    "cost": 300,
+    "variations": 5,
+    "custom": false
+  },
+  {
+    "name": "Tennis",
+    "category": "Golfball",
+    "guid": "2a3b382b500ca59448cf5a331ab35d69",
+    "model": "d38de479247cc2649a17b0ec25c4f541",
+    "cost": 300,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Wool",
+    "category": "Golfball",
+    "guid": "3de8ba004c186844d991e719e5ce0f4d",
+    "model": "5dc3d083f110b2f4fbbba40fb515efaa",
+    "cost": 300,
+    "variations": 5,
+    "custom": false
+  },
+  {
+    "name": "Afro",
+    "category": "Hair",
+    "guid": "f888b6e1d5899fc42abda2d2f7726fbd",
+    "model": "d6acdf5c2a4f38c418fba986d5b6833b",
+    "cost": 600,
+    "variations": 12,
+    "custom": false
+  },
+  {
+    "name": "Bob",
+    "category": "Hair",
+    "guid": "7aaa2a18d0260cf44a32875fb53b71dc",
+    "model": "d2334b1de7e79fe4ba5187d34234cc59",
+    "cost": 600,
+    "variations": 12,
+    "custom": false
+  },
+  {
+    "name": "Bouffant",
+    "category": "Hair",
+    "guid": "ee352b30639fdc74dbc9bd39fddad5be",
+    "model": "10a2dafbe1d37484dbfc5f1d8933c0ec",
+    "cost": 600,
+    "variations": 12,
+    "custom": false
+  },
+  {
+    "name": "Bowlcut",
+    "category": "Hair",
+    "guid": "dcb300226a6bcfb4bbc1034276452432",
+    "model": "6af8f97277a93fd468e0f5893888e241",
+    "cost": 600,
+    "variations": 12,
+    "custom": false
+  },
+  {
+    "name": "Bun",
+    "category": "Hair",
+    "guid": "767c0ee46abd59b42bcf92591223fb46",
+    "model": "01853e5fa812aa6489ab39f45117c593",
+    "cost": 600,
+    "variations": 12,
+    "custom": false
+  },
+  {
+    "name": "Buzzcut",
+    "category": "Hair",
+    "guid": "817f7a651789eaf4a97ef77a20ad53e8",
+    "model": "18b9d454ea449634b889808080d5d5c9",
+    "cost": 600,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "ChineseBraid",
+    "category": "Hair",
+    "guid": "ae763dc41a718cc499d9b887bafe0872",
+    "model": "609f84f3634c97746aa89ad7e536e14c",
+    "cost": 600,
+    "variations": 12,
+    "custom": false
+  },
+  {
+    "name": "Clown",
+    "category": "Hair",
+    "guid": "a54d8e7d91b7ced408fd9dbd6a6207c8",
+    "model": "85839f330485eae4dbf9a40115c7f83e",
+    "cost": 600,
+    "variations": 12,
+    "custom": false
+  },
+  {
+    "name": "Coils",
+    "category": "Hair",
+    "guid": "4b54542dc8d8bb74d9299533ad60d173",
+    "model": "dec79f249822b2641b4e33cd07e5ba84",
+    "cost": 600,
+    "variations": 12,
+    "custom": false
+  },
+  {
+    "name": "Cornrows",
+    "category": "Hair",
+    "guid": "383f45c4e33201342b6d378044a2e69e",
+    "model": "036dfb39c3025604c98ddb5e496dc1c5",
+    "cost": 600,
+    "variations": 12,
+    "custom": false
+  },
+  {
+    "name": "Curly",
+    "category": "Hair",
+    "guid": "ddab35e3d9967de44a9ec674addae18e",
+    "model": "35d5083a31bc65f49b0e527390fc1b79",
+    "cost": 600,
+    "variations": 12,
+    "custom": false
+  },
+  {
+    "name": "Default Long",
+    "category": "Hair",
+    "guid": "d3146131379ed65408881ca87a41ed6a",
+    "model": "ad625b2fca7f4be42abe9336399124a8",
+    "cost": 600,
+    "variations": 12,
+    "custom": false
+  },
+  {
+    "name": "Default Short",
+    "category": "Hair",
+    "guid": "45be56f98b435604ab5a39af7831cf1d",
+    "model": "c75d0ef0c3ae40e479de85441a6863b6",
+    "cost": 600,
+    "variations": 12,
+    "custom": false
+  },
+  {
+    "name": "Demon MediumHair",
+    "category": "Hair",
+    "guid": "ab329251020cb9b41995d027636fca1e",
+    "model": "d18c64d28827d13439d1ef8cbf5bb7bc",
+    "cost": 600,
+    "variations": 12,
+    "custom": false
+  },
+  {
+    "name": "Demon ShortHair",
+    "category": "Hair",
+    "guid": "b76df96a1d12fb4428e4a91ba5d6b9cb",
+    "model": "f3f3667169af60944b03e287dfa378d0",
+    "cost": 600,
+    "variations": 12,
+    "custom": false
+  },
+  {
+    "name": "Dreadlocks",
+    "category": "Hair",
+    "guid": "fe07ca27fc974b847b57b22b5a1ce881",
+    "model": "4084c82a2ac1e5649bd983829a15192d",
+    "cost": 600,
+    "variations": 12,
+    "custom": false
+  },
+  {
+    "name": "Emo",
+    "category": "Hair",
+    "guid": "90ade22174a29514d9b140dc37758974",
+    "model": "f3efb45dd1152f94798c14d7c5b24526",
+    "cost": 600,
+    "variations": 12,
+    "custom": false
+  },
+  {
+    "name": "Fancyponytail",
+    "category": "Hair",
+    "guid": "e08033db0ef34074780b71e99a4df398",
+    "model": "d8508c8476a3b704b89b1ef91f95287f",
+    "cost": 600,
+    "variations": 12,
+    "custom": false
+  },
+  {
+    "name": "Flattop",
+    "category": "Hair",
+    "guid": "778e17489bb2b8e4faa29f586833e1aa",
+    "model": "567d435381a044c49abad72ff0b9a191",
+    "cost": 600,
+    "variations": 12,
+    "custom": false
+  },
+  {
+    "name": "Gothic",
+    "category": "Hair",
+    "guid": "a30b530cbae9f9f4fa7e2966c540e67f",
+    "model": "4974b6721fc34e84aa2cda2363e997c4",
+    "cost": 600,
+    "variations": 12,
+    "custom": false
+  },
+  {
+    "name": "HalfPony",
+    "category": "Hair",
+    "guid": "67dcd6c10f3836c40bf7a5d3bb2ebc39",
+    "model": "c1845ffaecb14c640ad3e5b0ae6db0a8",
+    "cost": 600,
+    "variations": 12,
+    "custom": false
+  },
+  {
+    "name": "HeadbandShort",
+    "category": "Hair",
+    "guid": "125b023432936c84e9910059877dca62",
+    "model": "991c689e05fc0fe4895a06f7fe731e38",
+    "cost": 600,
+    "variations": 12,
+    "custom": false
+  },
+  {
+    "name": "Himecut",
+    "category": "Hair",
+    "guid": "468a884366517a343b325317e73c9438",
+    "model": "d430fce1936380349a9e4a8d9f9be84d",
+    "cost": 600,
+    "variations": 12,
+    "custom": false
+  },
+  {
+    "name": "Ironmouse",
+    "category": "Hair",
+    "guid": "4614b503a97c8524d9e4a0a1d827fcee",
+    "model": "189c29d4d3d1ac64b926c92d7e91dfce",
+    "cost": 600,
+    "variations": 3,
+    "custom": false
+  },
+  {
+    "name": "LongCurl",
+    "category": "Hair",
+    "guid": "104b5f139a69fea4baab0315096a1c79",
+    "model": "87819fa46d57f68458dfee95c6153435",
+    "cost": 600,
+    "variations": 12,
+    "custom": false
+  },
+  {
+    "name": "LowPonyBraid",
+    "category": "Hair",
+    "guid": "a4f8ccef448cee9408f2de39ea4105dd",
+    "model": "a45029bfebc9d2547bbe75a9a872ae45",
+    "cost": 600,
+    "variations": 12,
+    "custom": false
+  },
+  {
+    "name": "LowTwinBraid",
+    "category": "Hair",
+    "guid": "4c2ad725dcd9b4d46bf4dea6657b8f82",
+    "model": "cf7c110f113dcc946bb40735f3c5d7f9",
+    "cost": 600,
+    "variations": 12,
+    "custom": false
+  },
+  {
+    "name": "Madscientist",
+    "category": "Hair",
+    "guid": "2b24fdef028bd434b80306652a2b340e",
+    "model": "fc9ff3e1e5379e14da431a923b89d3b9",
+    "cost": 600,
+    "variations": 12,
+    "custom": false
+  },
+  {
+    "name": "MedievalMonk",
+    "category": "Hair",
+    "guid": "d38d6f65499ce0c4ebc0dc8a5b366077",
+    "model": "ac76dabe431b39445944ee0d801ebd55",
+    "cost": 600,
+    "variations": 12,
+    "custom": false
+  },
+  {
+    "name": "Microbangs",
+    "category": "Hair",
+    "guid": "1c99fab967ef289408158528d5868554",
+    "model": "858e66cd2b1793d4bbad43559078288e",
+    "cost": 600,
+    "variations": 12,
+    "custom": false
+  },
+  {
+    "name": "Mohawk",
+    "category": "Hair",
+    "guid": "89788645aa7affe40b632682f7591926",
+    "model": "692b09d21a02ebe40b60b82280ab1466",
+    "cost": 600,
+    "variations": 13,
+    "custom": false
+  },
+  {
+    "name": "Oldman",
+    "category": "Hair",
+    "guid": "342f2875289d9e14baf625f4e6e3fe14",
+    "model": "b5e85e0a104a21d45b6e61aefa7ee66e",
+    "cost": 600,
+    "variations": 12,
+    "custom": false
+  },
+  {
+    "name": "Pompadour",
+    "category": "Hair",
+    "guid": "c354f9de586efaa4c851004d7c0f46f3",
+    "model": "9c8cb44ced4f2fa44bce4494b475a2df",
+    "cost": 600,
+    "variations": 12,
+    "custom": false
+  },
+  {
+    "name": "Ponytail",
+    "category": "Hair",
+    "guid": "3dd1953cca705564aa0e0f9093db60d4",
+    "model": "3742b7dbc392d6548895baefed6070f7",
+    "cost": 600,
+    "variations": 12,
+    "custom": false
+  },
+  {
+    "name": "ShaggyShort",
+    "category": "Hair",
+    "guid": "8c7d8daa8a744564982583364eea8b2c",
+    "model": "5b09d6119b302c04ea26d1f18861c77f",
+    "cost": 600,
+    "variations": 12,
+    "custom": false
+  },
+  {
+    "name": "ShortSpiky",
+    "category": "Hair",
+    "guid": "10a39a8c9771bbb458dd67d17070bd2f",
+    "model": "143c8307d49abec4e9e8df5ef630081b",
+    "cost": 600,
+    "variations": 12,
+    "custom": false
+  },
+  {
+    "name": "ShortTwinBraid",
+    "category": "Hair",
+    "guid": "067de62ec05fa9847bcc3330fe279afc",
+    "model": "4ce98efe48a818946b8bb5b578a650e2",
+    "cost": 600,
+    "variations": 12,
+    "custom": false
+  },
+  {
+    "name": "ShortTwinTail",
+    "category": "Hair",
+    "guid": "9c86d5e6102ec0540bac61261f264fbf",
+    "model": "26b057e933038114bb71fcf3cd09cc7a",
+    "cost": 600,
+    "variations": 12,
+    "custom": false
+  },
+  {
+    "name": "Side Shave",
+    "category": "Hair",
+    "guid": "398eb5ed24be44648971c2bc03a3fe64",
+    "model": "f60dea51e52e45141b59337ae3e0906e",
+    "cost": 600,
+    "variations": 12,
+    "custom": false
+  },
+  {
+    "name": "SleekLong",
+    "category": "Hair",
+    "guid": "a5fc91ada5258da46bfc18dabe93fa87",
+    "model": "c1af777d2d7e767488a990546e8f6af1",
+    "cost": 600,
+    "variations": 12,
+    "custom": false
+  },
+  {
+    "name": "Spacebuns",
+    "category": "Hair",
+    "guid": "dfefdfa4ce3b2c343b281a67ab20bc1b",
+    "model": "22b945d0ffd7e364ba36809551dd2ca4",
+    "cost": 600,
+    "variations": 12,
+    "custom": false
+  },
+  {
+    "name": "Spiky Rocker",
+    "category": "Hair",
+    "guid": "cfa964a2f728dfe43a2e7fb643679ca2",
+    "model": "699e25f0dc4c27c44b9661336760376e",
+    "cost": 600,
+    "variations": 13,
+    "custom": false
+  },
+  {
+    "name": "SwirlCurly",
+    "category": "Hair",
+    "guid": "f0fbd9e7f9ed2064198a24790cf77cc8",
+    "model": "a23ca93f427a7e04db14c6886494c8cf",
+    "cost": 600,
+    "variations": 12,
+    "custom": false
+  },
+  {
+    "name": "Wave",
+    "category": "Hair",
+    "guid": "060c94fea25c5144aa52d9fb363ac3af",
+    "model": "887e71e507860b942ac0bb34e96e312b",
+    "cost": 600,
+    "variations": 12,
+    "custom": false
+  },
+  {
+    "name": "Whitepoofy",
+    "category": "Hair",
+    "guid": "2fc77065b51f33342afed1acf7915439",
+    "model": "0d5e1b0047f5a2a42905ed1e66bb4356",
+    "cost": 600,
+    "variations": 12,
+    "custom": false
+  },
+  {
+    "name": "Wizard",
+    "category": "Hair",
+    "guid": "83c79ba59a964ad4eb34f51023f043a7",
+    "model": "1409e4782ff90b040a2aae118cdf099d",
+    "cost": 600,
+    "variations": 12,
+    "custom": false
+  },
+  {
+    "name": "WolfCut",
+    "category": "Hair",
+    "guid": "9c685a4926c0d844988b92e0b0a8a5a9",
+    "model": "19eb3257036c7ad4b89e5d3dc74ad5d7",
+    "cost": 600,
+    "variations": 12,
+    "custom": false
+  },
+  {
+    "name": "90s",
+    "category": "Hat",
+    "guid": "22fac4dfec9d16d44958100be41aaf3b",
+    "model": "3d29bf918c4ea4d42b630695d5b606f5",
+    "cost": 600,
+    "variations": 10,
+    "custom": false
+  },
+  {
+    "name": "Alien",
+    "category": "Hat",
+    "guid": "4c49d33c731d8184389d3dfc90b6a757",
+    "model": "3ae7d82cdadcdfe4195822881d322004",
+    "cost": 600,
+    "variations": 8,
+    "custom": false
+  },
+  {
+    "name": "Backwards Ballcap",
+    "category": "Hat",
+    "guid": "4889deef302dbd64eaf2e1d3c3ff4a0f",
+    "model": "f3f04535247a6824a8f6963e6fdb1ff6",
+    "cost": 600,
+    "variations": 3,
+    "custom": false
+  },
+  {
+    "name": "Beanie",
+    "category": "Hat",
+    "guid": "3118a79986c30334daae2c0564fa8fd7",
+    "model": "a78bc4db3b672044bae95e50c2622166",
+    "cost": 600,
+    "variations": 8,
+    "custom": false
+  },
+  {
+    "name": "Bread",
+    "category": "Hat",
+    "guid": "376d0bb67ff698441b92ed4392874c78",
+    "model": "9c6aa6020a0e819458c460c7ea469a2c",
+    "cost": 600,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Bunny Band",
+    "category": "Hat",
+    "guid": "663c9ac3887ebde499a91fc3517ef24c",
+    "model": "c4bf7d3e8089f1c45b72cccb1eee13f1",
+    "cost": 600,
+    "variations": 2,
+    "custom": false
+  },
+  {
+    "name": "CatEar",
+    "category": "Hat",
+    "guid": "5969ccc173b69cd42b53d9a624384453",
+    "model": "a503372c75f0316409eca7fc27ceaa0c",
+    "cost": 600,
+    "variations": 12,
+    "custom": false
+  },
+  {
+    "name": "Chefhat",
+    "category": "Hat",
+    "guid": "fdcc9f549c62d0d4db5bc3664dd5fee4",
+    "model": "c2dacb63d000fa34384689ef9b7b57e8",
+    "cost": 600,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Cowboy",
+    "category": "Hat",
+    "guid": "011a9549ecf23a64ab57c05675214efa",
+    "model": "e2501eaba2c9cf6439e467e1353a9b15",
+    "cost": 600,
+    "variations": 2,
+    "custom": false
+  },
+  {
+    "name": "Crown",
+    "category": "Hat",
+    "guid": "afff6d52e037e3f46af45799e59574f0",
+    "model": "b0c20ddbce75b3c41a7c085bbb6c53a7",
+    "cost": 600,
+    "variations": 3,
+    "custom": false
+  },
+  {
+    "name": "Cyborg",
+    "category": "Hat",
+    "guid": "44aca97311202c148b6eb38a7c673a8f",
+    "model": "d98d76df875df3240bf597da4e52b682",
+    "cost": 600,
+    "variations": 3,
+    "custom": false
+  },
+  {
+    "name": "Default Hat",
+    "category": "Hat",
+    "guid": "aafa206d0d83c3941bbbe170a14c06fc",
+    "model": "878d09a8fae441b4c9b2b49b1e476fee",
+    "cost": 600,
+    "variations": 10,
+    "custom": false
+  },
+  {
+    "name": "Demon Horn 2",
+    "category": "Hat",
+    "guid": "6ab85e9b68b8df7428f37b9dd9d2608b",
+    "model": "9bea595dcb3d1ff4bbfd481883a0cfb5",
+    "cost": 600,
+    "variations": 5,
+    "custom": false
+  },
+  {
+    "name": "Demon Horn",
+    "category": "Hat",
+    "guid": "b118ed7d68e31234f81428fb52c6e466",
+    "model": "81da737fd745ec7488bb8eee22adb981",
+    "cost": 600,
+    "variations": 5,
+    "custom": false
+  },
+  {
+    "name": "DrinkHelm",
+    "category": "Hat",
+    "guid": "756cbfacf29f694409f6b96264df1841",
+    "model": "9d039ec1a88e86c458c9e1aa127d2ec0",
+    "cost": 600,
+    "variations": 2,
+    "custom": false
+  },
+  {
+    "name": "Egg",
+    "category": "Hat",
+    "guid": "3e6a90e26af9a864d9b83ee7e0550bf2",
+    "model": "ff7feebc50ea27549a1940a521309113",
+    "cost": 600,
+    "variations": 2,
+    "custom": false
+  },
+  {
+    "name": "Fish Cap",
+    "category": "Hat",
+    "guid": "93c04a3b851220344a3ebd6a94f0137c",
+    "model": "6dc7d9ad93b847c478b31d79d4bbedd5",
+    "cost": 600,
+    "variations": 2,
+    "custom": false
+  },
+  {
+    "name": "Flower Wreath",
+    "category": "Hat",
+    "guid": "f95f28b2fecf3d143ae759a8b5e56ccf",
+    "model": "220935cd2ee0d4148b91fe80053f2af0",
+    "cost": 600,
+    "variations": 5,
+    "custom": false
+  },
+  {
+    "name": "Glengarry",
+    "category": "Hat",
+    "guid": "55985fda73e924f4d9eef49c8d3075df",
+    "model": "a909e2b9f84a97741b2601d17dc6d316",
+    "cost": 600,
+    "variations": 2,
+    "custom": false
+  },
+  {
+    "name": "Gothic",
+    "category": "Hat",
+    "guid": "14d33ace4542f8c408ceb327ba5b00d4",
+    "model": "6946b9b6d31647044b38922305cf2caa",
+    "cost": 600,
+    "variations": 3,
+    "custom": false
+  },
+  {
+    "name": "Halo",
+    "category": "Hat",
+    "guid": "e663ab273bd56164c976d7a30b242ef5",
+    "model": "b72435b5dd0e4a34e95c10d27cf6cd4f",
+    "cost": 600,
+    "variations": 8,
+    "custom": false
+  },
+  {
+    "name": "Headphones",
+    "category": "Hat",
+    "guid": "54b2f05b03efac842bbe44c077bc16cd",
+    "model": "aa295ae2672d01043b205765e5f80d8d",
+    "cost": 600,
+    "variations": 8,
+    "custom": false
+  },
+  {
+    "name": "Headwings",
+    "category": "Hat",
+    "guid": "bf438af22bbb35448a26a901a5281da0",
+    "model": "c1adf62f1a15e254db9637e2085f014e",
+    "cost": 600,
+    "variations": 4,
+    "custom": false
+  },
+  {
+    "name": "Icecream",
+    "category": "Hat",
+    "guid": "517767cd5d6d8d24e99ded79e7d28a2a",
+    "model": "04deeeabe3dddb9469e70494ab67843f",
+    "cost": 600,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Ironmouse",
+    "category": "Hat",
+    "guid": "2cf2496b1c68e4949bd200d85cfb0e35",
+    "model": "25c27eff170fae44bb39a4ad240d49f3",
+    "cost": 600,
+    "variations": 3,
+    "custom": false
+  },
+  {
+    "name": "Jester",
+    "category": "Hat",
+    "guid": "8e5cb6590466f2049a999719ca56d544",
+    "model": "194f5503854593148b18e1be951ee19e",
+    "cost": 600,
+    "variations": 3,
+    "custom": false
+  },
+  {
+    "name": "Lightbulb",
+    "category": "Hat",
+    "guid": "95cd21ab73757e840ab03108a763cdc9",
+    "model": "d22a55931bdd4e34691d6c2c08199a4a",
+    "cost": 600,
+    "variations": 6,
+    "custom": false
+  },
+  {
+    "name": "Lily",
+    "category": "Hat",
+    "guid": "cac22c84a63f25e40b94b8be914262d8",
+    "model": "14b87ae7b63b5784894d9b33b4db034f",
+    "cost": 600,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Lumberjack",
+    "category": "Hat",
+    "guid": "7e933fe51a5e73d4e8b16aeca079e57a",
+    "model": "576cb2e3d572e9b4c8d2cd56154ebb8b",
+    "cost": 600,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Military",
+    "category": "Hat",
+    "guid": "ee1f56903f16ceb42ad7d329e02891a4",
+    "model": "5815ab7dc6e9aa648b7e38c30c775b61",
+    "cost": 600,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Mushroom",
+    "category": "Hat",
+    "guid": "fd81ea0c6790d584c90189f55303d331",
+    "model": "ed63998e06cc2a940854b77051e53789",
+    "cost": 600,
+    "variations": 3,
+    "custom": false
+  },
+  {
+    "name": "Pirate",
+    "category": "Hat",
+    "guid": "39b16f12fe6ba96498cf3fc18fd213f0",
+    "model": "5cf94db0439c5d0449f9f32b3f9864e6",
+    "cost": 600,
+    "variations": 2,
+    "custom": false
+  },
+  {
+    "name": "PithHelm",
+    "category": "Hat",
+    "guid": "4f3331ffc6637b345819396204e18967",
+    "model": "84aea91b60310184095e9f0a1726283a",
+    "cost": 600,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Postman",
+    "category": "Hat",
+    "guid": "1dcc981ef3e26e34685eea8638615262",
+    "model": "fc8743c50e69e50488fbb844b98c5709",
+    "cost": 600,
+    "variations": 2,
+    "custom": false
+  },
+  {
+    "name": "Pot",
+    "category": "Hat",
+    "guid": "60471b0ebb50e064184bb63584b5f7d2",
+    "model": "60da64f66eb116443af8c043a19e49eb",
+    "cost": 600,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Propellerhat",
+    "category": "Hat",
+    "guid": "cec14d24813262f42b5ffc2709f547f3",
+    "model": "e389cf7a4df6b1748b7969f78400cc77",
+    "cost": 600,
+    "variations": 2,
+    "custom": false
+  },
+  {
+    "name": "Raincoat",
+    "category": "Hat",
+    "guid": "5bf303d057b8f53459ed4a330b80d67d",
+    "model": "d159d71b978901545bb73c0c4557933f",
+    "cost": 600,
+    "variations": 10,
+    "custom": false
+  },
+  {
+    "name": "Ribbon",
+    "category": "Hat",
+    "guid": "b6164be53696b3e43bdb8ec07500fd48",
+    "model": "bce6653dbc7637040945d02b53adf705",
+    "cost": 600,
+    "variations": 7,
+    "custom": false
+  },
+  {
+    "name": "RollerSkater",
+    "category": "Hat",
+    "guid": "2dfbed223b2ed4b49bd9f21171203a4c",
+    "model": "20c2267f7871a89468388227968ef8fa",
+    "cost": 600,
+    "variations": 3,
+    "custom": false
+  },
+  {
+    "name": "SecretAgent",
+    "category": "Hat",
+    "guid": "bfd913c825c0a24478b210e990dc6aee",
+    "model": "f31255a73d06a514aa113c8ba514564a",
+    "cost": 600,
+    "variations": 3,
+    "custom": false
+  },
+  {
+    "name": "Shako",
+    "category": "Hat",
+    "guid": "28936e560aa15ee40ab859ca0dafe75c",
+    "model": "682b4d4e229b2db4094161c7d6bccbf6",
+    "cost": 600,
+    "variations": 3,
+    "custom": false
+  },
+  {
+    "name": "Sombero",
+    "category": "Hat",
+    "guid": "0e451ac8b3127bf4298614a7554aba7e",
+    "model": "02d5aad04f02d254b96e5590a38dd50d",
+    "cost": 600,
+    "variations": 2,
+    "custom": false
+  },
+  {
+    "name": "Sunflower",
+    "category": "Hat",
+    "guid": "23206c365b5582c4ba4919e6a5512d8c",
+    "model": "c8884d29df2ef324e92df4f3305d0a04",
+    "cost": 600,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Tam",
+    "category": "Hat",
+    "guid": "85a096790c72c594fa2c27d5aa5b77ea",
+    "model": "313ab1b0af9577942b039dc00a241d9a",
+    "cost": 600,
+    "variations": 3,
+    "custom": false
+  },
+  {
+    "name": "Tophat",
+    "category": "Hat",
+    "guid": "1219f58e748948a48bb1872f87bb9736",
+    "model": "20e4d9d0837d21a4eb36ebe86c518068",
+    "cost": 600,
+    "variations": 2,
+    "custom": false
+  },
+  {
+    "name": "Trafficcone",
+    "category": "Hat",
+    "guid": "9ce0829b1dd385248862686a606a01e8",
+    "model": "f38322c43b647f84ab8c2438f7f9fa53",
+    "cost": 600,
+    "variations": 8,
+    "custom": false
+  },
+  {
+    "name": "VikingHelm",
+    "category": "Hat",
+    "guid": "a704f405fbf7a844c96d847827fa5229",
+    "model": "ee70cdd12c9266349860eca8ab199be6",
+    "cost": 600,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Visor",
+    "category": "Hat",
+    "guid": "243825bd3a9c75b46aa270df86b61055",
+    "model": "58c8a82f1ef867c48908e7f3bda9e0c5",
+    "cost": 600,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Winterhat",
+    "category": "Hat",
+    "guid": "d096ad6b558faa04aac2578c2b655512",
+    "model": "2bba3480f2d6a0d4a925b8de2bbb3188",
+    "cost": 600,
+    "variations": 2,
+    "custom": false
+  },
+  {
+    "name": "Wizard",
+    "category": "Hat",
+    "guid": "c745cd82955ec9541a562f8b127233d7",
+    "model": "b9327ed972a9cd642858acc8346b7304",
+    "cost": 600,
+    "variations": 3,
+    "custom": false
+  },
+  {
+    "name": "Worker",
+    "category": "Hat",
+    "guid": "10d04c55a80bebb4f93e171c2d8f9e10",
+    "model": "6f71d21c818fd2e49a1d197e5b41fd30",
+    "cost": 600,
+    "variations": 2,
+    "custom": false
+  },
+  {
+    "name": "3DLily Closed",
+    "category": "Head",
+    "guid": "c41924ae16582e34e958dc42f4d1ec83",
+    "model": "68726f0c9432512409514a8b6a75d8b0",
+    "cost": 1200,
+    "variations": 3,
+    "custom": false
+  },
+  {
+    "name": "3DLily Open",
+    "category": "Head",
+    "guid": "c76137a58655eec45b5cc9bd8bab2867",
+    "model": "1b795c2c184012742b6ddb4aa34f8dd0",
+    "cost": 1200,
+    "variations": 3,
+    "custom": false
+  },
+  {
+    "name": "BrickMan",
+    "category": "Head",
+    "guid": "eeaae299a2a51334d983539758ed8f9e",
+    "model": "8cbc48373b022b2468abea91f5cb6bc8",
+    "cost": 1200,
+    "variations": 4,
+    "custom": false
+  },
+  {
+    "name": "Bunny",
+    "category": "Head",
+    "guid": "4e4f13c755bdd2a4396bb34a44a05972",
+    "model": "3ed167aee8fe7bf43b4621d599ada0da",
+    "cost": 1200,
+    "variations": 5,
+    "custom": false
+  },
+  {
+    "name": "Cactus Head",
+    "category": "Head",
+    "guid": "969e2075f14660f4b847eb8f3f9f3bd9",
+    "model": "b9d224679c8f5b9449a8216e22eaaa97",
+    "cost": 1200,
+    "variations": 5,
+    "custom": false
+  },
+  {
+    "name": "Candle",
+    "category": "Head",
+    "guid": "d9e5599a18269b148a218f1cd006ec3e",
+    "model": "cd7c7b94967a1294b9507bbbdb93f39a",
+    "cost": 1200,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Cardboard",
+    "category": "Head",
+    "guid": "a8de72de9c411c94aaa647b9a5350f92",
+    "model": "4453a9dd8387a77419644721f8cc2831",
+    "cost": 1200,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Cat",
+    "category": "Head",
+    "guid": "f516c2684bea7cd4495e05f2e7157bf1",
+    "model": "ca5bfefd9e3b12e409289d2b1ff7734c",
+    "cost": 900,
+    "variations": 10,
+    "custom": false
+  },
+  {
+    "name": "Clown",
+    "category": "Head",
+    "guid": "6fbf6f0487d448748b3f411a6dd46e37",
+    "model": "6ea198143a6f9c94da6509d2e6234cb0",
+    "cost": 1200,
+    "variations": 4,
+    "custom": false
+  },
+  {
+    "name": "Demon Head",
+    "category": "Head",
+    "guid": "92c03f19a3eb62c4ba9759f721ee4a29",
+    "model": "e2148f87ae0945b46b1a6fadd352fb77",
+    "cost": 600,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "FireFighter",
+    "category": "Head",
+    "guid": "4d36a0b6f6e9fb241824dff489f0a30c",
+    "model": "5d5ba8df059d27d49b4fd5bcae4caffd",
+    "cost": 1200,
+    "variations": 2,
+    "custom": false
+  },
+  {
+    "name": "Fish",
+    "category": "Head",
+    "guid": "180d9a0ae23ba2542a94668ea0e49e0c",
+    "model": "d984e372478d4664392f6d2a66e07d40",
+    "cost": 900,
+    "variations": 5,
+    "custom": false
+  },
+  {
+    "name": "Fishbowl",
+    "category": "Head",
+    "guid": "a889e83cdc624614d9201be9db3fa812",
+    "model": "dcd87a1e8baf23c42b0a34738738440e",
+    "cost": 1200,
+    "variations": 2,
+    "custom": false
+  },
+  {
+    "name": "FlowerPot",
+    "category": "Head",
+    "guid": "bd5da72b5d17edb4f85f5f378c5a12e6",
+    "model": "5fe9563a0231ca242a8d5e749c1bf43b",
+    "cost": 1200,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Frog",
+    "category": "Head",
+    "guid": "3e221a05264527f43a8aa3bf0744015d",
+    "model": "6ae129a2fb570dd45bd2a57b1a2859f9",
+    "cost": 900,
+    "variations": 3,
+    "custom": false
+  },
+  {
+    "name": "Ghost Head",
+    "category": "Head",
+    "guid": "e5b0c90ed6a47c5469d65e11fad42940",
+    "model": "0c1fa39fca7d9b64a802b0a5b4d04ea5",
+    "cost": 1200,
+    "variations": 6,
+    "custom": false
+  },
+  {
+    "name": "Giraffe",
+    "category": "Head",
+    "guid": "c0a880474f05cfb46b8f62cb3fedb061",
+    "model": "ed1ce514df4787742b3251eaac1f0500",
+    "cost": 1200,
+    "variations": 2,
+    "custom": false
+  },
+  {
+    "name": "Kaiju",
+    "category": "Head",
+    "guid": "761a4e57249ed71418dc8cb25342deab",
+    "model": "87024dfc7d376344caad7c71765dd45a",
+    "cost": 1200,
+    "variations": 9,
+    "custom": false
+  },
+  {
+    "name": "MushroomFull",
+    "category": "Head",
+    "guid": "b3614dd37b413f348861ed38f6edd432",
+    "model": "b5171ca0b5b0725469d63af1f3f3829f",
+    "cost": 1200,
+    "variations": 11,
+    "custom": false
+  },
+  {
+    "name": "Ninja",
+    "category": "Head",
+    "guid": "cac355933e8633444b68f61eafca3bfc",
+    "model": "d93fc75b13c2d18499060b118215c101",
+    "cost": 1200,
+    "variations": 11,
+    "custom": false
+  },
+  {
+    "name": "Octopus",
+    "category": "Head",
+    "guid": "d22f2c9512131324ea64141e3f7edeb0",
+    "model": "94f59727361178a4bba85ab90c764e7f",
+    "cost": 1200,
+    "variations": 8,
+    "custom": false
+  },
+  {
+    "name": "Phantom Cowl",
+    "category": "Head",
+    "guid": "66f60367908b377418522d3129956c44",
+    "model": "0e2064ec2f8cd884889b410401710e65",
+    "cost": 1200,
+    "variations": 5,
+    "custom": false
+  },
+  {
+    "name": "Pigeon",
+    "category": "Head",
+    "guid": "28d4370a3e64526449bb71874d10c0d7",
+    "model": "c3cc2b91ec04be8469caac95c83dddef",
+    "cost": 1200,
+    "variations": 2,
+    "custom": false
+  },
+  {
+    "name": "Pumpkin",
+    "category": "Head",
+    "guid": "ce9bf5f47875a034a8e3f4cc342ed748",
+    "model": "883cf423f1cb96842aa11c49ed363f4e",
+    "cost": 1200,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Rugby",
+    "category": "Head",
+    "guid": "639dee1d5854fed498b58e6ccbe7b054",
+    "model": "641670cd8a00dda4297d589e0654093e",
+    "cost": 900,
+    "variations": 2,
+    "custom": false
+  },
+  {
+    "name": "Snowman",
+    "category": "Head",
+    "guid": "ed464ec0cde150044b88e3c3eaa226ac",
+    "model": "ea94c6ae82abcd54da0b65c9b38906b8",
+    "cost": 1200,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "TreeMan",
+    "category": "Head",
+    "guid": "2068b7457938f404cbd82ecca13cd2c9",
+    "model": "68ef403672a27954f994a7ebc13ec7dc",
+    "cost": 1200,
+    "variations": 4,
+    "custom": false
+  },
+  {
+    "name": "TV",
+    "category": "Head",
+    "guid": "50e42d26c394c32438a3357726fb3e80",
+    "model": "1dc20c5248b1eed409bfa31ae1851cff",
+    "cost": 1200,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Wig",
+    "category": "Head",
+    "guid": "7dfa24de4cb49064b82373f3d6b2ce40",
+    "model": "8d69c6399a94b934381a1f06fbcea662",
+    "cost": 900,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Fire",
+    "category": "ScoreVfx",
+    "guid": "dcafa6b7c1f21e14390b42243b80946c",
+    "model": "fb402ad52cd502446b15c9fe94d1e757",
+    "cost": 1200,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Ice",
+    "category": "ScoreVfx",
+    "guid": "7206075651e9dfc46ab6dcf8f868537c",
+    "model": "2a3a3e5239b88ca44b13bc12f05f2b50",
+    "cost": 1200,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Railgun",
+    "category": "ScoreVfx",
+    "guid": "261598e536d472d47952aa2feb91f695",
+    "model": "597fd46caeb3db942a9b1fba6ccd5d23",
+    "cost": 1200,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Sparkle",
+    "category": "ScoreVfx",
+    "guid": "83630f10206abc2479272dd113ab4add",
+    "model": "a94e3fc35e21ac242a993a5b32ff2fa7",
+    "cost": 1200,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Water",
+    "category": "ScoreVfx",
+    "guid": "1e4962e78c530094dbd920d1212497bb",
+    "model": "eacfa126727b2ec42b732616d83931fb",
+    "cost": 1200,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "3DLily",
+    "category": "Shoes",
+    "guid": "b48d54d1fcaf5974bb061a589acafdf8",
+    "model": "a95ab475ff8459e488a49e3a0f25b951",
+    "cost": 750,
+    "variations": 3,
+    "custom": false
+  },
+  {
+    "name": "90s",
+    "category": "Shoes",
+    "guid": "6e7329d3dc5c543458438ce4bf547a86",
+    "model": "ba316d558083c634a9e73393dd672334",
+    "cost": 750,
+    "variations": 10,
+    "custom": false
+  },
+  {
+    "name": "Bread",
+    "category": "Shoes",
+    "guid": "5ae788591e94d3e8cbbb3f0ede7e4254",
+    "model": "d12afcb94201027f8badda57f8b70008",
+    "cost": 750,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Brickman",
+    "category": "Shoes",
+    "guid": "e26e664c1f23732449b44af66b29093a",
+    "model": "a8f648dbead686444b0ccd21afd7c156",
+    "cost": 750,
+    "variations": 4,
+    "custom": false
+  },
+  {
+    "name": "Bunny",
+    "category": "Shoes",
+    "guid": "f7edef0007ab20b48b8300adcd4f0b96",
+    "model": "556cacda53b822147b3f608b23a72add",
+    "cost": 750,
+    "variations": 5,
+    "custom": false
+  },
+  {
+    "name": "Cactus Shoes",
+    "category": "Shoes",
+    "guid": "65c8f09eac9ffea4ebdf531b8b0acad2",
+    "model": "b5d1bea2bf38a9040ab9c81e0651de1c",
+    "cost": 750,
+    "variations": 5,
+    "custom": false
+  },
+  {
+    "name": "Clown",
+    "category": "Shoes",
+    "guid": "134581743fca9f2439f601f1c90e898c",
+    "model": "646e4bc966698cd4392d213bb1e78500",
+    "cost": 750,
+    "variations": 4,
+    "custom": false
+  },
+  {
+    "name": "Crocs",
+    "category": "Shoes",
+    "guid": "db501256d4a327b49a77ea19536de208",
+    "model": "d87e23ef139150f4db2aa17ad3508b1e",
+    "cost": 750,
+    "variations": 8,
+    "custom": false
+  },
+  {
+    "name": "Cyborg",
+    "category": "Shoes",
+    "guid": "5ec1f282c35fdfa4086cb3fd06d6f11c",
+    "model": "4760a0b8691cf074aa0b91469592ea7d",
+    "cost": 750,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Default Shoes",
+    "category": "Shoes",
+    "guid": "dec64c93a9dcb384c88d679cadbf15e2",
+    "model": "",
+    "cost": 0,
+    "variations": 11,
+    "custom": false
+  },
+  {
+    "name": "Demon Shoes",
+    "category": "Shoes",
+    "guid": "8f0aa881870067344acd7b42334b6291",
+    "model": "ca7fd740f8eee9e4dbcfb2372cc9715d",
+    "cost": 750,
+    "variations": 2,
+    "custom": false
+  },
+  {
+    "name": "FireFighter",
+    "category": "Shoes",
+    "guid": "a01258cc82cb8b8448e0ca0d4ad678ad",
+    "model": "4826e1785e64dec40bdc6af5a8a12186",
+    "cost": 750,
+    "variations": 0,
+    "custom": false
+  },
+  {
+    "name": "Fish",
+    "category": "Shoes",
+    "guid": "1416b497c780b3d449a29f5b82d30679",
+    "model": "f083a5d0de3593447918def1b39a8fae",
+    "cost": 750,
+    "variations": 5,
+    "custom": false
+  },
+  {
+    "name": "Flipper",
+    "category": "Shoes",
+    "guid": "f99034078fc1a0942abe042882c20f49",
+    "model": "f3cb91d548315b5498a931b4e99d1527",
+    "cost": 750,
+    "variations": 8,
+    "custom": false
+  },
+  {
+    "name": "Ghost",
+    "category": "Shoes",
+    "guid": "5e5db0e184130fd428c23c1686a8a2da",
+    "model": "513addcfe3577f147b4e4e4655382689",
+    "cost": 750,
+    "variations": 6,
+    "custom": false
+  },
+  {
+    "name": "Gothic",
+    "category": "Shoes",
+    "guid": "6a20537f97c39c648826affb5af831a2",
+    "model": "4ea6fec02446fca499138e98a7bf20c6",
+    "cost": 750,
+    "variations": 3,
+    "custom": false
+  },
+  {
+    "name": "Ironmouse",
+    "category": "Shoes",
+    "guid": "9feb502e0bc62a1429d4ec8bb8a07f2c",
+    "model": "09835c173c8e4c6499f9dfc25056e85c",
+    "cost": 750,
+    "variations": 3,
+    "custom": false
+  },
+  {
+    "name": "Kaiju",
+    "category": "Shoes",
+    "guid": "1479d68dec5846d47825e78cacc61243",
+    "model": "42bfd68b7e9a5604095a6fc9a8cb7a0f",
+    "cost": 750,
+    "variations": 9,
+    "custom": false
+  },
+  {
+    "name": "Knight",
+    "category": "Shoes",
+    "guid": "cd3e1b54abbc8af4faa579d4dd79a480",
+    "model": "25177f951d3aaae4cbb1833760a95989",
+    "cost": 750,
+    "variations": 3,
+    "custom": false
+  },
+  {
+    "name": "Ninja",
+    "category": "Shoes",
+    "guid": "656ce5e220f0ab744addd3a2a140800f",
+    "model": "534c11560acb08f43b75e493164e3b6e",
+    "cost": 750,
+    "variations": 11,
+    "custom": false
+  },
+  {
+    "name": "Postman",
+    "category": "Shoes",
+    "guid": "c2446cf48d5b9ca49995edbf47c098f0",
+    "model": "bee6909dd64392e479acb35af8b9a737",
+    "cost": 750,
+    "variations": 2,
+    "custom": false
+  },
+  {
+    "name": "Raincoat",
+    "category": "Shoes",
+    "guid": "34a440c47041f5d4b9a388ef190fac93",
+    "model": "612715ea17aa038459a582b3cb5c766c",
+    "cost": 750,
+    "variations": 10,
+    "custom": false
+  },
+  {
+    "name": "Rock Singer",
+    "category": "Shoes",
+    "guid": "8456644c6272ea6478fe28e8bc3a4d13",
+    "model": "43a17752cc170b04f8a2024a9fd4d736",
+    "cost": 750,
+    "variations": 1,
+    "custom": false
+  },
+  {
+    "name": "Roller Skate",
+    "category": "Shoes",
+    "guid": "6fcc4e01bed13554d906f6835c1ccd12",
+    "model": "85284658f47da29498e742e133407bc5",
+    "cost": 750,
+    "variations": 3,
+    "custom": false
+  },
+  {
+    "name": "Ski",
+    "category": "Shoes",
+    "guid": "e951782759849eb488d838d68613d27e",
+    "model": "7df6a84503ea51c4981ae3561bb72b42",
+    "cost": 750,
+    "variations": 4,
+    "custom": false
+  },
+  {
+    "name": "Treeman",
+    "category": "Shoes",
+    "guid": "b76f4093bbba5b14695d3e657a1754e9",
+    "model": "984fdeeb35c0e9c4ea4ea7f51b07e2c7",
+    "cost": 750,
+    "variations": 4,
+    "custom": false
+  },
+  {
+    "name": "Wizard",
+    "category": "Shoes",
+    "guid": "60b363a74d4b33043a06b92874784da3",
+    "model": "79a58d0cace83af43925533677ffa3f0",
+    "cost": 750,
+    "variations": 3,
+    "custom": false
+  },
+  {
+    "name": "Worker",
+    "category": "Shoes",
+    "guid": "1d835f2309544734b841d5e251d7ae23",
+    "model": "82137c624696f5e4c87a803d15597e96",
+    "cost": 750,
+    "variations": 2,
+    "custom": false
+  },
+  {
+    "name": "KnightHelm",
+    "category": "Head",
+    "guid": "72e160251fad8d845871ba3f24f94ed3",
+    "model": "f45a6b5c49ceb154f8db011135742d72",
+    "cost": 1200,
+    "variations": 3,
+    "custom": false
+  }
+]
