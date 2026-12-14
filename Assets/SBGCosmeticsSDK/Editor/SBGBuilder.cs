@@ -139,6 +139,8 @@ namespace SBGCosmeticsSDK.Editor
                 if (package)
                 {
                     EditorUtility.DisplayProgressBar("SBG Cosmetics SDK", "Packaging for Thunderstore…", 0.9f);
+                    foreach (var bad in BadDependencies(pack))
+                        result.Issues.Add(new SBGIssue(SBGSeverity.Warning, $"Dependency '{bad}' isn't in Thunderstore's Author-Name-1.2.3 form. Thunderstore will reject the upload.", pack));
                     result.PackagePath = WriteThunderstorePackage(pack, items, built, outDir);
                 }
                 File.WriteAllText(Path.Combine(outDir, "build_report.txt"), Report(pack, items, result));
@@ -412,6 +414,31 @@ namespace SBGCosmeticsSDK.Editor
         }
 
         // --------------------------------------------------------------------------- thunderstore
+        private static readonly System.Text.RegularExpressions.Regex DepFormat =
+            new System.Text.RegularExpressions.Regex(@"^[A-Za-z0-9_]+-[A-Za-z0-9_]+-\d+\.\d+\.\d+$");
+
+        /// <summary>The settings' default dependencies plus the pack's own, one per package (the pack's version wins).</summary>
+        public static string[] Dependencies(SBGCosmeticPack pack)
+        {
+            var byPackage = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
+            var order = new List<string>();
+            void Add(string dep)
+            {
+                dep = dep?.Trim();
+                if (string.IsNullOrEmpty(dep)) return;
+                int cut = dep.LastIndexOf('-');
+                string key = cut > 0 ? dep.Substring(0, cut) : dep;
+                if (!byPackage.ContainsKey(key)) order.Add(key);
+                byPackage[key] = dep;
+            }
+            foreach (var d in SBGSDKSettings.ThunderstoreDependencies.Split(new[] { '\n', '\r', ',' }, StringSplitOptions.RemoveEmptyEntries)) Add(d);
+            if (pack != null && pack.dependencies != null) foreach (var d in pack.dependencies) Add(d);
+            return order.Select(k => byPackage[k]).ToArray();
+        }
+
+        /// <summary>Dependency strings that aren't in Thunderstore's Author-Name-1.2.3 form.</summary>
+        public static IEnumerable<string> BadDependencies(SBGCosmeticPack pack) => Dependencies(pack).Where(d => !DepFormat.IsMatch(d));
+
         private static string WriteThunderstorePackage(SBGCosmeticPack pack, List<SBGCosmeticDefinition> items, string bundleFile, string outDir)
         {
             string name = SBGSkinnedBaker.Safe(pack.packName);
@@ -421,8 +448,7 @@ namespace SBGCosmeticsSDK.Editor
             Directory.CreateDirectory(pluginDir);
             File.Copy(bundleFile, Path.Combine(pluginDir, Path.GetFileName(bundleFile)), true);
 
-            var deps = SBGSDKSettings.ThunderstoreDependencies.Split(new[] { '\n', '\r', ',' }, StringSplitOptions.RemoveEmptyEntries)
-                .Select(x => x.Trim()).Where(x => x.Length > 0).ToArray();
+            var deps = Dependencies(pack);
             var ts = new JObject
             {
                 ["name"] = name,

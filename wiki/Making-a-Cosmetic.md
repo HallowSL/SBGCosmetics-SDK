@@ -40,4 +40,6 @@ The definition opens in the **Cosmetic Creator** (**SBG Cosmetics ▸ Cosmetic C
 
 **Cosmetic Packs** (**Create ▸ SBG Cosmetics ▸ Cosmetic Pack**) put several cosmetics into one file and one Thunderstore package, with a changelog.
 
+If your pack needs other Thunderstore mods, add them to the pack's **Dependencies** list as `Author-Name-1.2.3`. They're added to the default dependencies from the Creator window's Settings (BepInEx and SBGCosmetics). The pack inspector shows the final list that goes into the zip.
+
 Next: [Slots](Slots)

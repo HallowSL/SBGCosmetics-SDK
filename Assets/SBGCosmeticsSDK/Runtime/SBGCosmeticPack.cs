@@ -16,6 +16,12 @@ namespace SBGCosmeticsSDK
         public Texture2D icon;
         public List<SBGCosmeticDefinition> cosmetics = new List<SBGCosmeticDefinition>();
 
+        [Header("Thunderstore")]
+        [Tooltip("Other Thunderstore packages this pack needs, as Author-Name-Version (e.g. SomeAuthor-SomeMod-1.2.0). " +
+                 "Added to the default dependencies from SBG Cosmetics > Creator > Settings (BepInEx and SBGCosmetics). " +
+                 "If a package is in both lists, the version here wins.")]
+        public List<string> dependencies = new List<string>();
+
         [Header("Release")]
         [TextArea(2, 6)] public string releaseNotes = "";
         public List<SBGChangelogEntry> changelog = new List<SBGChangelogEntry>();

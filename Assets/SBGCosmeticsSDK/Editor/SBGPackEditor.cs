@@ -16,6 +16,12 @@ namespace SBGCosmeticsSDK.Editor
             DrawDefaultInspector();
             var pack = (SBGCosmeticPack)target;
 
+            var deps = SBGBuilder.Dependencies(pack);
+            EditorGUILayout.HelpBox("Thunderstore dependencies in the zip:\n" + (deps.Length == 0 ? "(none)" : string.Join("\n", deps)) +
+                                    "\n\nThe defaults come from SBG Cosmetics > Creator > Settings; add more in Dependencies above.", MessageType.None);
+            foreach (var bad in SBGBuilder.BadDependencies(pack))
+                EditorGUILayout.HelpBox($"'{bad}' should look like Author-Name-1.2.3.", MessageType.Warning);
+
             EditorGUILayout.Space();
             EditorGUILayout.LabelField("Build", EditorStyles.boldLabel);
             int count = 0;

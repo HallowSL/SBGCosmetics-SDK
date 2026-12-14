@@ -23,7 +23,7 @@ Open **SBG Cosmetics ▸ Cosmetic Creator** and fill in the **Settings** section
 | BepInEx Folder | Only needed for mod manager profiles. Mod manager profiles (Gale, r2modman, Thunderstore Mod Manager) are detected automatically. |
 | Output Folder | Where built `.sbgcos` files go (default: `Builds/` next to `Assets`) |
 | Default Author | Your name. It's filled into new cosmetics and makes their id `[author].[display name]` |
-| Thunderstore Dependencies | Used when building Thunderstore zips |
+| Thunderstore Dependencies | Default dependencies for every Thunderstore zip (packs can add their own) |
 
 ## Reference rig
 
