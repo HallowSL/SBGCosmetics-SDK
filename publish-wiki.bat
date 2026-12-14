@@ -32,6 +32,9 @@ echo Copying guides...
 copy /y "%SRC%\*.md" "%WORK%\" >nul
 
 pushd "%WORK%"
+rem commit as HallowSL in this copy only (works even when Git has no global name/email)
+git config user.name "HallowSL"
+git config user.email "HallowSL@users.noreply.github.com"
 git add -A
 git diff --cached --quiet
 if not errorlevel 1 (
@@ -40,6 +43,11 @@ if not errorlevel 1 (
     goto :done
 )
 git commit --quiet -m "Update wiki from the SDK guides"
+if errorlevel 1 (
+    popd
+    echo Couldn't save the changes, nothing was uploaded.
+    goto :fail
+)
 echo Uploading...
 git push --quiet
 if errorlevel 1 (
