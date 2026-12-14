@@ -18,10 +18,6 @@ You need the [SBGCosmetics plugin](https://github.com/HallowSL/SBGCosmetics-Plug
 
 See the **[Wiki](https://github.com/HallowSL/SBGCosmetics-SDK/wiki)** for full guides: model import, slots, variations, clubs and balls, costumes, jiggle bones and troubleshooting. The wiki pages also live in [`wiki/`](wiki).
 
-### Updating the wiki
-
-Run `publish-wiki.bat` (needs Git). It copies every page in `wiki/` to the GitHub wiki and pushes it. The first time, GitHub needs one page created by hand: open the repository's **Wiki** tab, click **Create the first page**, and save it.
-
 ## Layout
 
 ```
